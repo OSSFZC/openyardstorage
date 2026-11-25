@@ -21,7 +21,7 @@ import LeftalignedCards from "../../components/LeftalignedCards";
 import CardsFeatures from "../../components/CardsFeatures";
 
 export default function LogisticTruckCompanySharjah() {
-  useMeta(pageMeta["/service/logistic-truck-company-sharjah"].title, pageMeta["/service/logistic-truck-company-sharjah"].description);
+  useMeta(pageMeta["/services/logistic-truck-company-sharjah"].title, pageMeta["/services/logistic-truck-company-sharjah"].description);
 
   return (
     <>

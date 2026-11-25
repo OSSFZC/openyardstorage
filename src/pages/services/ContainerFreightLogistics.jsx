@@ -15,7 +15,7 @@ import useMeta from "../../hooks/useMeta";
 import { pageMeta } from "../../data/pageMeta";
 
 export default function ContainerFreightLogistics() {
-  useMeta(pageMeta["/service/container-freight-logistics"].title, pageMeta["/service/container-freight-logistics"].description);
+  useMeta(pageMeta["/services/container-freight-logistics"].title, pageMeta["/services/container-freight-logistics"].description);
 
   return (
     <>

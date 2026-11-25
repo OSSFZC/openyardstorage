@@ -15,7 +15,7 @@ import useMeta from "../../hooks/useMeta";
 import { pageMeta } from "../../data/pageMeta";
 
 export default function TransportLogisticSharjah() {
-  useMeta(pageMeta["/service/transport-logistic-service-sharjah"].title, pageMeta["/service/transport-logistic-service-sharjah"].description);
+  useMeta(pageMeta["/services/transport-logistic-service-sharjah"].title, pageMeta["/services/transport-logistic-service-sharjah"].description);
 
   return (
     <>

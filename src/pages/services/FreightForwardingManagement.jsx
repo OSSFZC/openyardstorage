@@ -16,7 +16,7 @@ import { pageMeta } from "../../data/pageMeta";
 import CardsFeatures from "../../components/CardsFeatures";
 
 export default function FreightForwardingManagement() {
-  useMeta(pageMeta["/service/freight-forwarding-management"].title, pageMeta["/service/freight-forwarding-management"].description);
+  useMeta(pageMeta["/services/freight-forwarding-management"].title, pageMeta["/services/freight-forwarding-management"].description);
 
   return (
     <>

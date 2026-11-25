@@ -133,7 +133,7 @@ export default function Page() {
       title: "Air Freight",
       image: "/images/Air-s1.png",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
-      link: "/service/international-shipping-air",
+      link: "/services/international-shipping-air",
     },
     {
       title: "Land Transport",
@@ -157,7 +157,7 @@ export default function Page() {
       title: "Warehousing",
       image: "/images/warehousing-s7.png",
       alt: "International Logistics and Transport by Open Yard Storage FZC",
-      link: "/service/warehouse-storage-space-for-rent",
+      link: "/services/warehouse-storage-space-for-rent",
     },
     {
       title: "Cross Stuffing & Port Handling Services",
@@ -169,7 +169,7 @@ export default function Page() {
       title: "Container Certification & ISO Tank Decanting",
       image: "/images/container-certification-ISO-tank-s5.png",
       alt: "International Logistics and Transport by Open Yard Storage FZC",
-      link: "/service/container-logistics-transport-sharjah",
+      link: "/services/container-logistics-transport-sharjah",
     },
     {
       title: "Retail Partnership & e-Retailing Solutions",

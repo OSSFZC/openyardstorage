@@ -194,43 +194,43 @@ export default function App() {
           element={<CargoServiceDubai />}
         />
         <Route
-          path="/service/logistic-truck-company-sharjah"
+          path="/services/logistic-truck-company-sharjah"
           element={<LogisticTruckCompanySharjah />}
         />
         <Route
-          path="/service/container-freight-logistics"
+          path="/services/container-freight-logistics"
           element={<ContainerFreightLogistics />}
         />
         <Route
-          path="/service/container-logistics-transport-sharjah"
+          path="/services/container-logistics-transport-sharjah"
           element={<ContainerLogisticsTransportSharjah />}
         />
         <Route
-          path="/service/freight-logistics-services"
+          path="/services/freight-logistics-services"
           element={<FreightLogisticsServices />}
         />
         <Route
-          path="/service/freight-forwarding-management"
+          path="/services/freight-forwarding-management"
           element={<FreightForwardingManagement />}
         />
         <Route
-          path="/service/hamriyah-port-sharjah"
+          path="/services/hamriyah-port-sharjah"
           element={<HamriyahPortSharjah />}
         />
         <Route
-          path="/service/international-shipping-air"
+          path="/services/international-shipping-air"
           element={<InternationalShippingAir />}
         />
         <Route
-          path="/service/shipping-companies-sharjah"
+          path="/services/shipping-companies-sharjah"
           element={<ShippingCompaniesSharjah />}
         />
         <Route
-          path="/service/transport-logistic-service-sharjah"
+          path="/services/transport-logistic-service-sharjah"
           element={<TransportLogisticSharjah />}
         />
         <Route
-          path="/service/warehouse-storage-space-for-rent"
+          path="/services/warehouse-storage-space-for-rent"
           element={<WarehouseStorageSpace />}
         />
                 <Route path="/services/customs-clearance-services" element={<CustomsClearanceServices/>}/>

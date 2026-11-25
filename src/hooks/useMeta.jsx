@@ -21,7 +21,7 @@ const pageKeywords = {
     "small storage warehouse for rent",
   ],
   "/services/storage-warehouse-dubai": ["storage warehouse dubai"],
-  "/service/warehouse-storage-space-for-rent": [
+  "/services/warehouse-storage-space-for-rent": [
     "warehouse storage space for rent",
     "storage warehouse for rent",
     "temperature control warehouse storage",
@@ -43,7 +43,7 @@ const pageKeywords = {
   "/services/shipping-logistic-management": [
     "shipping and logistic management",
   ],
-  "/service/container-freight-logistics": [
+  "/services/container-freight-logistics": [
     "cargo freight forwarders",
     "cargo transportation and logistics",
     "marine logistics companies sharjah",
@@ -54,7 +54,7 @@ const pageKeywords = {
     "carrier in shipping and logistics",
   ],
   "/services/freight-shipping-service": ["freight shipping service"],
-  "/service/container-logistics-transport-sharjah": [
+  "/services/container-logistics-transport-sharjah": [
     "container shipping services sharjah",
     "container logistics transport in sharjah",
   ],
@@ -65,25 +65,25 @@ const pageKeywords = {
     "shipping companies in sharjah",
     "logistics companies in sharjah",
   ],
-  "/service/transport-logistic-service-sharjah": [
+  "/services/transport-logistic-service-sharjah": [
     "transport logistic service in sharjah",
   ],
-  "/service/international-shipping-air": [
+  "/services/international-shipping-air": [
     "air freight in uae",
     "international shipping air",
   ],
-  "/service/shipping-companies-sharjah": [
+  "/services/shipping-companies-sharjah": [
     "ship management companies in sharjah",
   ],
   "/industries/medical": ["medical equipment freight service and logistics"],
   "/services/forwarding-freight-companies": ["forwarding freight companies"],
-  "/service/freight-forwarding-management": ["freight forwarding management"],
+  "/services/freight-forwarding-management": ["freight forwarding management"],
   "/services/freight-logistics-trucking": ["freight logistics trucking"],
-  "/service/freight-logistics-services": ["freight & logistics services"],
+  "/services/freight-logistics-services": ["freight & logistics services"],
   "/services/freight-forwarding-companies-sharjah": [
     "freight forwarding companies in sharjah",
   ],
-  "/service/logistic-truck-company-sharjah": [
+  "/services/logistic-truck-company-sharjah": [
     "logistic truck company in sharjah",
   ],
   "/services/logistics-transport-sharjah": [

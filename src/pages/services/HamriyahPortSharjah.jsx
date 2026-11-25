@@ -14,7 +14,7 @@ import useMeta from "../../hooks/useMeta";
 import { pageMeta } from "../../data/pageMeta";
 
 export default function HamriyahPortSharjah() {
-  useMeta(pageMeta["/service/hamriyah-port-sharjah"].title, pageMeta["/service/hamriyah-port-sharjah"].description);
+  useMeta(pageMeta["/services/hamriyah-port-sharjah"].title, pageMeta["/services/hamriyah-port-sharjah"].description);
 
   return (
     <>

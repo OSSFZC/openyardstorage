@@ -233,7 +233,7 @@
     },
     {
       "source": "/services/ShippingCompaniesSharjah",
-      "destination": "https://www.openyardstorage.com/service/shipping-companies-sharjah",
+      "destination": "https://www.openyardstorage.com/services/shipping-companies-sharjah",
       "statusCode": 301
     },
     {
@@ -248,7 +248,7 @@
     },
     {
       "source": "/services/LogisticTruckCompanySharjah",
-      "destination": "https://www.openyardstorage.com/service/logistic-truck-company-sharjah",
+      "destination": "https://www.openyardstorage.com/services/logistic-truck-company-sharjah",
       "statusCode": 301
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "source": "/services/InternationalShippingAir",
-      "destination": "https://www.openyardstorage.com/service/international-shipping-air",
+      "destination": "https://www.openyardstorage.com/services/international-shipping-air",
       "statusCode": 301
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "source": "/services/HamriyahPortSharjah",
-      "destination": "https://www.openyardstorage.com/service/hamriyah-port-sharjah",
+      "destination": "https://www.openyardstorage.com/services/hamriyah-port-sharjah",
       "statusCode": 301
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "source": "/services/FreightLogisticsServices",
-      "destination": "https://www.openyardstorage.com/service/freight-logistics-services",
+      "destination": "https://www.openyardstorage.com/services/freight-logistics-services",
       "statusCode": 301
     },
     {
@@ -313,12 +313,12 @@
     },
     {
       "source": "/services/ContainerLogisticsTransportSharjah",
-      "destination": "https://www.openyardstorage.com/service/container-logistics-transport-sharjah",
+      "destination": "https://www.openyardstorage.com/services/container-logistics-transport-sharjah",
       "statusCode": 301
     },
     {
       "source": "/services/ContainerFreightLogistics",
-      "destination": "https://www.openyardstorage.com/service/container-freight-logistics",
+      "destination": "https://www.openyardstorage.com/services/container-freight-logistics",
       "statusCode": 301
     },
     {
@@ -388,7 +388,7 @@
     },
     {
       "source": "/services/WarehouseStorageSpace",
-      "destination": "https://www.openyardstorage.com/service/warehouse-storage-space-for-rent",
+      "destination": "https://www.openyardstorage.com/services/warehouse-storage-space-for-rent",
       "statusCode": 301
     },
     {
@@ -403,7 +403,7 @@
     },
     {
       "source": "/services/FreightForwardingManagement",
-      "destination": "https://www.openyardstorage.com/service/freight-forwarding-management",
+      "destination": "https://www.openyardstorage.com/services/freight-forwarding-management",
       "statusCode": 301
     },
     {
@@ -422,8 +422,13 @@
       "statusCode": 301
     },
     {
-      "source": "/services/container-logistics-transport-sharjah",
-      "destination": "https://www.openyardstorage.com/service/container-logistics-transport-sharjah",
+      "source": "/service",
+      "destination": "https://www.openyardstorage.com/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/service/:path*",
+      "destination": "https://www.openyardstorage.com/services/:path*",
       "statusCode": 301
     }
   ],

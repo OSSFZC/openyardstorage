@@ -21,7 +21,7 @@ import useMeta from "../../hooks/useMeta";
 import { pageMeta } from "../../data/pageMeta";
 
 export default function InternationalShippingAir() {
-  useMeta(pageMeta["/service/international-shipping-air"].title, pageMeta["/service/international-shipping-air"].description);
+  useMeta(pageMeta["/services/international-shipping-air"].title, pageMeta["/services/international-shipping-air"].description);
 
   return (
     <>

@@ -455,7 +455,7 @@ export const breadcrumbSchemas = {
       }
     ]
   },
-  "/service/logistic-truck-company-sharjah": {
+  "/services/logistic-truck-company-sharjah": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -475,11 +475,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Logistic Truck Company Sharjah",
-        item: "https://www.openyardstorage.com/service/logistic-truck-company-sharjah"
+        item: "https://www.openyardstorage.com/services/logistic-truck-company-sharjah"
       }
     ]
   },
-  "/service/container-freight-logistics": {
+  "/services/container-freight-logistics": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -499,11 +499,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Container Freight Logistics",
-        item: "https://www.openyardstorage.com/service/container-freight-logistics"
+        item: "https://www.openyardstorage.com/services/container-freight-logistics"
       }
     ]
   },
-  "/service/container-logistics-transport-sharjah": {
+  "/services/container-logistics-transport-sharjah": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -523,11 +523,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Container Logistics Transport Sharjah",
-        item: "https://www.openyardstorage.com/service/container-logistics-transport-sharjah"
+        item: "https://www.openyardstorage.com/services/container-logistics-transport-sharjah"
       }
     ]
   },
-  "/service/freight-logistics-services": {
+  "/services/freight-logistics-services": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -547,11 +547,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Freight Logistics Services",
-        item: "https://www.openyardstorage.com/service/freight-logistics-services"
+        item: "https://www.openyardstorage.com/services/freight-logistics-services"
       }
     ]
   },
-  "/service/freight-forwarding-management": {
+  "/services/freight-forwarding-management": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -571,11 +571,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Freight Forwarding Management",
-        item: "https://www.openyardstorage.com/service/freight-forwarding-management"
+        item: "https://www.openyardstorage.com/services/freight-forwarding-management"
       }
     ]
   },
-  "/service/hamriyah-port-sharjah": {
+  "/services/hamriyah-port-sharjah": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -595,11 +595,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Hamriyah Port Sharjah",
-        item: "https://www.openyardstorage.com/service/hamriyah-port-sharjah"
+        item: "https://www.openyardstorage.com/services/hamriyah-port-sharjah"
       }
     ]
   },
-  "/service/international-shipping-air": {
+  "/services/international-shipping-air": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -619,11 +619,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "International Shipping Air",
-        item: "https://www.openyardstorage.com/service/international-shipping-air"
+        item: "https://www.openyardstorage.com/services/international-shipping-air"
       }
     ]
   },
-  "/service/shipping-companies-sharjah": {
+  "/services/shipping-companies-sharjah": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -643,11 +643,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Shipping Companies Sharjah",
-        item: "https://www.openyardstorage.com/service/shipping-companies-sharjah"
+        item: "https://www.openyardstorage.com/services/shipping-companies-sharjah"
       }
     ]
   },
-  "/service/transport-logistic-service-sharjah": {
+  "/services/transport-logistic-service-sharjah": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -667,11 +667,11 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Transport Logistic Service Sharjah",
-        item: "https://www.openyardstorage.com/service/transport-logistic-service-sharjah"
+        item: "https://www.openyardstorage.com/services/transport-logistic-service-sharjah"
       }
     ]
   },
-  "/service/warehouse-storage-space-for-rent": {
+  "/services/warehouse-storage-space-for-rent": {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -691,7 +691,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 3,
         name: "Warehouse Storage Space For Rent",
-        item: "https://www.openyardstorage.com/service/warehouse-storage-space-for-rent"
+        item: "https://www.openyardstorage.com/services/warehouse-storage-space-for-rent"
       }
     ]
   },

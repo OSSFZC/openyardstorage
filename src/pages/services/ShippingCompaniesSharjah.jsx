@@ -16,7 +16,7 @@ import { pageMeta } from "../../data/pageMeta";
 import LeftalignedCards from "../../components/LeftalignedCards";
 
 export default function ShippingCompaniesSharjah() {
-  useMeta(pageMeta["/service/shipping-companies-sharjah"].title, pageMeta["/service/shipping-companies-sharjah"].description);
+  useMeta(pageMeta["/services/shipping-companies-sharjah"].title, pageMeta["/services/shipping-companies-sharjah"].description);
 
   return (
     <>

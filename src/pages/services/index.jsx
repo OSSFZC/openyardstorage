@@ -98,43 +98,43 @@ const services = [
   },
   {
     title: "Logistic Truck Company Sharjah",
-    link: "/service/logistic-truck-company-sharjah",
+    link: "/services/logistic-truck-company-sharjah",
   },
   {
     title: "Container Freight Logistics",
-    link: "/service/container-freight-logistics",
+    link: "/services/container-freight-logistics",
   },
   {
     title: "Container Logistics Transport Sharjah",
-    link: "/service/container-logistics-transport-sharjah",
+    link: "/services/container-logistics-transport-sharjah",
   },
   {
     title: "Freight Logistics Services",
-    link: "/service/freight-logistics-services",
+    link: "/services/freight-logistics-services",
   },
   {
     title: "Freight Forwarding Management",
-    link: "/service/freight-forwarding-management",
+    link: "/services/freight-forwarding-management",
   },
   {
     title: "Hamriyah Port Sharjah",
-    link: "/service/hamriyah-port-sharjah",
+    link: "/services/hamriyah-port-sharjah",
   },
   {
     title: "International Shipping Air",
-    link: "/service/international-shipping-air",
+    link: "/services/international-shipping-air",
   },
   {
     title: "Shipping Companies Sharjah",
-    link: "/service/shipping-companies-sharjah",
+    link: "/services/shipping-companies-sharjah",
   },
   {
     title: "Transport Logistic Service Sharjah",
-    link: "/service/transport-logistic-service-sharjah",
+    link: "/services/transport-logistic-service-sharjah",
   },
   {
     title: "Warehouse Storage Space",
-    link: "/service/warehouse-storage-space-for-rent",
+    link: "/services/warehouse-storage-space-for-rent",
   },
 ];
 

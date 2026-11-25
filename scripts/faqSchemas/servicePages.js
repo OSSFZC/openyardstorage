@@ -1,5 +1,5 @@
 export default {
-  "/service/warehouse-storage-space-for-rent": {
+  "/services/warehouse-storage-space-for-rent": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -85,7 +85,7 @@ export default {
       },
     ],
   },
-  "/service/transport-logistic-service-sharjah": {
+  "/services/transport-logistic-service-sharjah": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -171,7 +171,7 @@ export default {
       },
     ],
   },
-  "/service/shipping-companies-sharjah": {
+  "/services/shipping-companies-sharjah": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -257,7 +257,7 @@ export default {
       },
     ],
   },
-  "/service/international-shipping-air": {
+  "/services/international-shipping-air": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -343,7 +343,7 @@ export default {
       },
     ],
   },
-  "/service/hamriyah-port-sharjah": {
+  "/services/hamriyah-port-sharjah": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -429,7 +429,7 @@ export default {
       },
     ],
   },
-  "/service/freight-forwarding-management": {
+  "/services/freight-forwarding-management": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -515,7 +515,7 @@ export default {
       },
     ],
   },
-  "/service/freight-logistics-services": {
+  "/services/freight-logistics-services": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -601,7 +601,7 @@ export default {
       },
     ],
   },
-  "/service/container-logistics-transport-sharjah": {
+  "/services/container-logistics-transport-sharjah": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -687,7 +687,7 @@ export default {
       },
     ],
   },
-  "/service/container-freight-logistics": {
+  "/services/container-freight-logistics": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
@@ -773,7 +773,7 @@ export default {
       },
     ],
   },
-  "/service/logistic-truck-company-sharjah": {
+  "/services/logistic-truck-company-sharjah": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
