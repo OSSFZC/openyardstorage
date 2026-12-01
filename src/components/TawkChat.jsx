@@ -3,9 +3,8 @@ import { useEffect } from "react";
 // tawk.to live chat. Paste the two IDs from tawk.to → Administration → Chat Widget →
 // Widget Code: the script contains https://embed.tawk.to/PROPERTY_ID/WIDGET_ID
 // (these IDs are public; they appear in every visitor's browser anyway).
-// While PROPERTY_ID is empty the chat simply doesn't load.
-const PROPERTY_ID = "";
-const WIDGET_ID = "";
+const PROPERTY_ID = "6b0ebd9380ed853cfb2b8c0d";
+const WIDGET_ID = "1k8op9320";
 
 export default function TawkChat() {
   useEffect(() => {
