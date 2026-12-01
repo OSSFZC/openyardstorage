@@ -1,5 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import CanonicalTag from "./components/CanonicalTag";
+import WhatsAppButton from "./components/WhatsAppButton";
+import TawkChat from "./components/TawkChat";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -246,6 +248,8 @@ export default function App() {
         </Routes>
 
       <Footer />
+      <WhatsAppButton />
+      <TawkChat />
     </BrowserRouter>
   );
 }
