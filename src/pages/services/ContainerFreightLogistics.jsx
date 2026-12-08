@@ -26,7 +26,7 @@ export default function ContainerFreightLogistics() {
         subtitle="OSS is a container freight logistics provider offering integrated sea air cargo, warehousing, and inland transport, connecting Sharjah's ports with regional and international shipping routes through one streamlined logistics solution."
         buttonText="Request a Container Freight Logistics Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -77,25 +77,67 @@ export default function ContainerFreightLogistics() {
               "One carrier in shipping and logistics manages the full container journey from port to warehouse to delivery.",
           },
           {
-            image: "/images/services/transportation.png",
+            image: "/images/services/transportation.webp",
             title: "Combined Sea Air Cargo & Logistics",
             description:
               "Ocean and air freight are coordinated together instead of through separate vendors.",
           },
           {
-            image: "/images/services/risk-management.png",
+            image: "/images/services/risk-management.webp",
             title: "Consistent Handling Standards",
             description:
               "Containers stay within the OSS network, reducing the risk of loss or damage.",
           },
           {
-            image: "/images/services/time-manager.png",
+            image: "/images/services/time-manager.webp",
             title: "Real-Time Tracking",
             description:
               "WMS-based visibility into container status from arrival through final delivery.",
           },
         ]}
       />
+      {/* Merged from the former /services/container-logistics-transport-sharjah page (now a 301 to this one). */}
+      <FeatureSection
+        eyebrow="Port to Door"
+        title="Container Shipping Services and Inland Container Transport in Sharjah"
+        subtitle="Container logistics transport in Sharjah is part of the same service. OSS combines port-side handling with inland storage and transport under a single contract, so businesses don't separately manage port agents, warehouse providers, and inland carriers for the same shipment.
+
+Every contract is structured around cargo type, container volume, and delivery timeline, giving businesses a repeatable process instead of coordinating each shipment from scratch. This matters most for recurring container shipments, where consistent handling and scheduling directly affect downstream production or retail timelines."
+        description="What the port-to-door container service covers"
+        features={[
+          {
+            image: "/images/locations/schedule.png",
+            title: "Scheduled De-Stuffing",
+            description:
+              "Containers are unloaded on a set timeline, keeping downstream storage and delivery on schedule.",
+          },
+          {
+            image: "/images/services/warehouseicon.png",
+            title: "Warehouse-to-Port Coordination",
+            description:
+              "Storage and container handling are managed together, without separate providers to coordinate.",
+          },
+          {
+            image: "/images/services/truck.png",
+            title: "Inland Container Transport",
+            description:
+              "Containers move from the port to project sites, warehouses, and customers across the UAE.",
+          },
+          {
+            image: "/images/services/tracking.png",
+            title: "Shipment Tracking and Reporting",
+            description:
+              "Digital tracking shows container status from port arrival through final delivery.",
+          },
+          {
+            image: "/icons/timely-Delivery.png",
+            title: "Scalable Container Volume",
+            description:
+              "Handling capacity adjusts for seasonal peaks as well as steady, recurring shipments.",
+          },
+        ]}
+      />
+
       {/* SOLUTIONS */}
       <FreeZoneFeatureSection
         eyebrow="The OSS FZC Difference"
@@ -118,7 +160,7 @@ As a logistic shipping service built around container-based trade, OSS coordinat
               "Coordinators manage container de-stuffing, storage, and outbound delivery.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway Access",
             description:
               "Proximity to the E311 and E611 corridors supports fast inland distribution after port arrival.",
@@ -145,39 +187,39 @@ As a logistic shipping service built around container-based trade, OSS coordinat
         services={[
           {
             title: "Container Destuffing and Cross-Docking",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             alt: "Warehouse Companies in UAE by Open Yard Storage FZC",
             description:
               "Cargo moves from container arrival directly to outbound delivery, reducing storage and handling time.",
           },
           {
             title: "Sea Air Cargo & Logistics Coordination",
-            image: "/images/locations/sea-freight.jpg",
+            image: "/images/locations/sea-freight.webp",
             alt: "Cargo Freight Forwarders by Open Yard Storage FZC",
             description:
               "Combined ocean and air freight management under a single logistic shipping service.",
           },
           {
             title: "Inland Transport and Distribution",
-            image: "/images/services/inland-transport.jpg",
+            image: "/images/services/inland-transport.webp",
             description:
               "Container freight logistics extends beyond the port into regional inland delivery routes.",
           },
           {
             title: "Customs and Documentation Support",
-            image: "/images/locations/customer-support.jpg",
+            image: "/images/locations/customer-support.webp",
             description:
               "Coordinated processing reduces delays between container clearance and delivery.",
           },
           {
             title: "Full-Container and Part-Container Load Services",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description:
               "Flexible freight options for businesses of varying shipment volumes.",
           },
           {
             title: "Marine Logistics Services in Sharjah",
-            image: "/images/locations/marine-logistic.jpg",
+            image: "/images/locations/marine-logistic.webp",
             alt: "Marine Logistics Companies Sharjah by Open Yard Storage FZC",
             description:
               "Port-side coordination connecting vessel arrival to warehouse and delivery scheduling.",
@@ -201,7 +243,7 @@ As a logistic shipping service built around container-based trade, OSS coordinat
               "Cargo freight forwarders coordinate international shipments through container freight logistics.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
               "Raw materials and machinery move on scheduled container delivery windows.",
@@ -347,6 +389,18 @@ As a logistic shipping service built around container-based trade, OSS coordinat
           },
           {
             question:
+              "Does OSS provide container logistics transport in Sharjah from the port to the final destination?",
+            answer:
+              "Yes. OSS container shipping services in Sharjah cover port-side de-stuffing, storage, and inland container transport to the delivery site under one contract, so there is no separate port agent, warehouse, and trucking company to manage.",
+          },
+          {
+            question:
+              "Can container volume scale for businesses with seasonal demand?",
+            answer:
+              "Yes. Container handling capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+          },
+          {
+            question:
               "What operational standards does OSS follow across its container freight logistics?",
             answer:
               "OSS follows international supply chain safety standards, using certified equipment operators, defined health and safety protocols, and routine facility and fleet checks.",
@@ -360,7 +414,7 @@ As a logistic shipping service built around container-based trade, OSS coordinat
         description="Whether you need marine logistics services in Sharjah, combined sea air cargo & logistics, or full container freight logistics from port to delivery, OSS has the infrastructure and team to support it. Contact the OSS team for a logistics plan and quote."
         buttonText="Contact OSS for a Container Freight Logistics Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

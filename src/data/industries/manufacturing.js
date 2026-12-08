@@ -18,7 +18,7 @@ title:"Reliable Storage & Logistics Solutions for the Manufacturing Industry",
 subtitle:"Power Your Production with Smarter Logistics – Get a Custom Quote Today",
 buttonText:"Get Custom Quote",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 challenge:{
@@ -94,37 +94,37 @@ title:"Comprehensive Manufacturing Logistics Services",
 services:[
 {
 title:"Open Yard Storage for Industrial Materials",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure open yard storage designed for bulk manufacturing materials."
 },
 {
 title:"Heavy Equipment & Machinery Storage",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Safe and structured storage for heavy industrial equipment."
 },
 {
 title:"Raw Material Staging & Handling",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Efficient material staging to support production timelines."
 },
 {
 title:"Production Overflow & Inventory Buffering",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Flexible off-site storage for production overflow."
 },
 {
 title:"Inbound & Outbound Cargo Coordination",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Smooth cargo movement between suppliers and production sites."
 },
 {
 title:"Secure Industrial Storage Facilities",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Controlled storage environments for high-value assets."
 },
 {
 title:"Custom Logistics Solutions",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Tailored logistics strategies designed for manufacturing operations."
 }
 ]
@@ -205,7 +205,7 @@ cta:{
 title:"Strengthen Your Manufacturing Supply Chain Today",
 buttonText:"Speak to Our Manufacturing Logistics Experts",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

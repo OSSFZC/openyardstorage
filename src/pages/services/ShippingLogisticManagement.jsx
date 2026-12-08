@@ -24,24 +24,24 @@ export default function ShippingLogisticManagement() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Streamlining Logistics, Elevating Success."
+        eyebrow="Planning Every Leg of Your Supply Chain"
         title="Shipping and Logistic Management in the UAE"
-        subtitle="OSS provides shipping & logistic management services that connect warehousing, freight, and delivery under one provider. Trading firms, manufacturers, and e-commerce businesses use OSS to coordinate inbound storage, transport scheduling, and outbound delivery without managing multiple separate vendors."
+        subtitle="OSS provides shipping & logistic management for businesses that want one team planning how their cargo is stored, moved, and delivered. Trading firms, manufacturers, and e-commerce businesses use OSS to plan inbound receiving, book transport, and schedule outbound delivery from one desk instead of briefing several separate vendors."
         buttonText="Request a Shipping & Logistic Management Consultation"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
         title="Used by Businesses Coordinating Multi-Step Supply Chains"
-        description="Companies relying on OSS for shipping & logistic management include commodity trading firms, industrial manufacturers, FMCG distributors, and import-export operators who need consistent coordination across storage and transport."
+        description="Commodity trading firms, industrial manufacturers, FMCG distributors, and import-export operators use OSS for shipping & logistic management when they need one plan covering storage, freight bookings, and delivery dates."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Navigating the Complexities of Shipping and Logistics?"
         title="How Poor Shipping and Logistic Management Disrupts Supply Chains"
-        description="Businesses without centralized shipping & logistic management commonly face four problems"
+        description="When no single party plans the whole shipment, shipping & logistic management tends to break down in four ways"
         // description2="Fragmented supply chains often result in loss of control, impacting your bottom line. At OpenYard Storage, we understand these pressing challenges deeply. Our tailored solutions in Shipping And Logistic Management streamline operations, enhance transparency, and strengthen your supply chain."
         rightTitle="problem statement"
         rightBg="#C5F7FF"
@@ -49,22 +49,22 @@ export default function ShippingLogisticManagement() {
           {
             icon: FiClock,
             title: "Multiple disconnected vendors",
-            text: "Coordinating separate storage, freight, and customs providers creates communication gaps and delays.",
+            text: "Separate storage, freight, and customs providers each work to their own plan, so handovers slip and nobody owns the timeline.",
           },
           {
             icon: FiShuffle,
             title: "No unified shipment visibility",
-            text: "Tracking cargo across different systems makes it difficult to confirm real-time status.",
+            text: "Status sits in different vendor systems, so planners cannot confirm where cargo is or when it will arrive.",
           },
           {
             icon: FiTrendingUp,
-            title: "Inconsistent handling standards",
-            text: "Cargo passed between multiple third parties increases the risk of damage, loss, or delay.",
+            title: "Unclear accountability for cargo",
+            text: "Every extra third party in the chain is another handover where goods can be damaged, mislaid, or held up.",
           },
           {
             icon: FiDollarSign,
             title: "Higher administrative overhead: ",
-            text: "Managing separate contracts and invoices across providers adds unnecessary operational cost.",
+            text: "Several contracts, invoices, and contacts per shipment add management time that does not move cargo any faster.",
           },
         ]}
       />
@@ -72,73 +72,73 @@ export default function ShippingLogisticManagement() {
       <LeftalignedCards
         // eyebrow="OSS Shipping & Logistic Management"
         // title="Comprehensive Solutions for Every Step of the Supply Chain"
-        title="Streamlined Logistics for Better Business Operations"
-        description="OSS addresses each of these through centralized shipping & logistic management:"
+        title="One Plan for Storage, Freight, and Delivery"
+        description="OSS answers each problem by running the full chain through its own shipping & logistic management team:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "Single Point of Coordination",
             description:
-              "Storage, freight, and delivery are managed under one provider instead of multiple vendors.",
+              "One OSS team plans storage, freight, and delivery, so every shipment has a single owner.",
           },
           {
             image: "/images/services/truck.png",
             title: "Unified Tracking",
             description:
-              "A single WMS-based system tracks cargo from storage through final delivery.",
+              "The OSS WMS follows each consignment from warehouse location to delivery confirmation in one record.",
           },
           {
             image: "/images/services/warehouseicon.png",
-            title: "Consistent Handling Standards",
+            title: "Fewer Handovers",
             description:
-              "Cargo stays within the OSS network from warehouse to destination.",
+              "Goods stay with OSS from the warehouse floor to the destination, cutting third-party transfers.",
           },
           {
             image: "/images/locations/administrative.png",
             title: "Reduced Administrative Load",
             description:
-              "One contract and one point of contact cover the full logistics chain.",
+              "One contract and one account contact cover storage, freight bookings, and delivery.",
           },
         ]}
       />
 
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS Difference "
+        eyebrow="How OSS Manages Shipments"
         title="Shipping and Logistic Management Under One Provider"
-        subtitle="OSS operates a shipping & logistic management model that combines warehousing, freight coordination, and delivery scheduling into a single service. Businesses don't need to separately manage storage providers, freight forwarders, and last-mile delivery companies.
-Every shipping & logistic management contract through OSS is built around cargo type, shipment volume, and delivery timeline, so businesses get coordination matched to how their supply chain actually operates."
-        description="What businesses get from OSS's shipping & logistic management services"
+        subtitle="OSS runs shipping & logistic management as a single planned service: warehousing, freight coordination across sea, air, and road, and delivery scheduling are organised by one team. Businesses no longer need to brief a storage provider, a freight forwarder, and a delivery company separately for the same consignment.
+Each shipping & logistic management plan is built around cargo type, shipment volume, and delivery timeline, so the coordination follows how the client's supply chain actually runs rather than a fixed template."
+        description="What each client gets from the OSS shipping & logistic management model"
         features={[
           {
             image: "/images/services/tracking.png",
             title: "Barcode and RFID tracking ",
             description:
-              "inventory and shipment status are logged at each handling point.",
+              "each handling point is scanned and recorded, giving planners a current stock and shipment position.",
           },
           {
             image: "/icons/timely-Delivery.png",
             title: "Trained logistics coordinators ",
             description:
-              "dispatch and delivery are managed by staff familiar with each client's cargo requirements.",
+              "each account is handled by staff who know the client's cargo, schedules, and delivery requirements.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway access ",
             description:
-              "proximity to the E311 and E611 corridors supports fast regional distribution.",
+              "the E311 and E611 corridors give planners direct road links for regional distribution.",
           },
           {
-            image: "/images/services/time-manager.png",
+            image: "/images/services/time-manager.webp",
             title: "Flexible scheduling ",
             description:
-              "shipping & logistic management adjusts to seasonal demand and order volume.",
+              "shipping & logistic management plans are adjusted for seasonal demand and changing order volumes.",
           },
           {
             image: "/icons/Real-time.png",
             title: "End-to-end coordination ",
             description:
-              "inbound storage connects directly to outbound delivery without added transfer points.",
+              "receiving, storage, and dispatch are planned as one flow, with no extra transfer points in between.",
           },
         ]}
       />
@@ -150,81 +150,81 @@ Every shipping & logistic management contract through OSS is built around cargo 
         services={[
           {
             title: "Centralized Freight Coordination",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             alt:"Freezone Storage Space in Sharjah by Open Yard Storage FZC",
             description:
-              "Shipping and logistic management that combines warehousing and transport scheduling under one contract.",
+              "Shipping and logistic management that puts warehousing and transport bookings under one contract and one planning team.",
           },
           {
             title: "Cross-Docking and Distribution",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             alt:"Warehouse Companies in UAE by Open Yard Storage FZC",
             description:
-              "Cargo moves from inbound arrival directly to outbound delivery, reducing storage time and handling steps.",
+              "Where a shipment does not need storage, OSS plans it straight from inbound arrival to outbound delivery, saving handling steps.",
           },
           {
             title: "Customs and Documentation Support",
-            image: "/images/locations/customer-support.jpg",
+            image: "/images/locations/customer-support.webp",
             alt: "Shipping and Logistic Management by Open Yard Storage FZC",
             description:
-              "Coordinated processing to reduce delays between clearance and delivery.",
+              "Customs paperwork is planned alongside the freight booking, so clearance and delivery are not handled as separate jobs.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Logistics Reporting and Visibility",
+            image: "/images/services/shipment-tracking.webp",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
             description:
-              "Digital tracking gives clients visibility into cargo location and delivery status across the full logistics chain.",
+              "Clients see cargo location and delivery status across every leg, with reports drawn from the same WMS records.",
           },
           {
             title: "Fleet and Route Scheduling",
-            image: "/images/locations/fleet-reoute.jpg",
+            image: "/images/locations/fleet-reoute.webp",
             alt: "Shipping and Logistic Management by Open Yard Storage FZC",
             description:
-              "Dispatch coordination for scheduled and on-demand freight movement.",
+              "Transport is planned against delivery dates, covering both scheduled runs and on-demand dispatch.",
           },
           {
             title: "Inventory and Storage Integration",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             description:
-              "Warehousing is managed as part of the same shipping & logistic management contract, not a separate service.",
+              "Warehousing sits inside the same shipping & logistic management plan, so stock levels feed directly into dispatch decisions.",
           },
         ]}
       />
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry Section"
+        eyebrow="Sector-Specific Logistics Planning"
         title="Shipping & Logistic Management Across Five Business Sectors"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "FMCG and General Trading",
             description:
-              "Coordinated freight and storage support consistent product replenishment cycles.",
+              "Freight and storage are planned around regular product replenishment cycles.",
           },
           {
             image: "/images/services/truck.png",
             title: "Industrial Manufacturing",
             description:
-              "Raw materials and finished machinery move on scheduled delivery windows.",
+              "Inbound raw materials and outbound machinery are booked against production and delivery dates.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Shipping & logistic management scales with order volume during peak sales periods.",
+              "Shipping & logistic management plans are scaled up for peak sales periods and back down afterwards.",
           },
           {
             image: "/images/locations/construction.png",
             title: "Construction and Infrastructure",
             description:
-              "Heavy materials and equipment move on coordinated storage-to-site schedules.",
+              "Heavy materials and equipment are released from storage to match site schedules.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             title: "Import and Export Operators",
             description:
-              "Centralized coordination shortens the transit chain for international cargo.",
+              "One coordinator for storage, customs, and freight shortens the chain for international cargo.",
           },
         ]}
       />
@@ -232,27 +232,27 @@ Every shipping & logistic management contract through OSS is built around cargo 
       <FreeZoneFeatureSection
         eyebrow="Free Zone Storage "
         title="Free Zone Coordination Within Shipping & Logistic Management"
-        description="Businesses trading internationally need shipping & logistic management that accounts for customs and duty processing. OSS coordinates storage and freight close to the SAIF Zone and Hamriyah Free Zone, keeping duty-efficient handling built into the same logistics contract rather than managed separately."
+        description="International trade adds customs and duty steps to every shipment, so shipping & logistic management has to plan for them. OSS manages storage and freight close to the SAIF Zone and Hamriyah Free Zone, building duty-efficient handling into the same logistics contract instead of arranging it separately."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Performance That Drives Reliable Logistics"
-        subtitle="Proven warehousing and logistics capabilities backed by measurable operational results."
+        title="Numbers Behind OSS Logistics Management"
+        subtitle="Operating figures from the warehousing and transport network that OSS plans and manages."
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Of storage space planned and managed by OSS.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and retail clients.",
+            description: "Manufacturers, traders, and retailers using OSS logistics.",
           },
           {
             value: 99.9,
@@ -266,13 +266,13 @@ Every shipping & logistic management contract through OSS is built around cargo 
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Handled through OSS receiving and dispatch each month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "CCTV monitoring and automated fire suppression at OSS sites.",
           },
         ]}
       />
@@ -284,13 +284,13 @@ Every shipping & logistic management contract through OSS is built around cargo 
             title: "About Us",
             subtitle: "Shipping & Logistic Management Experience in the UAE",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, offering shipping & logistic management that combines warehousing, freight, and delivery under one service. OSS invests in fleet coordination, digital tracking systems, and trained dispatch staff to keep supply chains moving without gaps.\n\n Clients using OSS for shipping & logistic management get dedicated account management, flexible contracts, and a logistics team focused on coordination across every step of the supply chain.",
+              "OSS has worked as a storage and logistics provider in the UAE since 2006, offering shipping & logistic management that brings warehousing, freight, and delivery into one service. OSS invests in fleet coordination, digital tracking systems, and trained dispatch staff so that plans hold from receiving through to delivery.\n\n Clients using OSS for shipping & logistic management get a dedicated account manager, flexible contract terms, and a logistics team that coordinates each step of the supply chain.",
           },
           {
             title: "Our Team",
             subtitle: "Staff Coordinating Every Step of the Logistics Chain",
             description:
-              "OSS shipping & logistic management is run by dispatch coordinators, warehouse technicians, and logistics analysts who manage storage placement, route scheduling, and delivery confirmation under one unified process.",
+              "Shipping & logistic management at OSS is carried out by dispatch coordinators, warehouse technicians, and logistics analysts who plan storage placement, route schedules, and delivery confirmation as one process.",
           },
         ]}
       />
@@ -304,61 +304,61 @@ Every shipping & logistic management contract through OSS is built around cargo 
             question:
               "What does shipping & logistic management with OSS include?",
             answer:
-              "It combines warehousing, freight coordination, customs support, and delivery scheduling under one contract, instead of requiring businesses to manage separate providers for each step.",
+              "OSS plans and runs warehousing, freight coordination, customs documentation, and delivery scheduling under one contract, so businesses do not manage a separate provider for each step.",
           },
           {
             question:
               "How is cargo tracked across the shipping & logistic management process?",
             answer:
-              "A cloud-based WMS logs every item by barcode, giving clients visibility into storage status, transit location, and delivery confirmation in one system.",
+              "Every item is barcode-logged in a cloud-based WMS, so storage position, transit status, and delivery confirmation sit in one system that clients can check.",
           },
           {
             question:
-              "What cargo types does OSS handle within its logistics services?",
+              "Which cargo types can OSS plan and manage?",
             answer:
-              "OSS manages general trading commodities, industrial equipment, machinery, and palletized commercial goods. Non-hazardous cargo follows standard handling, while specialized items follow separate safety procedures.",
+              "OSS manages general trading commodities, industrial equipment, machinery, and palletized commercial goods within its logistics plans. Standard procedures cover non-hazardous goods, and specialized cargo is handled under separate safety procedures.",
           },
           {
             question:
-              "Does OSS handle both scheduled and on-demand freight movement?",
+              "Can a shipping & logistic management plan include both scheduled and on-demand freight?",
             answer:
-              "Yes. Shipping & logistic management includes both fixed-schedule freight and on-demand dispatch for urgent shipments.",
+              "Yes. Regular shipments run on fixed schedules, and urgent consignments can be dispatched on demand within the same plan.",
           },
           {
             question:
-              "What are the contract terms for shipping & logistic management services?",
+              "What contract terms are available for shipping & logistic management?",
             answer:
-              "OSS offers monthly short-term agreements for seasonal demand and multi-year contracts for steady, ongoing logistics needs.",
+              "OSS offers short-term monthly agreements suited to seasonal needs and multi-year contracts for steady, ongoing logistics requirements.",
           },
           {
             question:
-              "How does centralized logistics management reduce operational costs?",
+              "Why does managing logistics through one provider cut costs?",
             answer:
-              "Combining storage, freight, and delivery under one contract reduces administrative overhead and avoids the inefficiencies of coordinating multiple separate vendors.",
+              "Fewer contracts, invoices, and handovers mean less administrative work and fewer of the delays that come from coordinating several vendors.",
           },
           {
             question:
               "Can shipping & logistic management scale during peak demand periods?",
             answer:
-              "Yes. Freight and storage capacity adjust to order volume, supporting businesses through seasonal or high-demand periods.",
+              "Yes. Storage and freight capacity are planned around order volume, so plans can be expanded for seasonal or high-demand periods.",
           },
           {
             question:
-              "Does OSS support customs and free zone coordination as part of its logistics management?",
+              "Are customs and free zone steps part of the logistics plan?",
             answer:
-              "Yes. Storage and freight near the SAIF Zone and Hamriyah Free Zone are coordinated within the same logistics contract to reduce customs delays.",
+              "Yes. OSS coordinates storage and freight near the SAIF Zone and Hamriyah Free Zone within the same contract, helping limit delays between customs clearance and delivery.",
           },
           {
             question:
-              "What security measures protect cargo during shipping & logistic management?",
+              "How is cargo kept secure during shipping & logistic management?",
             answer:
-              "Facilities use 24/7 video monitoring, alarm systems, biometric and card-controlled access, and Civil Defense-approved fire suppression systems.",
+              "OSS facilities are protected by 24/7 video monitoring, alarm systems, biometric and card-based access control, and fire suppression systems approved by Civil Defense.",
           },
           {
             question:
-              "What operational standards does OSS follow across its logistics services?",
+              "What operating standards apply to OSS logistics management?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined health and safety protocols, and routine facility and fleet checks.",
+              "OSS works to international supply chain safety standards, with certified equipment operators, set health and safety protocols, and regular checks on its facilities and fleet.",
           },
         ]}
       />
@@ -366,10 +366,10 @@ Every shipping & logistic management contract through OSS is built around cargo 
       {/* CTA */}
       <CTASection
         title="Simplify Your Supply Chain with One Logistics Partner"
-        description="Whether you need centralized freight coordination, integrated warehousing, or full shipping & logistic management, OSS has the infrastructure and team to support it. Contact the OSS team for a logistics plan and quote."
+        description="Whether you need freight coordination, integrated warehousing, or complete shipping & logistic management, OSS has the facilities and team to plan and run it. Send OSS your shipment details to receive a logistics plan and quote."
         buttonText="Contact OSS for a Shipping & Logistic Management Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

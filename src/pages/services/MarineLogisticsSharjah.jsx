@@ -33,7 +33,7 @@ export default function MarineLogisticsSharjah() {
         subtitle="Partner with Us for Unmatched Efficiency in Marine Logistics. Contact Us Today!"
         buttonText="Contact Us"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -82,12 +82,12 @@ export default function MarineLogisticsSharjah() {
             description: "Flawless coordination across all logistics processes."
           },
           {
-            image: "/icons/custom.png",
+            image: "/icons/Regulatory-exper.png",
             title: "Adaptive Solutions",
             description: "Customized strategies for every unique need."
           },
           {
-            image: "/icons/support.png",
+            image: "/icons/call.png",
             title: "Real-time Tracking",
             description: "Stay informed with our state-of-the-art tracking system."
           },
@@ -106,27 +106,27 @@ export default function MarineLogisticsSharjah() {
         services={[
           {
             title: "Cargo Management",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Robust management ensuring efficiency."
           },
           {
             title: "Custom Brokerage",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Expert handling of all documentation."
           },
           {
             title: "Freight Forwarding",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Seamless movement of goods without delays."
           },
           {
             title: "Warehousing Solutions",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Secure storage solutions tailored to your needs."
           },
           {
             title: "Distribution Services",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "End-to-end distribution with precision and care."
           }
         ]}
@@ -224,7 +224,7 @@ export default function MarineLogisticsSharjah() {
         title="Ready to Transform Your Marine Logistics Experience?"
         buttonText="Contact Us for Tailored Solutions Today"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

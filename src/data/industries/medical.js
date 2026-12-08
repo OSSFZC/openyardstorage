@@ -25,7 +25,7 @@ const medicalData = {
       "OSS provides secure warehousing and medical equipment freight services, combining controlled storage with integrated air and sea freight to support reliable healthcare logistics across the UAE and international destinations.",
     buttonText: "Request a Medical Storage Quote",
     buttonLink: "#story",
-    backgroundImage: "/images/industries/medical-bg.jpg",
+    backgroundImage: "/images/industries/medical-bg.webp",
   },
 
   challenge: {
@@ -78,7 +78,7 @@ const medicalData = {
           "dedicated freight coordination reduces the unpredictability of ad hoc bookings.",
       },
       {
-        image: "/images/services/offer.png",
+        image: "/images/services/offer.webp",
         title: "Documentation support",
         description:
           "export paperwork and customs requirements are managed as part of the shipping process.",
@@ -114,7 +114,7 @@ const medicalData = {
           "staff manage documentation, loading, and dispatch scheduling for sensitive shipments.",
       },
       {
-        image: "/images/services/track.png",
+        image: "/images/services/track.webp",
         title: "Port and airport connectivity",
         description:
           "direct access to major transport corridors supports fast transfer from storage to departure points.",
@@ -140,37 +140,37 @@ const medicalData = {
     services: [
       {
         title: "Controlled Storage for Medical Equipment",
-        image: "/images/warehouse.jpg",
+        image: "/images/warehouse.webp",
         description:
           "Warehousing designed to hold medical devices and healthcare supplies securely ahead of dispatch.",
       },
       {
         title: "Export Documentation and Customs Support",
-        image: "/images/services/bill-of-entry.jpg",
+        image: "/images/services/bill-of-entry.webp",
         description:
           "Paperwork and clearance handling built into the shipping process to reduce delays at the port or airport.",
       },
       {
         title: "Warehouse-to-Port Coordination",
-        image: "/images/services/security.jpg",
+        image: "/images/services/security.webp",
         description:
           "Storage and outbound freight are managed together, removing the need to coordinate separate providers.",
       },
       {
         title: "Full and Part Shipment Options",
-        image: "/images/services/logistics.jpg",
+        image: "/images/services/logistics.webp",
         description:
           "Flexible storage and freight capacity so healthcare businesses only pay for the space their shipment requires.",
       },
       {
         title: "Shipment Tracking and Reporting",
-        image: "/images/services/maintenance.jpg",
+        image: "/images/services/maintenance.webp",
         description:
           "Digital tracking gives healthcare businesses visibility into shipment status from storage through international arrival.",
       },
       {
         title: "Combined Sea and Air Coordination",
-        image: "/images/services/ocean-freight.png",
+        image: "/images/services/ocean-freight.webp",
         description:
           "Medical businesses can pair sea freight for bulk equipment with air freight for urgent shipments under the same provider.",
       },
@@ -188,13 +188,13 @@ const medicalData = {
           "commodity shipments move faster with dedicated storage and dispatch coordination.",
       },
       {
-        image: "/images/locations/factory.png",
+        image: "/images/locations/factory.webp",
         title: "Industrial Manufacturing",
         description:
           "components and finished goods move on scheduled freight lanes.",
       },
       {
-        image: "/images/industries/protection.png",
+        image: "/images/industries/protection.webp",
         title: "Healthcare and Pharmaceutical",
         description:
           "hospital supplies, devices, and pharmaceutical shipments benefit from a dedicated medical equipment freight service and logistics setup rather than general cargo handling.",
@@ -349,7 +349,7 @@ const medicalData = {
       "Whether you need standalone storage for medical supplies or a combined service that pairs warehousing with sea and air freight dispatch, OSS has the infrastructure and experience to support hospital suppliers, device distributors, and pharmaceutical importers. Contact the OSS team for a storage and shipping schedule quote.",
     buttonText: "Contact OSS for a Medical Storage Quote",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/services/Explore-More.jpg",
+    backgroundImage: "/images/services/Explore-More.webp",
   },
 };
 

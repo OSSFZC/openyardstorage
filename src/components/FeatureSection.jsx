@@ -18,9 +18,9 @@ export default function FeatureSection({
           </div>
         )}
         {/* Title */}
-        <h3 className="text-3xl md:text-4xl font-semibold text-gray-800">
+        <h2 className="text-3xl md:text-4xl font-semibold text-gray-800">
           {title}
-        </h3>
+        </h2>
 
         <p className="mt-4 text-gray-600 text-sm md:text-base leading-relaxed">
           {subtitle}
@@ -45,7 +45,7 @@ export default function FeatureSection({
               className="w-full sm:w-[calc(50%-2.5rem)] md:w-[calc(25%-2.5rem)] flex flex-col items-center text-center"
             >
               <div className="mb-4">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.alt || item.title}
                   className="w-14 h-14 object-contain mx-auto"

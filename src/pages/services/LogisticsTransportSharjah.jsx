@@ -24,121 +24,121 @@ export default function LogisticsTransportSharjah() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Your Trusted Partner in Sharjah Logistics"
+        eyebrow="Inland Distribution From Sharjah"
         title="Logistics and Transport Service in Sharjah"
-        subtitle="OSS delivers a dependable logistics transport service in Sharjah for businesses that need warehousing and distribution moved under one coordinated operation. Combined with the OSS storage network, transport fleets connect inventory directly to inbound and outbound delivery, so businesses don't need to manage separate warehousing and trucking providers for the same shipment"
+        subtitle="OSS provides a logistics transport service in Sharjah for businesses that need stored goods distributed to customers, outlets, and sites on a dependable schedule. Because the transport fleet works from the OSS storage network, inventory goes straight from the warehouse onto delivery routes, so businesses don't have to manage a separate warehouse and trucking company for the same order."
         buttonText="Request a Logistics Transport Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Open-yard-storage.jpeg"
+        backgroundImage="/images/services/Open-yard-storage.webp"
         s
       />
 
       <TrustedSlider
-        title="Used by Businesses Moving Goods Across the UAE"
-        description="Companies relying on OSS for transport and distribution include manufacturers with regular production output, retailers managing multi-location stock transfers, and trading firms that need scheduled inland delivery across the Emirates."
+        title="Used by Businesses Distributing Goods Across the Emirates"
+        description="Manufacturers with regular production output, retailers moving stock between several locations, and trading firms with scheduled inland deliveries use OSS to distribute goods across the Emirates."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Experiencing Delays and Inefficiencies?"
         title="Why Distribution Needs a Reliable Logistics Transport Service in Sharjah"
-        description="Businesses without a coordinated approach to inland freight movement commonly face four problems:"
+        description="Distribution without a coordinated transport plan tends to break down in four places:"
         // description2="OSS FZC offers refined solutions for these prevalent issues, providing smooth, reliable logistics transport service in Sharjah tailored to your business needs. Partner with us to streamline your operations and enhance productivity with our expertise and advanced technologies."
         rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiTrendingUp,
-            title: "Disconnected Storage and Transport Booking",
-            text: "Coordinating separate warehousing and trucking providers adds handling steps before goods even leave the facility.",
+            title: "Warehouse and Trucking Booked Separately",
+            text: "Arranging storage and delivery with different companies adds handling steps before orders even leave the building.",
           },
           {
             icon: FiClock,
-            title: "Inconsistent Delivery Scheduling",
-            text: "Ad hoc transport bookings without a fixed fleet partner lead to unpredictable pickup and drop-off windows.",
+            title: "Unpredictable Delivery Windows",
+            text: "Without a regular fleet partner, ad hoc bookings make pickup and drop-off times hard to plan.",
           },
           {
             icon: FiSettings,
             title: "Limited Fleet Flexibility",
-            text: "Businesses with mixed cargo, from pallets to full loads, struggle to find a single provider that can handle both.",
+            text: "Order sizes range from a few pallets to full loads, and few providers cover both from one place.",
           },
           {
             icon: FiEye,
             title: "Poor Visibility During Transit",
-            text: "Once goods leave the warehouse, businesses often lose track of delivery status until arrival.",
+            text: "After dispatch, many businesses cannot see delivery progress until the goods arrive.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Transport Solutions That Keep Your Deliveries Moving"
-        description="OSS addresses each of these directly:"
+        title="Distribution Built Around Your Delivery Routes"
+        description="Here is how OSS tackles each distribution problem:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and transport",
+            title: "Stock and delivery in one place",
             description:
-              "Inventory is stored and dispatched under a single coordinated operation.",
+              "Goods are stored and sent out on delivery routes by the same operation.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable delivery scheduling",
+            title: "Planned delivery routes",
             description:
-              "A dedicated fleet reduces the unpredictability of ad hoc bookings.",
+              "Regular runs by the OSS fleet replace the guesswork of booking trucks one order at a time.",
           },
           {
             image: "/images/services/truck.png",
             title: "Flexible vehicle capacity",
             description:
-              "Small consignments and full truckloads are both supported from the same facility.",
+              "Small orders and full truckloads both go out from the same facility.",
           },
           {
             image: "/images/services/online-test.png",
             title: "In-transit tracking",
             description:
-              "Delivery status is visible from warehouse dispatch through final drop-off.",
+              "Clients can follow each delivery from warehouse dispatch to final drop-off.",
           },
         ]}
       />
 
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS Difference"
+        eyebrow="Why Distribute With OSS"
         title="Logistics Transport Service in Sharjah Built Around Warehousing Coordination"
-        subtitle="OSS operates a logistics transport service in Sharjah that integrates warehousing with inland distribution, allowing cargo to move directly from storage to delivery without relying on separate storage and trucking providers. This reduces handling, improves efficiency, and keeps shipments moving on schedule. Transport solutions are planned around cargo type, delivery frequency, and destination, helping businesses maintain reliable distribution across the UAE.
+        subtitle="OSS runs a logistics transport service in Sharjah that links warehousing with inland distribution, so goods travel from storage to the customer without a hand-off between a storage company and a trucking company. Fewer handovers mean less handling and deliveries that stay on schedule. Routes are planned around cargo type, delivery frequency, and destination, helping businesses keep distribution steady across the UAE.
 
-Fleet capacity is aligned with each client's shipping patterns, ensuring vehicles are available when inventory is ready for dispatch instead of relying on last-minute bookings. For businesses managing deliveries to multiple locations, OSS provides a single point of coordination for both storage and transport, simplifying logistics management, reducing administrative effort, and creating a more efficient supply chain from warehouse to final destination."
-        description="What businesses get from OSS's transport and warehousing coordination:"
+Vehicle capacity is matched to each client's ordering pattern, so trucks are ready when stock is due out rather than booked at the last minute. For businesses supplying several locations, OSS acts as one point of contact for storage and delivery, cutting administrative work and giving a clearer line from warehouse shelf to final destination."
+        description="What businesses get from distributing through OSS:"
         features={[
           {
             image: "/images/services/tracking.png",
-            title: "Barcode and RFID Tracking",
+            title: "Scan-Based Delivery Records",
             description:
-              "Shipment status is logged at each handling point, from warehouse dispatch through delivery confirmation.",
+              "Orders are scanned as they are picked, loaded, and delivered, keeping a clear record of every drop.",
           },
           {
             image: "/images/services/logistic.png",
-            title: "Trained Dispatch Coordinators",
+            title: "Route and Dispatch Coordinators",
             description:
-              "Staff manage loading, routing, and scheduling for recurring and one-off deliveries.",
+              "Staff plan loading, routes, and drop sequences for repeat and one-off deliveries.",
           },
           {
-            image: "/images/services/track.png",
-            title: "Highway Connectivity",
+            image: "/images/services/track.webp",
+            title: "Access to Major Corridors",
             description:
-              "Direct access to major transport corridors supports fast movement across Sharjah and neighboring Emirates.",
+              "Main road links support delivery runs across Sharjah and into the neighboring Emirates.",
           },
           {
             image: "/images/services/truck.png",
             title: "Flexible Fleet Options",
             description:
-              "Small vans, mid-size trucks, and full trailers are all available depending on load size.",
+              "Small vans, mid-size trucks, and full trailers are matched to the size of each delivery.",
           },
           {
-            image: "/images/industries/product-testing.png",
-            title: "Consolidated Warehousing and Dispatch",
+            image: "/images/industries/product-testing.webp",
+            title: "One Contract for Storage and Delivery",
             description:
-              "Storage and transport are managed under a single contract.",
+              "Warehousing and distribution are covered by a single agreement.",
           },
         ]}
       />
@@ -146,83 +146,83 @@ Fleet capacity is aligned with each client's shipping patterns, ensuring vehicle
       {/* SERVICES */}
       <ServiceGridSection
         eyebrow="Services"
-        title="Transport and Distribution Offerings"
+        title="Distribution Services From Sharjah"
         services={[
           {
             title: "Scheduled Inland Distribution",
-            image: "/images/services/inland-transport.jpg",
+            image: "/images/services/inland-transport.webp",
             description:
-              "Planned delivery routes connecting Sharjah warehouses with destinations across the UAE, providing dependable transport for businesses with recurring distribution requirements.",
+              "Planned routes link Sharjah warehouses with delivery points across the UAE for businesses that ship on a regular cycle.",
           },
           {
-            title: "On-Demand Freight Movement",
-            image: "/images/services/land-transportation.png",
+            title: "Unscheduled and Urgent Deliveries",
+            image: "/images/services/land-transportation.webp",
             alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
             description:
-              "Flexible transport services for urgent deliveries, one-off shipments, and time-sensitive stock transfers between warehouses, customers, and commercial locations.",
+              "Extra delivery runs for rush orders, single consignments, and stock transfers between warehouses, customers, and shops.",
           },
           {
-            title: "Warehouse-to-Delivery Coordination",
-            image: "/images/services/security.jpg",
+            title: "Shelf-to-Customer Coordination",
+            image: "/images/services/security.webp",
             description:
-              "Storage and outbound transport are managed under one coordinated service, reducing handling, simplifying logistics, and removing the need for multiple providers.",
+              "Stored inventory is released and delivered by one team, removing the need to brief a separate carrier for each order.",
           },
           {
             title: "Full and Part Load Options",
-            image: "/images/services/customs-inspection.jpg",
+            image: "/images/services/customs-inspection.webp",
             alt: "Logistics Transport Service in Sharjah by Open Yard Storage FZC",
             description:
-              "Flexible vehicle capacity allows businesses to transport full or smaller loads while paying only for the space their cargo requires.",
+              "Vehicle capacity is matched to order size, so businesses pay for the space their goods actually use.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Delivery Tracking and Proof of Delivery",
+            image: "/images/services/shipment-tracking.webp",
             description:
-              "Digital tracking provides real-time visibility into shipment location, delivery progress, and proof of delivery.",
+              "Digital tracking shows where each delivery is, how the route is progressing, and when goods have been received.",
           },
           {
             title: "Multi-Location Distribution Support",
-            image: "/images/services/Open-yard-storage.jpeg",
+            image: "/images/services/Open-yard-storage.webp",
             alt: "Logistics Transport Service in Sharjah by Open Yard Storage FZC",
             description:
-              "Coordinated transport for businesses delivering to multiple retail outlets, warehouses, production facilities, or customer locations across Sharjah and the UAE.",
+              "Delivery planning for businesses supplying several retail outlets, warehouses, production sites, or customer addresses across Sharjah and the UAE.",
           },
         ]}
       />
 
       <CardsFeatures
         eyebrow=""
-        title="Transport Support Across Five Business Sectors"
+        title="Distribution Support for Five Business Sectors"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Inland distribution keeps commodity stock moving between storage and buyers.",
+              "Commodity stock moves from storage to buyers on regular inland runs.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Components and finished goods move on scheduled delivery routes to production sites.",
+              "Components and finished goods reach production sites on planned delivery routes.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Controlled, scheduled transport supports time-sensitive stock movement.",
+              "Scheduled, controlled deliveries suit time-sensitive stock.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Regular replenishment runs keep shelves and fulfillment centers stocked.",
+              "Replenishment runs keep store shelves and fulfillment centers stocked.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Equipment and parts move reliably to support active project timelines.",
+              "Parts and equipment are delivered in step with active project timelines.",
           },
         ]}
       />
@@ -230,39 +230,39 @@ Fleet capacity is aligned with each client's shipping patterns, ensuring vehicle
       <FreeZoneFeatureSection
         eyebrow="Free Zone Storage "
         title="Free Zone Access Supporting Transport Operations"
-        description="Businesses moving goods across the UAE need customs processing that keeps pace with delivery schedules. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving transport clients duty-efficient handling built directly into the distribution process rather than managed as a separate step."
+        description="Goods distributed across the UAE often need customs steps cleared before delivery. OSS storage is close to the SAIF Zone and Hamriyah Free Zone, so distribution clients get duty-efficient handling as part of the delivery process rather than as an extra task."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Achievement Stats "
+        title="Distribution Network in Numbers"
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Of storage behind the OSS distribution network.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Manufacturers, traders, and exporters distributing with OSS.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Sent out on OSS delivery routes every month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Round-the-clock video monitoring plus automated fire suppression.",
           },
           {
             value: 3,
@@ -282,13 +282,13 @@ Fleet capacity is aligned with each client's shipping patterns, ensuring vehicle
             subtitle:
               "Transport Experience Built Around Reliability and Coordination",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, developing its transport fleet alongside its wider warehousing and freight services. Predictable scheduling, warehouse-to-delivery coordination, and route-specific handling are built into how OSS structures every distribution arrangement. \n\n Clients using OSS for a logistics transport service in Sharjah get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating recurring and one-off deliveries across the Emirates. Over nearly two decades of operation, OSS has built the vehicle capacity, driver expertise, and warehouse-to-road processes needed to keep delivery windows consistent even as client volumes grow.",
+              "OSS has been a storage and logistics provider in the UAE since 2006, growing its transport fleet alongside its warehousing and freight services. Predictable scheduling, warehouse-to-delivery coordination, and route-specific handling are part of how OSS sets up every distribution arrangement. \n\n Clients using OSS for a logistics transport service in Sharjah get dedicated account management, flexible scheduling, and a team experienced in running recurring and one-off deliveries across the Emirates. Over nearly two decades, OSS has developed the vehicle capacity, driver experience, and warehouse-to-road processes needed to keep delivery windows consistent as client volumes grow.",
           },
           {
             title: "Our Team",
             subtitle: "Staff Coordinating Distribution and Delivery",
             description:
-              "OSS transport operations are run by dispatch coordinators, route planners, and warehouse technicians who manage loading, scheduling, and delivery confirmation for goods moving through Sharjah and across the UAE.",
+              "OSS distribution is run by dispatch coordinators, route planners, and warehouse technicians who handle loading, delivery scheduling, and proof of delivery for goods moving through Sharjah and across the UAE.",
           },
         ]}
       />
@@ -296,74 +296,74 @@ Fleet capacity is aligned with each client's shipping patterns, ensuring vehicle
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Logistics and Transport in Sharjah"
+        title="Questions About Distribution and Delivery in Sharjah"
         faqs={[
           {
             question:
               "Does OSS offer a logistics transport service in Sharjah?",
             answer:
-              "Yes. OSS coordinates inland transport alongside its wider warehousing and freight services, giving businesses a dependable option for scheduled and on-demand distribution.",
+              "Yes. OSS runs inland distribution from its storage network alongside its warehousing and freight services, covering both scheduled and on-demand deliveries.",
           },
           {
-            question: "Does OSS combine warehousing with transport dispatch?",
+            question: "Can stored stock be delivered straight from the OSS warehouse?",
             answer:
-              "Yes. Storage and transport are managed under a single contract, removing the need to coordinate separate storage and trucking providers.",
+              "Yes. Storage and delivery run under a single contract, so there is no need to arrange a separate trucking company for outbound orders.",
           },
           {
-            question: "Can businesses schedule recurring deliveries with OSS?",
+            question: "Can businesses set up regular delivery routes with OSS?",
             answer:
-              "Yes. Recurring inland routes can be set up for businesses that need predictable pickup and delivery windows across Sharjah and the wider UAE.",
-          },
-          {
-            question:
-              "What vehicle sizes are available for transport bookings?",
-            answer:
-              "OSS offers small vans, mid-size trucks, and full trailers, so shipments of any size can be matched to the right vehicle.",
-          },
-          {
-            question: "How is cargo tracked once it leaves the warehouse?",
-            answer:
-              "A digital tracking system provides visibility into delivery status from dispatch through drop-off confirmation.",
+              "Yes. Recurring inland routes can be arranged for businesses that need predictable pickup and drop-off windows across Sharjah and the wider UAE.",
           },
           {
             question:
-              "What cargo types can be moved through OSS's transport service?",
+              "Which vehicle sizes can be used for deliveries?",
             answer:
-              "OSS moves general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+              "Small vans, mid-size trucks, and full trailers are available, so each delivery can be matched to a suitable vehicle.",
           },
           {
-            question: "What are the contract terms for transport clients?",
+            question: "Can I follow a delivery after it leaves the warehouse?",
             answer:
-              "OSS offers monthly short-term agreements for occasional deliveries and multi-year contracts for businesses with recurring distribution needs.",
-          },
-          {
-            question:
-              "Does OSS support free zone coordination for transport clients?",
-            answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the distribution process.",
+              "Yes. Digital tracking shows delivery progress from dispatch until drop-off is confirmed.",
           },
           {
             question:
-              "Can transport capacity scale for businesses with seasonal demand?",
+              "What goods can OSS distribute?",
             answer:
-              "Yes. Fleet capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+              "OSS distributes general trading commodities, industrial components, and palletized commercial goods. Non-hazardous goods are handled under standard procedures, and specialized items are subject to their own safety procedures.",
+          },
+          {
+            question: "What contract terms suit occasional or regular deliveries?",
+            answer:
+              "Monthly agreements cover occasional or short-term deliveries, and multi-year contracts suit businesses with recurring distribution needs.",
           },
           {
             question:
-              "What operational standards does OSS follow for logistics and transport?",
+              "Are free zone goods included in the distribution service?",
             answer:
-              "OSS follows international supply chain safety standards, using certified drivers and equipment operators, defined loading protocols, and routine vehicle checks.",
+              "Yes. OSS storage near the SAIF Zone and Hamriyah Free Zone allows duty-efficient handling within the distribution process.",
+          },
+          {
+            question:
+              "Can delivery capacity grow during seasonal peaks?",
+            answer:
+              "Delivery schedules can be adjusted to seasonal order volumes, with fleet capacity planned to match busier periods.",
+          },
+          {
+            question:
+              "What safety standards apply to OSS deliveries?",
+            answer:
+              "OSS distribution follows international supply chain safety standards, using certified drivers and equipment operators, defined loading protocols, and routine vehicle checks.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Goods with a Coordinated Transport Partner"
-        description="Whether you need standalone inland transport or a combined service that pairs warehousing with distribution, OSS has the infrastructure and experience to support it. Contact the OSS team for a delivery schedule and quote."
+        title="Distribute Goods Across the UAE With OSS"
+        description="Whether you need standalone inland delivery or a combined service that pairs warehousing with distribution, OSS has the facilities and experience to support it. Get in touch with the OSS team for a delivery schedule and quote."
         buttonText="Contact OSS for a Logistics Transport Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

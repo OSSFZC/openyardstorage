@@ -10,7 +10,7 @@ export default function TrinidadDrilling() {
 <>
     <InnerHero
            
-            backgroundImage="/images/industries/medical-bg.jpg"
+            backgroundImage="/images/industries/medical-bg.webp"
           title="Coming Soon.. " /> 
     
     

@@ -33,7 +33,7 @@ export default function ContainerCrossStuffing() {
         subtitle="Unlock streamlined solutions for your cargo today. Contact us now!"
         buttonText="Contact Us for Tailored Solutions Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/container-cross-stuffing.jpeg"
+        backgroundImage="/images/services/container-cross-stuffing.webp"
       />
 
       <TrustedSlider />
@@ -106,31 +106,31 @@ export default function ContainerCrossStuffing() {
         services={[
           {
             title: "Container Cross Stuffing",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description:
               "Safe and efficient cargo transfer between containers.",
           },
           {
             title: "Cargo Consolidation & Deconsolidation",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description:
               "Optimized handling for mixed and bulk shipments.",
           },
           {
             title: "Customs Coordination Support",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description:
               "Smooth documentation and compliance assistance for cargo movement.",
           },
           {
             title: "Warehouse & Storage Support",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description:
               "Secure temporary storage during cross stuffing operations.",
           },
           {
             title: "Cargo Inspection & Securing",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description:
               "Professional cargo checking, palletizing, and load stabilization services.",
           },
@@ -228,7 +228,7 @@ export default function ContainerCrossStuffing() {
         title="Ready to Transform Your Logistics Operations?"
         buttonText="Contact Us for Tailored Solutions Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

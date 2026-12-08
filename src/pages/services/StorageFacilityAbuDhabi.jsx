@@ -29,7 +29,7 @@ export default function StorageFacilityAbuDhabi() {
         subtitle="OSS provides secure, scalable warehousing in Sharjah for Abu Dhabi businesses, helping trading, manufacturing, and import-export companies store inventory efficiently while reducing costs and ensuring reliable transport to Abu Dhabi."
         buttonText="Request an Abu Dhabi Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -73,13 +73,13 @@ export default function StorageFacilityAbuDhabi() {
         // description="What businesses get from renting small storage with OSS:"
         features={[
           {
-            image: "/images/locations/money.png",
+            image: "/images/locations/money.webp",
             title: "Lower-cost regional storage ",
             description:
               "Sharjah-based warehousing costs less than direct Abu Dhabi real estate while maintaining reliable transit access.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Flexible capacity ",
             description:
               "unit sizes and lease terms scale to actual inventory needs, not a fixed minimum.",
@@ -91,7 +91,7 @@ export default function StorageFacilityAbuDhabi() {
               "real-time visibility into SKU counts, batch numbers, and stock levels through a client portal.",
           },
           {
-            image: "/images/locations/small-distance.png",
+            image: "/images/locations/small-distance.webp",
             title: "Reliable transit routing ",
             description:
               "direct highway access keeps transfer time between storage and Abu Dhabi delivery points predictable.",
@@ -146,37 +146,37 @@ Every storage facility contract through OSS is built around cargo type, volume, 
         services={[
           {
             title: "Secure Commercial Warehousing",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description:
               "Storage for raw materials, industrial equipment, and finished goods in reinforced, high-clearance facilities.",
           },
           {
             title: "WMS Inventory Tracking",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description:
               "Real-time stock control through a warehouse management system with batch tracking and replenishment alerts.",
           },
           {
             title: "Long-Term Storage",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description:
               "Fixed pallet positions for manufacturing components and seasonal overstock destined for Abu Dhabi distribution.",
           },
           {
             title: "Short-Term Warehousing",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             description:
               "Temporary space for sudden inbound shipments or promotional inventory spikes ahead of Abu Dhabi sales periods.",
           },
           {
             title: "Cross-Docking Coordination",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             description:
               "Cargo moves from container arrival directly to outbound delivery toward Abu Dhabi, cutting storage time.",
           },
           {
             title: "Open Yard Storage",
-            image: "/images/services/open-yard.jpg",
+            image: "/images/services/open-yard.webp",
             description:
               "Outdoor space for heavy equipment, machinery, and industrial materials serving Abu Dhabi's construction and oil and gas sectors.",
           },
@@ -199,7 +199,7 @@ Every storage facility contract through OSS is built around cargo type, volume, 
               "high-density racking supports faster product rotation into Abu Dhabi markets.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing ",
             description:
               "staging areas hold raw materials and machinery before Abu Dhabi distribution.",
@@ -211,7 +211,7 @@ Every storage facility contract through OSS is built around cargo type, volume, 
               "open-yard and covered storage for building materials headed to Abu Dhabi project sites.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             title: "Import and Export Operators ",
             description:
               "cross-docking supports fast freight transit connected to Abu Dhabi.",
@@ -360,7 +360,7 @@ Every storage facility contract through OSS is built around cargo type, volume, 
         description="Whether you need scalable B2B warehousing, real-time WMS visibility, or a reliable storage facility, OSS has the infrastructure to support it. Contact the OSS logistics team for a storage layout and quote."
         buttonText="Contact Us for a Customized Storage Solution"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

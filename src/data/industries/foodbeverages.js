@@ -18,7 +18,7 @@ title:"Reliable Food & Beverage Logistics Solutions Built for Precision, Complia
 subtitle:"Move, Store, and Protect Your Food & Beverage Cargo with Confidence",
 buttonText:"Talk to Our Logistics Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,22 +97,22 @@ title:"Comprehensive Food & Beverage Logistics Solutions",
 services:[
 {
 title:"Bulk Food & Raw Material Storage",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure storage for grains, pulses, sugar, flour, packaged agricultural produce, and food-processing raw materials."
 },
 {
 title:"Packaged FMCG Food Storage & Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Disciplined handling and stacking practices that protect packaging integrity and support FIFO distribution."
 },
 {
 title:"Beverage Logistics & Yard Management",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Organised staging and fast-loading operations for bottled, canned, and bulk beverage cargo."
 },
 {
 title:"Export & Import Cargo Support",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Pre-dispatch staging and cargo coordination aligned with international shipping and customs processes."
 }
 ]
@@ -197,7 +197,7 @@ cta:{
 title:"Ready to Strengthen Your Food & Beverage Supply Chain?",
 buttonText:"Talk to Our Logistics Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

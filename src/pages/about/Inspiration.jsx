@@ -12,7 +12,7 @@ export default function Inspiration() {
       <InnerHero
        subtitle="Your One-Stop Solution for Industrial Needs"
       
-        backgroundImage="/images/Inspiration-bg.jpg"
+        backgroundImage="/images/Inspiration-bg.webp"
       title="The Inspiration Behind OSS " /> 
        {/* page content */}
 
@@ -28,7 +28,7 @@ export default function Inspiration() {
           className="overflow-hidden rounded-md"
         >
           <img
-            src="/images/gap-market.jpg"
+            src="/images/gap-market.webp"
             alt="Logistics operations"
             className="w-full h-full object-cover"
           />
@@ -43,7 +43,7 @@ export default function Inspiration() {
         >
           {/* Section label */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Our Story
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -128,7 +128,7 @@ export default function Inspiration() {
         {/* Large Image */}
         <div className="row-span-2 rounded-xl overflow-hidden">
           <img
-            src="/images/logidtics-inspiration.jpg"
+            src="/images/logidtics-inspiration.webp"
             alt="Logistics Inspiration"
             className="h-full w-full object-cover"
           />
@@ -137,7 +137,7 @@ export default function Inspiration() {
         {/* Small Image */}
         <div className="rounded-xl overflow-hidden">
           <img
-            src="/images/cargo.jpg"
+            src="/images/cargo.webp"
             alt="Cargo Operations"
             className="h-full w-full object-cover"
           />
@@ -146,7 +146,7 @@ export default function Inspiration() {
         {/* Small Image */}
         <div className="rounded-xl overflow-hidden">
           <img
-            src="/images/cargo2.jpg"
+            src="/images/cargo2.webp"
             alt="Container Yard"
             className="h-full w-full object-cover"
           />

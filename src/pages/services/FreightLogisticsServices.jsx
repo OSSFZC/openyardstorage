@@ -21,251 +21,251 @@ export default function FreightLogisticsServices() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Seamless Freight Solutions to Propel Your Business Forward"
+        eyebrow="Sea, Air, Road and Warehousing Under One Provider"
         title="Freight and Logistics Services from Sharjah"
-        subtitle="OSS provides freight & logistics for businesses that need dependable cargo movement across sea, air, and road. Combined with the OSS storage network in Sharjah, freight dispatch connects directly to warehousing, so businesses don't need to coordinate separate storage and freight providers for the same shipment"
+        subtitle="OSS brings sea, air and road freight together with warehousing and customs coordination in Sharjah, so a business can plan storage, transport and paperwork for a shipment with one provider instead of several."
         buttonText="Request a Freight & Logistics Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
-        title="Used by Businesses Needing Coordinated Freight Support"
-        description="Companies relying on OSS for freight & logistics services include export-focused trading firms, manufacturers with recurring overseas and inland orders, and import-export operators who need a single provider to manage storage and dispatch across multiple transport modes."
+        title="Relied On by Businesses with Mixed Transport Needs"
+        description="Our freight & logistics services are used by trading firms exporting overseas, manufacturers with both inland and international orders, and import-export operators that want storage and every transport mode handled by the same team."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Frustrated with Inefficient Logistics?"
-        title="Why Businesses Need Coordinated Freight & Logistics Services"
-        description="Businesses without a coordinated approach to freight & logistics commonly face four problems:"
+        title="What Goes Wrong Without Joined-Up Freight & Logistics Services"
+        description="When storage, transport modes and paperwork are handled separately, four problems tend to appear:"
         // description2="At OpenYardStorage, we understand the intricacies of freight shipping. Our streamlined freight shipping service ensures timely and cost-effective delivery while providing you with complete visibility and control over your shipments."
         rightTitle="Problem statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiPackage,
-            title: "Disconnected storage and freight booking",
-            text: "Coordinating separate warehousing and freight providers adds delays before cargo even reaches the port, airport, or road route.",
+            title: "Too many providers for one shipment",
+            text: "A warehouse, a trucker, a forwarder and a customs agent each work to their own timetable, and the cargo waits in between.",
           },
           {
             icon: FiClock,
-            title: "Inconsistent transit scheduling",
-            text: "Ad hoc bookings without a fixed logistics partner lead to unpredictable departure and delivery windows.",
+            title: "Modes that do not line up",
+            text: "Road collection, port cut-offs and flight times are booked separately, so a delay on one leg knocks on to the next.",
           },
           {
             icon: FiFileText,
-            title: "Complex customs and documentation",
-            text: "Cross-border shipments require accurate paperwork, and errors cause costly delays.",
+            title: "Paperwork split across parties",
+            text: "Each provider holds part of the documentation, which makes errors and missing papers more likely at the border.",
           },
           {
             icon: FiEye,
-            title: "Limited visibility once cargo departs",
-            text: "Businesses lose track of shipment status once freight leaves the warehouse.",
+            title: "Nobody sees the whole journey",
+            text: "With several companies involved, nobody can give a complete picture of where the goods are.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Freight Solutions That Keep Cargo Moving Efficiently"
-        description="OSS addresses each of these directly:"
+        title="One Coordinated Service Across Every Mode"
+        description="Our answer to each of these problems:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and freight dispatch",
+            title: "Storage and transport together",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "Goods are held in our Sharjah warehouse and dispatched by sea, air or road from the same site.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable transit scheduling",
+            title: "Legs planned as one journey",
             description:
-              "Dedicated logistics coordination reduces the unpredictability of ad hoc bookings.",
+              "Trucking, port or airport handling and onward freight are timed against each other rather than booked in isolation.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Documentation support",
+            image: "/images/services/offer.webp",
+            title: "One set of paperwork",
             description:
-              "Export paperwork and customs requirements are managed as part of the shipping process.",
+              "Customs and shipping documents for every leg are prepared and kept by the same team.",
           },
           {
             image: "/images/services/online-test.png",
-            title: "End-to-end tracking",
+            title: "A single status record",
             description:
-              "Shipment status is visible from storage through arrival at the destination.",
+              "Barcode and WMS records follow the goods from storage through dispatch and delivery.",
           },
         ]}
       />
 
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS Difference"
-        title="Freight & Logistics Services Built Around Storage Coordination"
-        description="OSS operates a service that combines warehousing with sea, air, and road freight dispatch, so shipments don't need to move between unrelated storage and freight providers before departure. Inventory can move from an OSS warehouse straight into freight & logistics without added transfer delays.
+        eyebrow="How It Fits Together"
+        title="Freight & Logistics Services Linked to Warehousing in Sharjah"
+        description="Most freight problems start in the handover between storage and transport. OSS removes that handover by running warehousing in Hamriyah Free Zone alongside sea, air and road dispatch, so goods leave the warehouse straight into the chosen mode without a transfer between unrelated companies.
 
-Every contract through OSS is structured around cargo type, urgency, and destination, giving businesses a faster path from storage to dispatch than working with disconnected vendors. This matters most for businesses with recurring shipments across multiple transport modes, where consistent handling and scheduling directly affect delivery reliability.
+The right mix depends on the shipment. Road transport via the E311 and E611 covers deliveries across the UAE, sea freight through Sharjah's ports suits larger volumes, and air freight handles urgent consignments. Contracts are set by cargo type, urgency and destination, which helps businesses that ship regularly by more than one mode keep handling and timing consistent.
 
-What businesses get from OSS's freight & logistics:"
+What a combined freight and logistics service includes:"
         features={[
           {
             image: "/images/services/tracking.png",
             title: "Barcode and RFID tracking",
             description:
-              "Shipment status is logged at each handling point, from warehouse dispatch through delivery.",
+              "Goods are scanned at every handling point, from the warehouse floor to final delivery.",
           },
           {
             image: "/images/services/logistic.png",
-            title: "Trained freight coordinators",
+            title: "Multi-mode coordinators",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for outbound shipments.",
+              "Staff plan trucking, sea and air legs, prepare the documents and schedule each dispatch.",
           },
           {
-            image: "/images/services/track.png",
-            title: "Port, airport, and highway connectivity",
+            image: "/images/services/track.webp",
+            title: "Port, airport and road access",
             description:
-              "Direct access to major transport corridors supports fast transfer from storage to departure points.",
+              "The Hamriyah Free Zone site connects to Sharjah's ports, the region's airports and the E311 and E611 roads.",
           },
           {
             image: "/images/industries/boxes.png",
-            title: "Flexible shipment sizes",
+            title: "Any load size",
             description:
-              "Small parcels and full pallet-level or truckload cargo are all supported.",
+              "Parcels, pallets, containers and full truckloads can all be moved.",
           },
           {
             image: "/images/services/stock.png",
-            title: "Consolidated warehousing and dispatch",
+            title: "One contract, all modes",
             description:
-              "Storage and freight are managed under a single contract.",
+              "Storage and every freight mode are covered by a single agreement.",
           },
         ]}
       />
       {/* SERVICES */}
       <ServiceGridSection
         eyebrow="Services"
-        title="Freight & Logistics Offerings"
+        title="What Our Freight & Logistics Services Cover"
         services={[
           {
             title: "Sea Freight Dispatch",
-            image: "/images/services/ocean-freight.png",
+            image: "/images/services/ocean-freight.webp",
             description:
-              "Scheduled sea freight for bulk cargo and container shipments moving through UAE ports with dependable transit schedules and cost-effective international transport.",
+              "Container and bulk shipments through UAE ports for international routes where volume and cost matter more than speed.",
           },
           {
             title: "Air Freight Dispatch",
-            image: "/images/services/air-freight.png",
+            image: "/images/services/air-freight.webp",
             description:
-              "Fast air freight for urgent, high-value, and time-sensitive cargo requiring efficient airport handling and rapid international delivery.",
+              "Airport handling and air cargo for urgent, valuable or time-bound goods that cannot wait for a sailing.",
           },
           {
             title: "Inland and Cross-Emirate Trucking",
-            image: "/images/services/inland-transport.jpg",
+            image: "/images/services/inland-transport.webp",
             description:
-              "Reliable road transport connecting warehouses, ports, airports, and business locations across the UAE through planned delivery schedules.",
+              "Planned road deliveries linking our warehouse with ports, airports, factories and customer sites across the emirates.",
           },
           {
-            title: "Export Documentation and Customs Support",
-            image: "/images/services/bill-of-entry.jpg",
+            title: "Customs and Shipping Documentation",
+            image: "/images/services/bill-of-entry.webp",
             description:
-              "Shipping paperwork and customs clearance managed to minimise delays and support smooth cross-border cargo movement.",
+              "Clearance papers and shipping documents for each leg prepared together to reduce delays at borders and ports.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Tracking Across All Modes",
+            image: "/images/services/shipment-tracking.webp",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
             description:
-              "Digital tracking provides real-time visibility into cargo status, transit progress, and delivery updates from dispatch to destination.",
+              "One record of cargo status and transit progress, whether the goods are on a truck, a vessel or a flight.",
           },
           {
             title: "Combined Multi-Mode Coordination",
-            image: "/images/logidtics-inspiration.jpg",
+            image: "/images/logidtics-inspiration.webp",
             alt: "Freight & Logistics Services by Open Yard Storage FZC",
             description:
-              "Sea, air, and road freight are coordinated under one provider, allowing businesses to choose the most suitable transport solution for every shipment while simplifying logistics management.",
+              "Sea, air and road can be mixed within one shipment plan, letting businesses match each part of the cargo to the mode that suits it while dealing with a single provider.",
           },
         ]}
       />
 
       <CardsFeatures
-        eyebrow="Solutions"
-        title="Freight & Logistics Support Across Five Business Sectors"
+        eyebrow="Industries"
+        title="Freight & Logistics Services by Sector"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Commodity shipments move faster with dedicated freight & logistics services covering sea, air, and road.",
+              "Traders mix sea, air and road to move commodities to buyers at home and abroad.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Components and finished goods move on scheduled freight lanes suited to their urgency.",
+              "Inputs arrive by road and sea, and finished goods leave on the mode that fits each order.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Time-critical shipments benefit from faster transit options than a single transport mode allows.",
+              "Urgent consignments can switch to air when road or sea would take too long.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Fast replenishment during peak sales periods relies on flexible freight dispatch.",
+              "Stock is pulled from storage and sent out by whichever mode meets the sales deadline.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Urgent equipment and parts move quickly to support active project timelines.",
+              "Project equipment and parts reach sites by the quickest workable combination of modes.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
         eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Freight & Logistics"
-        description="Businesses shipping cargo internationally or across emirates need customs processing that moves as fast as their freight. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving clients duty-efficient handling built directly into the freight & logistics rather than managed as a separate step."
+        title="Free Zone Storage at the Centre of the Supply Chain"
+        description="Goods moving overseas or between emirates often change customs status along the way. With storage in Hamriyah Free Zone and the SAIF Zone nearby, duty-efficient handling becomes part of the same freight and logistics plan rather than an extra step arranged with someone else."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Operational Performance That Businesses Trust"
-        subtitle="Integrated freight and logistics supported by secure infrastructure, reliable routing, and coordinated transport across multiple modes."
+        title="Our Operation at a Glance"
+        subtitle="The warehousing, throughput and security that sit behind our sea, air and road freight."
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Total storage area.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Trading, manufacturing and import-export businesses.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Moved out across all modes monthly.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Continuous CCTV coverage and automatic fire suppression.",
           },
           {
             value: 3,
             unit: "Modes",
             label: "Route Coverage",
             description:
-              "Sea, air, and road freight lanes connecting the UAE to regional and global destinations.",
+              "Three transport modes available from one Sharjah base.",
           },
         ]}
       />
@@ -276,15 +276,15 @@ What businesses get from OSS's freight & logistics:"
           {
             title: "About Us",
             subtitle:
-              "Freight & Logistics Experience Built Around Speed and Reliability",
+              "A Combined Logistics Provider Since 2006",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, developing freight & logistics that combine warehousing with sea, air, and road dispatch. Fast documentation turnaround, warehouse-to-departure coordination, and destination-specific handling are built into how OSS structures every shipment. \n\n Clients using OSS for freight & logistics get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating shipments across multiple transport modes and destination countries.",
+              "OSS has been a storage and logistics provider in the UAE since 2006 and has built its freight and logistics offer around one idea: the warehouse and the transport should be run together. Documents are turned around quickly, departures are planned from the warehouse, and handling is set to suit each destination. \n\n Clients get dedicated account management, scheduling that adapts to their orders, and a team that coordinates shipments across sea, air and road and across different destination countries.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Freight & Logistics Operations",
+            subtitle: "People Who Plan Every Leg",
             description:
-              "OSS freight operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling for shipments moving through UAE ports, airports, and road routes.",
+              "Dispatch coordinators, documentation specialists and warehouse technicians manage loading, paperwork and timing for cargo moving by truck, vessel and aircraft through UAE ports, airports and roads.",
           },
         ]}
       />
@@ -292,75 +292,74 @@ What businesses get from OSS's freight & logistics:"
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Freight & Logistics"
+        title="Freight & Logistics Questions Answered"
         faqs={[
           {
-            question: "What freight & logistics does OSS offer in the UAE?",
+            question: "What do OSS freight & logistics services include?",
             answer:
-              "OSS coordinates sea, air, and road freight alongside its wider warehousing services, giving businesses a single partner for storage and dispatch across all transport modes.",
+              "Warehousing in Sharjah plus sea, air and road freight and customs documentation, coordinated by one team so storage and transport work as a single service.",
           },
           {
             question:
-              "What documentation support is included in the freight & logistics process?",
+              "Why use one provider for both storage and transport?",
             answer:
-              "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port, airport, or checkpoint.",
+              "Fewer handovers mean fewer gaps in timing and paperwork. When the same team stores and dispatches the goods, delays between the warehouse and departure are easier to avoid.",
           },
           {
             question:
-              "Can businesses combine sea, air, and road freight for the same shipment plan?",
+              "Can different parts of one shipment travel by different modes?",
             answer:
-              "Yes. Different portions of a shipment can move by sea, air, or road depending on urgency and cost, all under the same provider.",
+              "Yes. Some cargo can go by road, some by sea and urgent items by air, all planned within one shipment schedule.",
           },
           {
-            question: "Does OSS combine warehousing with freight & logistics?",
+            question: "Does OSS handle trucking within the UAE?",
             answer:
-              "Yes. Storage and freight dispatch are managed under a single contract, removing the need to coordinate separate storage and freight providers.",
-          },
-          {
-            question:
-              "What cargo types can be shipped through OSS's freight & logistics?",
-            answer:
-              "OSS ships general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
-          },
-          {
-            question: "How is cargo tracked once it departs?",
-            answer:
-              "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination.",
+              "Yes. Inland and cross-emirate trucking links our warehouse with ports, airports and business locations across the UAE.",
           },
           {
             question:
-              "What are the contract terms for freight & logistics clients?",
+              "How is documentation handled when a shipment uses several modes?",
             answer:
-              "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring freight needs.",
+              "Customs and shipping papers for each leg are prepared by the same team, which reduces the risk of missing or conflicting documents at ports, airports or checkpoints.",
+          },
+          {
+            question: "What types of cargo can OSS move?",
+            answer:
+              "Most shipments we move by sea, air or road are trading commodities, industrial parts or palletized commercial goods. Non-hazardous goods are handled under standard procedures, while specialized items follow separate safety rules.",
+          },
+          {
+            question: "Can I see where my cargo is across all modes?",
+            answer:
+              "Shipment status is recorded from dispatch through delivery, whichever mode is carrying the goods.",
           },
           {
             question:
-              "Does OSS support free zone coordination for freight & logistics clients?",
+              "What contract lengths are available?",
             answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the shipping process.",
+              "Short-term monthly agreements cover occasional freight, and multi-year contracts suit businesses with recurring storage and transport needs.",
           },
           {
             question:
-              "Can freight capacity scale for businesses with seasonal demand?",
+              "Can capacity grow during seasonal peaks?",
             answer:
-              "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods for freight & logistics services.",
+              "Yes. Storage and freight capacity are adjusted to shipment volume, helping businesses through busy periods as well as steady ones.",
           },
           {
             question:
-              "What operational standards does OSS follow for freight & logistics?",
+              "What safety standards does OSS apply?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility and fleet checks.",
+              "Operations follow international supply chain safety standards, including certified equipment operators, defined documentation procedures and routine checks of facilities and vehicles.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Cargo with a Coordinated Freight & Logistics Partner"
-        description="Whether you need standalone sea, air, or road freight, or a combined service that pairs warehousing with dispatch across all three, OSS has the infrastructure and experience to support it. Contact the OSS team for a shipping schedule and quote."
+        title="Plan Storage and Transport with One Team"
+        description="Whether you need a single transport mode or sea, air and road combined with warehousing, OSS can coordinate it from Sharjah. Contact our team with your cargo details and destinations for a schedule and quote."
         buttonText="Contact OSS for a Freight & Logistics Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

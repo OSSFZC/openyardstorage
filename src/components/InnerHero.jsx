@@ -8,19 +8,16 @@ export default function InnerHero({
   backgroundImageAlt,
 }) {
   return (
-    <section
-      className="relative h-[100vh] bg-cover bg-center"
-      style={
-        backgroundImageAlt
-          ? undefined
-          : { backgroundImage: `url(${backgroundImage})` }
-      }
-    >
-      {backgroundImageAlt && (
+    <section className="relative h-[100vh] overflow-hidden">
+      {/* A real <img> (not a CSS background) so the browser finds and loads the
+          hero image first; it is the largest thing on the page (LCP). */}
+      {backgroundImage && (
         <img
           src={backgroundImage.trim()}
-          alt={backgroundImageAlt}
-          className="absolute inset-0 h-full w-full object-cover"
+          alt={backgroundImageAlt || ""}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
       )}
       {/* Optional overlay (keep very light or remove if not needed) */}

@@ -33,7 +33,7 @@ export default function MedicalEquipmentHealthcareStorage() {
         subtitle="Discover how simplicity and efficiency can redefine your practice. Contact us today!"
         buttonText="Get in Touch with Us Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/industries/medical-bg.jpg"
+        backgroundImage="/images/industries/medical-bg.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function MedicalEquipmentHealthcareStorage() {
         services={[
           {
             title: "Smart Shelving Systems",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Optimize space with custom shelving that adapts to your needs.",
           },
           {
             title: "Mobile Storage Units",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Enhance flexibility and accessibility across your facility.",
           },
           {
             title: "Secure Cabinets",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Ensure the safety of sensitive medical supplies and equipment.",
           },
           {
             title: "Inventory Management Tools",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Streamline stock management with cutting-edge technology.",
           },
           {
             title: "Space Planning Consultation",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Expert guidance tailored to maximize facility efficiency.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function MedicalEquipmentHealthcareStorage() {
         title="Ready to Revolutionize Your Storage Solutions?"
         buttonText="Get in Touch with Us Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

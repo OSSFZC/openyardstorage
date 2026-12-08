@@ -18,7 +18,7 @@ title:"Storage & Logistics Solutions for Retail and E-commerce Businesses That C
 subtitle:"Streamline Inventory. Scale Faster. Get a Custom Solution Today.",
 buttonText:"Get a Custom Solution Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,27 +97,27 @@ title:"Retail & E-commerce Logistics Services Designed for Performance",
 services:[
 {
 title:"Storage for Retail Inventory",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure, accessible space for bulk goods, seasonal stock, pallets, and oversized retail items."
 },
 {
 title:"Incoming & Outgoing Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Efficient loading, unloading, staging, and movement to support high-volume inventory flow."
 },
 {
 title:"Inventory Staging & Distribution Support",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Prepare goods for onward transport, retail outlets, or last-mile partners."
 },
 {
 title:"Short-Term & Long-Term Storage Options",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Ideal for promotional campaigns, festive seasons, and long-term stock holding."
 },
 {
 title:"Custom Logistics Solutions",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Tailored setups aligned with your business model, order volume, and growth plans."
 }
 ]
@@ -202,7 +202,7 @@ cta:{
 title:"Ready to Strengthen Your Retail & E-commerce Supply Chain?",
 buttonText:"Talk to OSS for a Tailored Logistics Solution",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

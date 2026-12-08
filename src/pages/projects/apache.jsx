@@ -10,7 +10,7 @@ export default function apache() {
 <>
     <InnerHero
            
-            backgroundImage="/images/industries/medical-bg.jpg"
+            backgroundImage="/images/industries/medical-bg.webp"
           title="Coming Soon.. " /> 
     
     

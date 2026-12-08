@@ -33,7 +33,7 @@ export default function CustomsClearanceServices() {
         subtitle="At OSS Logistics, we provide fast, reliable, and hassle-free customs clearance solutions for import and export shipments across the UAE. Our experienced team ensures that your cargo complies with all customs regulations, minimizing delays and keeping your supply chain moving efficiently. Whether your shipment arrives by sea, air, or land, we manage the entire customs clearance process with accuracy and professionalism."
         buttonText="Request a Freight Forwarding Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/banner-customs.jpeg"
+        backgroundImage="/images/services/banner-customs.webp"
       />
       <TrustedSlider />
       {/* <ChallengeSection
@@ -144,55 +144,55 @@ Every storage contract through OSS is structured around cargo type, shipment fre
         services={[
           {
             title: "Import & Export Customs Clearance",
-            image: "/images/services/import-export-customs.jpg",
+            image: "/images/services/import-export-customs.webp",
             description:
               "Efficient customs clearance support for import and export shipments across the UAE.",
           },
           {
             title: "Free Zone & Mainland Customs Documentation",
-            image: "/images/services/freezone-mainland.jpg",
+            image: "/images/services/freezone-mainland.webp",
             description:
               "Accurate documentation support for shipments moving through UAE free zones and mainland customs.",
           },
           {
             title: "Bill of Entry (BOE) Processing",
-            image: "/images/services/bill-of-entry.jpg",
+            image: "/images/services/bill-of-entry.webp",
             description:
               "Professional BOE processing to support accurate customs declarations and efficient cargo clearance.",
           },
           {
             title: "Duty & Tax Coordination",
-            image: "/images/services/duty-tax-coordination.jpg",
+            image: "/images/services/duty-tax-coordination.webp",
             description:
               "Clear coordination of applicable customs duties and taxes to help keep shipments moving without unnecessary delays.",
           },
           {
             title: "Customs Inspection Support",
-            image: "/images/services/customs-inspection.jpg",
+            image: "/images/services/customs-inspection.webp",
             description:
               "Support throughout customs inspections to help ensure cargo and documentation meet clearance requirements.",
           },
           {
             title: "Transit & Re-export Clearance",
-            image: "/images/services/transit-reexport.jpg",
+            image: "/images/services/transit-reexport.webp",
             description:
               "Clearance coordination for transit shipments and re-export cargo moving through the UAE.",
           },
           {
             title: "Temporary Import & Export Documentation",
-            image: "/images/services/temporary-import-export.jpg",
+            image: "/images/services/temporary-import-export.webp",
             description:
               "Documentation assistance for shipments entering or leaving the UAE under temporary import and export arrangements.",
           },
           {
             title: "HS Code Classification Assistance",
-            image: "/images/services/hs-code-classfication.jpg",
+            image: "/images/services/hs-code-classfication.webp",
             description:
               "Classification assistance to help businesses identify the appropriate HS codes for their cargo.",
           },
           {
             title: "Cargo Release & Delivery Coordination",
-            image: "/images/services/cargo-release.jpg",
+            image: "/images/services/cargo-release.webp",
             description:
               "Coordination from customs release through final delivery, connecting clearance with transportation and logistics support.",
           },
@@ -203,32 +203,32 @@ Every storage contract through OSS is structured around cargo type, shipment fre
         title="Reliable Customs Clearance Support"
         features={[
           {
-            image: "/images/services/professional-services.png",
+            image: "/images/services/professional-services.webp",
             title: "Experienced Customs Clearance Specialists",
             description:
               "Experienced professionals manage customs procedures with accuracy and attention to compliance requirements.",
           },
           {
-            image: "/images/services/data-processing.png",
+            image: "/images/services/data-processing.webp",
             title: "Quick Documentation and Processing",
             description:
               "Efficient documentation and processing help reduce unnecessary delays and keep cargo moving.",
           },
           {
-            image: "/images/services/rule.png",
+            image: "/images/services/rule.webp",
             title: "Strong Knowledge of UAE Customs Regulations",
             description:
               "In-depth knowledge of UAE customs requirements supports compliant and efficient shipment clearance.",
           },
           {
-            image: "/images/services/transportation.png",
+            image: "/images/services/transportation.webp",
             title:
               "Clearance Support for All Major UAE Ports, Airports, and Free Zones",
             description:
               "Customs clearance support is available across major UAE logistics gateways and free zone locations.",
           },
           {
-            image: "/images/services/support.png",
+            image: "/images/services/support.webp",
             title: "Transparent Communication and Timely Updates",
             description:
               "Clear communication keeps clients informed throughout the customs clearance process.",
@@ -379,7 +379,7 @@ Every storage contract through OSS is structured around cargo type, shipment fre
         description="At OSS Logistics, we are committed to delivering efficient customs clearance services that help your shipments move smoothly while ensuring full compliance with UAE customs requirements."
         buttonText="Request Customs Clearance Support."
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

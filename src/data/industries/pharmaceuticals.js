@@ -18,7 +18,7 @@ title:"Reliable Pharmaceutical Storage & Logistics Built for Compliance and Cont
 subtitle:"Protect Product Integrity – Speak to Our Pharma Logistics Experts Today",
 buttonText:"Speak to Our Pharma Logistics Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/industries/medical-bg.jpg"
+backgroundImage:"/images/industries/medical-bg.webp"
 },
 
 
@@ -97,27 +97,27 @@ title:"Comprehensive Pharmaceutical Logistics & Storage Services",
 services:[
 {
 title:"Pharmaceutical Raw Material Storage",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure handling of bulk materials, containers, drums, and industrial inputs used in pharmaceutical manufacturing."
 },
 {
 title:"Packaging Material Storage",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Organized storage for bottles, blister packs, cartons, pallets, and secondary packaging materials."
 },
 {
 title:"Equipment & Machinery Staging",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Safe storage for pharmaceutical production equipment, tools, and line components."
 },
 {
 title:"Documentation & Process Support",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Accurate records supporting traceability, audits, and regulatory requirements."
 },
 {
 title:"Flexible Short- and Long-Term Storage",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Capacity that adapts to batch production cycles, seasonal demand, and expansion projects."
 }
 ]
@@ -202,7 +202,7 @@ cta:{
 title:"Strengthen Your Pharmaceutical Supply Chain with Confidence",
 buttonText:"Talk to OSS About Pharmaceutical Logistics Solutions",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

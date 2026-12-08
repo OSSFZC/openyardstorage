@@ -18,7 +18,7 @@ title:"Reliable Ship Spares Clearance Services That Keep Your Vessels Moving",
 subtitle:"Ensure Zero Downtime – Speak to Our Ship Spares Experts Today",
 buttonText:"Speak to Our Ship Spares Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,32 +97,32 @@ title:"Comprehensive Ship Spares Clearance Services",
 services:[
 {
 title:"Customs Clearance for Ship Spares",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Expert handling of documentation, duty exemptions, and compliance under spares-in-transit regulations."
 },
 {
 title:"Spares in Transit Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Accelerated clearance and movement of consignments directly to vessels."
 },
 {
 title:"Secure Warehousing Solutions",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Modern monitored storage facilities for high-value and sensitive spares."
 },
 {
 title:"Port & Vessel Coordination",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Precise alignment with vessel ETA, berth schedules, and port authorities."
 },
 {
 title:"Global Distribution Network",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Cost-effective delivery of ship spares to ports and vessels worldwide."
 },
 {
 title:"Emergency & AOG-Style Response",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Rapid solutions for urgent spares required to prevent vessel downtime."
 }
 ]
@@ -207,7 +207,7 @@ cta:{
 title:"Keep Your Fleet Operational Without Delays",
 buttonText:"Contact OSS Logistics for Expert Ship Spares Clearance Solutions",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

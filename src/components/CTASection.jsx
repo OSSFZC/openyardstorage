@@ -17,7 +17,7 @@ export default function CTASection({
       }
     >
       {backgroundImageAlt && (
-        <img
+        <img loading="lazy" decoding="async"
           src={backgroundImage.trim()}
           alt={backgroundImageAlt}
           className="absolute inset-0 h-full w-full object-cover"
@@ -28,9 +28,9 @@ export default function CTASection({
 
       {/* Content */}
       <div className="relative z-10 max-w-6xl mx-auto px-4 text-center">
-        <h5 className="text-white text-3xl md:text-5xl font-semibold mb-8">
+        <h2 className="text-white text-3xl md:text-5xl font-semibold mb-8">
           {title}
-        </h5>
+        </h2>
 
         <p className="text-white text-lg mb-8">{description}</p>
 

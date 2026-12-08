@@ -52,12 +52,10 @@ const pageKeywords = {
     "container freight logistics",
     "logistic shipping service",
     "carrier in shipping and logistics",
-  ],
-  "/services/freight-shipping-service": ["freight shipping service"],
-  "/services/container-logistics-transport-sharjah": [
     "container shipping services sharjah",
     "container logistics transport in sharjah",
   ],
+  "/services/freight-shipping-service": ["freight shipping service"],
   "/services/international-shipping-forwarder": [
     "international shipping forwarder",
   ],

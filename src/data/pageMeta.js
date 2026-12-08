@@ -12,6 +12,11 @@ export const pageMeta = {
     title: "Leadership Message & Vision for Logistics UAE | OSS",
     description: "Since 2006, OSS FZC has grown from open land storage to full UAE logistics, guided by one promise: Value for Time. Read the founder’s message today.",
   },
+  // Not in the sheet's meta tab; added because PageSpeed flagged "no meta description".
+  "/contact-us": {
+    title: "Contact OSS FZC | Logistics & Storage in Sharjah, UAE",
+    description: "Contact OSS FZC in Hamriyah Free Zone, Sharjah for open yard storage, warehousing, freight forwarding and customs clearance. Call +971 50 9322 335.",
+  },
   "/open-yard-storage-facility": {
     title: "Open Yard Storage for Rent in Sharjah | OSS FZC",
     description: "Rent open yard storage in Sharjah for containers, vehicles, pipes, steel and heavy equipment. Secure yard plots in Hamriyah Free Zone. Get a free quote!",
@@ -19,10 +24,6 @@ export const pageMeta = {
   "/services/container-freight-logistics": {
     title: "Container Freight Logistics in Sharjah | OSS FZC",
     description: "Ship containers from Sharjah with one partner for sea and air cargo, storage, and inland haulage. Fewer handoffs, fewer delays. Get your free quote today.",
-  },
-  "/services/container-logistics-transport-sharjah": {
-    title: "Container Transport in Sharjah | OSS FZC Logistics",
-    description: "From port to destination, Openyard Storage FZC provides container shipping services in Sharjah with dependable freight solutions. Request a quote today!",
   },
   "/services/freight-forwarding-management": {
     title: "Freight Forwarding Management UAE | OSS FZC",

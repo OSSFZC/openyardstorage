@@ -91,82 +91,82 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "What does OSS's combined transport and warehousing service in Sharjah include?",
+        name: "What does the OSS transport logistic service in Sharjah include?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It combines warehousing, container handling, and inland freight dispatch under one contract, removing the need to coordinate separate storage and transport providers.",
+          text: "It covers container handling, inland trucking, and warehousing under one contract, so cargo moves from pickup to delivery without separate haulage and storage providers.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS offer scheduled or on-demand transport?",
+        name: "Can OSS move cargo on a fixed schedule as well as on demand?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Both. OSS runs fixed-schedule freight for recurring shipments and on-demand dispatch for urgent or one-off cargo movement.",
+          text: "Yes. Recurring shipments run on fixed schedules, and urgent or one-off loads can be dispatched on demand.",
         },
       },
       {
         "@type": "Question",
-        name: "What cargo types can OSS transport?",
+        name: "What kinds of cargo does OSS transport?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS moves general trading commodities, industrial equipment, machinery, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+          text: "OSS trucks general trading commodities, industrial equipment, machinery, and palletized commercial goods. Standard procedures apply to non-hazardous loads, and specialized items are moved under separate safety procedures.",
         },
       },
       {
         "@type": "Question",
-        name: "How is inventory and shipment status tracked?",
+        name: "How can I check where my load is?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A cloud-based WMS logs cargo at each handling point, giving clients visibility from warehouse dispatch through delivery confirmation.",
+          text: "Loads are recorded in a cloud-based WMS at each handling point, so clients can follow them from the warehouse to confirmed delivery.",
         },
       },
       {
         "@type": "Question",
-        name: "Can businesses book part-load transport instead of full-truckload freight?",
+        name: "Can I book part-load transport instead of a full truck?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Full-load and part-load options are available, so smaller consignments don't require booking full freight capacity.",
+          text: "Yes. Both full-load and part-load options are available, so smaller consignments do not need a whole truck.",
         },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for transport and logistics services?",
+        name: "What contract terms are available for cargo transport?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for seasonal demand and multi-year contracts for steady, ongoing transport needs.",
+          text: "OSS offers monthly agreements for seasonal or short-term haulage and multi-year contracts for steady, recurring transport needs.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination for transported goods?",
+        name: "Can transported goods be handled through the free zones?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage and transport near the SAIF Zone and Hamriyah Free Zone support duty-efficient handling as part of the same service.",
+          text: "Yes. Storage and trucking near the SAIF Zone and Hamriyah Free Zone allow duty-efficient handling within the same service.",
         },
       },
       {
         "@type": "Question",
-        name: "Can transport capacity scale during peak demand periods?",
+        name: "Is extra truck capacity available during busy periods?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Freight capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+          text: "Freight capacity is planned around shipment volume, so OSS can support businesses through both steady and high-demand periods.",
         },
       },
       {
         "@type": "Question",
-        name: "How does OSS reduce total transport costs?",
+        name: "How does combining haulage and storage lower transport costs?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Combining storage and transport under one contract, along with direct highway access via the E311 and E611, reduces per-shipment costs compared to using separate providers.",
+          text: "One contract for storage and trucking, plus direct road access via the E311 and E611, helps reduce per-shipment costs compared with using separate providers.",
         },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow for its transport logistic service?",
+        name: "What safety standards apply to OSS cargo transport?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined load handling procedures, and routine vehicle safety checks.",
+          text: "Transport follows international supply chain safety standards: equipment is run by certified operators, loads are handled to defined procedures, and vehicles receive routine safety checks.",
         },
       },
     ],
@@ -177,26 +177,10 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Does OSS offer storage support for shipping companies in Sharjah?",
+        name: "Can OSS act as a shore-side storage base for a shipping company in Sharjah?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. OSS coordinates warehousing alongside its wider sea and air freight services, giving shipping companies a single partner for storage and dispatch.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What documentation support is included in the storage and shipping process?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port or airport.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can shipping companies combine sea and air freight for the same cargo plan?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Bulk cargo can move by sea while urgent portions move by air, under the same provider.",
+          text: "Yes. OSS stores vessel supplies, spare parts and cargo in Hamriyah Free Zone and coordinates their dispatch by sea or air, so one partner handles both.",
         },
       },
       {
@@ -204,55 +188,71 @@ export default {
         name: "Does OSS support ship management companies in Sharjah with vessel supply storage?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. OSS provides warehousing that ship management companies use to consolidate vessel supplies and spare parts ahead of loading and dispatch.",
+          text: "Yes. Ship managers use OSS warehousing to gather spares and stores for a vessel in one place, so they can be released together when the vessel is due.",
         },
       },
       {
         "@type": "Question",
-        name: "What cargo types can be stored and shipped through OSS?",
+        name: "What paperwork does OSS help with when spares or stores leave storage?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS stores and ships general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+          text: "OSS coordinates the export and customs documents needed for each release, which lowers the chance of items being held at the port or airport. Exact requirements depend on the goods and their destination.",
         },
       },
       {
         "@type": "Question",
-        name: "How is cargo tracked once it leaves storage?",
+        name: "Can an urgent spare go by air while other stores go by sea?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A digital tracking system provides visibility into shipment status from storage through arrival at the destination.",
+          text: "Yes. Larger or less urgent consignments can be sent by sea and time-critical items by air, both arranged through OSS.",
         },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for shipping company clients?",
+        name: "What kinds of goods can shipping companies store with OSS?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring storage and freight needs.",
+          text: "Typical items are general cargo, industrial components, spare parts and palletized goods. Non-hazardous items follow standard handling, and specialized goods are reviewed under separate safety procedures.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination for shipping companies?",
+        name: "How can a ship manager see what is being held for each vessel?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the storage and shipping process.",
+          text: "Items are barcode-scanned in and out, and the WMS record shows what is in storage, what has been dispatched and its status after leaving the facility.",
         },
       },
       {
         "@type": "Question",
-        name: "Can storage capacity scale for shipping companies with seasonal demand?",
+        name: "Are storage terms available for both one-off and repeat vessel supply needs?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Capacity adjusts to shipment volume, supporting shipping companies through both steady and high-demand periods.",
+          text: "Yes. Monthly short-term agreements suit occasional consignments, while multi-year contracts suit ship managers supplying vessels on a regular cycle.",
         },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow for storage and shipping support?",
+        name: "How does the free zone location help shipping companies?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+          text: "Storage in Hamriyah Free Zone, near the SAIF Zone, allows duty-efficient handling to be part of storing and dispatching vessel supplies rather than a separate step.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can space be increased when several vessel calls fall close together?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. Storage capacity can be adjusted to the volume being held, subject to availability, so busier periods can be covered without switching provider.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What standards apply to handling vessel supplies at OSS?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "OSS works to international supply chain safety standards, with certified equipment operators, set documentation procedures and regular checks of the facility.",
         },
       },
     ],
@@ -263,82 +263,82 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Does OSS offer urgent air cargo dispatch in the UAE?",
+        name: "Which UAE airports does OSS ship air freight from?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. OSS coordinates time-sensitive air dispatch alongside its wider warehousing and sea freight services, giving businesses a faster option when transit speed matters most.",
+          text: "We book cargo from Dubai International (DXB), Al Maktoum International at Dubai World Central (DWC), Sharjah International (SHJ) and Abu Dhabi (AUH). The airport is chosen by destination, flight options and cargo size.",
         },
       },
       {
         "@type": "Question",
-        name: "What documentation support is included in the air shipping process?",
+        name: "How is the cost of air freight calculated?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the destination airport.",
+          text: "Airlines charge on chargeable weight: the higher of the actual gross weight and the volumetric weight. Volumetric weight is usually length x width x height in centimetres divided by 6,000. We measure each piece so the quote reflects the real chargeable weight.",
         },
       },
       {
         "@type": "Question",
-        name: "Can businesses combine air freight with sea freight for the same shipment plan?",
+        name: "What is an air waybill?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Urgent portions of a shipment can move by air while larger, less time-sensitive cargo moves by sea, under the same provider.",
+          text: "The air waybill (AWB) is the transport document for air cargo. It names the shipper and consignee, lists the pieces and weight, and carries the number used to track the shipment. Consolidated cargo travels on a master air waybill with a house air waybill for each shipper.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS combine warehousing with air freight dispatch?",
+        name: "What documents do I need to ship cargo by air from the UAE?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage and air freight are managed under a single contract, removing the need to coordinate separate storage and air freight providers.",
+          text: "Usually a commercial invoice, a packing list and the air waybill, plus an export declaration. Some goods also need a certificate of origin, permits, or a dangerous goods declaration and safety data sheet.",
         },
       },
       {
         "@type": "Question",
-        name: "What cargo types can be shipped through OSS's air cargo service?",
+        name: "Can you ship dangerous goods such as lithium batteries by air?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS ships general trading commodities, industrial components, and palletized commercial goods by air. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+          text: "Many dangerous goods can fly when they are correctly classified, packed, labelled and declared under the IATA Dangerous Goods Regulations. Some items are restricted or cargo-aircraft only. Tell us at booking and send the safety data sheet so we can confirm whether and how the cargo can travel.",
         },
       },
       {
         "@type": "Question",
-        name: "How is cargo tracked once it departs by air?",
+        name: "How long does air freight from the UAE take?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination airport.",
+          text: "Most air shipments arrive within a few days, depending on the route, direct or connecting flights, and destination customs. We confirm the flight schedule and expected arrival when we book.",
         },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for air cargo clients?",
+        name: "What is the difference between direct and consolidated air freight?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional urgent shipments and multi-year contracts for businesses with recurring air freight needs.",
+          text: "A direct or back-to-back booking flies your cargo on its own air waybill, which is fastest. Consolidated cargo is grouped with other shipments under a master air waybill, which usually costs less per kilo but can add a day or two.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination for air-shipped exports?",
+        name: "Can goods stored in Hamriyah Free Zone be flown out directly?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the air shipping process.",
+          text: "Yes. Stock held at OSS in Hamriyah Free Zone can be picked, packed and documented for air export, then trucked to the airport for the booked flight.",
         },
       },
       {
         "@type": "Question",
-        name: "Can air cargo capacity scale for businesses with seasonal urgent demand?",
+        name: "What is the latest time cargo can reach the airport?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Capacity adjusts to shipment volume, supporting exporters through both steady and high-demand periods for international shipping air needs.",
+          text: "Each airline sets a cargo acceptance cut-off before departure, which varies by flight and cargo type. We give you the pickup time needed to meet it when the flight is booked.",
         },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow for air freight and international shipping?",
+        name: "When should I choose air freight instead of sea freight?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+          text: "Choose air when time matters more than freight cost: urgent spares, high-value or perishable goods, and small shipments. For heavy or bulky cargo without a tight deadline, sea freight or a sea-air combination is usually more economical.",
         },
       },
     ],
@@ -435,82 +435,82 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Does OSS offer freight forwarding management in Sharjah?",
+        name: "What does freight forwarding management include at OSS?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. OSS coordinates warehousing alongside its wider sea and air freight services, giving businesses a single partner for storage and dispatch.",
+          text: "It covers storage in Sharjah, release planning, export documentation, sea and air freight bookings and status tracking, all coordinated by one team.",
         },
       },
       {
         "@type": "Question",
-        name: "What documentation support is included in the freight forwarding process?",
+        name: "Who is my point of contact for managed shipments?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port or airport.",
+          text: "Clients work with a dedicated account manager who coordinates with the OSS dispatch and documentation staff on their behalf.",
         },
       },
       {
         "@type": "Question",
-        name: "Can businesses combine sea and air freight under the same forwarding plan?",
+        name: "When are export documents prepared?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Bulk cargo can move by sea while urgent portions move by air, under the same provider.",
+          text: "Paperwork and customs clearance coordination start while cargo is still in storage, so the file can be checked before dispatch.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS combine warehousing with freight forwarding?",
+        name: "Can sea and air freight be planned together?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage and freight dispatch are managed under a single contract, removing the need to coordinate separate storage and freight vendors.",
+          text: "Yes. A single plan can send bulk cargo by sea and urgent items by air, both coordinated by OSS.",
         },
       },
       {
         "@type": "Question",
-        name: "What cargo types can be handled through OSS's freight forwarding service?",
+        name: "How are dispatch dates decided?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS handles general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+          text: "Releases are planned around your order schedule and the cut-off times of the selected sailing or flight, rather than booked at the last minute.",
         },
       },
       {
         "@type": "Question",
-        name: "How is cargo tracked once it leaves storage?",
+        name: "What cargo can OSS manage?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A digital tracking system provides visibility into shipment status from storage through arrival at the destination.",
+          text: "OSS manages general trading commodities, industrial components and palletized commercial goods. Non-hazardous goods follow standard handling, and specialized items follow separate safety procedures.",
         },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for freight forwarding clients?",
+        name: "How will I know where my shipment is?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring storage and freight needs.",
+          text: "OSS tracks each shipment digitally from storage through to arrival at destination and shares status updates with you.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination as part of freight forwarding?",
+        name: "Are managed shipments available on short contracts?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the storage and shipping process.",
+          text: "Yes. OSS offers monthly agreements for occasional shipments and multi-year contracts for businesses with steady storage and freight volumes.",
         },
       },
       {
         "@type": "Question",
-        name: "Can freight forwarding capacity scale for businesses with seasonal demand?",
+        name: "How is free zone handling managed?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+          text: "With storage near the SAIF Zone and Hamriyah Free Zone, duty-efficient handling is planned as part of the storage and dispatch process.",
         },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow for freight forwarding?",
+        name: "What standards apply to managed shipments?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+          text: "OSS follows international supply chain safety standards, with certified equipment operators, defined documentation procedures and regular facility checks.",
         },
       },
     ],
@@ -521,168 +521,82 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "What freight & logistics does OSS offer in the UAE?",
+        name: "What do OSS freight & logistics services include?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS coordinates sea, air, and road freight alongside its wider warehousing services, giving businesses a single partner for storage and dispatch across all transport modes.",
+          text: "Warehousing in Sharjah plus sea, air and road freight and customs documentation, coordinated by one team so storage and transport work as a single service.",
         },
       },
       {
         "@type": "Question",
-        name: "What documentation support is included in the freight & logistics process?",
+        name: "Why use one provider for both storage and transport?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port, airport, or checkpoint.",
+          text: "Fewer handovers mean fewer gaps in timing and paperwork. When the same team stores and dispatches the goods, delays between the warehouse and departure are easier to avoid.",
         },
       },
       {
         "@type": "Question",
-        name: "Can businesses combine sea, air, and road freight for the same shipment plan?",
+        name: "Can different parts of one shipment travel by different modes?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Different portions of a shipment can move by sea, air, or road depending on urgency and cost, all under the same provider.",
+          text: "Yes. Some cargo can go by road, some by sea and urgent items by air, all planned within one shipment schedule.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS combine warehousing with freight & logistics?",
+        name: "Does OSS handle trucking within the UAE?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage and freight dispatch are managed under a single contract, removing the need to coordinate separate storage and freight providers.",
+          text: "Yes. Inland and cross-emirate trucking links our warehouse with ports, airports and business locations across the UAE.",
         },
       },
       {
         "@type": "Question",
-        name: "What cargo types can be shipped through OSS's freight & logistics?",
+        name: "How is documentation handled when a shipment uses several modes?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS ships general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+          text: "Customs and shipping papers for each leg are prepared by the same team, which reduces the risk of missing or conflicting documents at ports, airports or checkpoints.",
         },
       },
       {
         "@type": "Question",
-        name: "How is cargo tracked once it departs?",
+        name: "What types of cargo can OSS move?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination.",
+          text: "Most shipments we move by sea, air or road are trading commodities, industrial parts or palletized commercial goods. Non-hazardous goods are handled under standard procedures, while specialized items follow separate safety rules.",
         },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for freight & logistics clients?",
+        name: "Can I see where my cargo is across all modes?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring freight needs.",
+          text: "Shipment status is recorded from dispatch through delivery, whichever mode is carrying the goods.",
         },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination for freight & logistics clients?",
+        name: "What contract lengths are available?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the shipping process.",
+          text: "Short-term monthly agreements cover occasional freight, and multi-year contracts suit businesses with recurring storage and transport needs.",
         },
       },
       {
         "@type": "Question",
-        name: "Can freight capacity scale for businesses with seasonal demand?",
+        name: "Can capacity grow during seasonal peaks?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods for freight & logistics services.",
+          text: "Yes. Storage and freight capacity are adjusted to shipment volume, helping businesses through busy periods as well as steady ones.",
         },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow for freight & logistics?",
+        name: "What safety standards does OSS apply?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility and fleet checks.",
-        },
-      },
-    ],
-  },
-  "/services/container-logistics-transport-sharjah": {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "What does OSS's container logistics transport include?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It combines container de-stuffing, warehousing, customs support, and inland delivery scheduling under one service, instead of requiring businesses to manage separate port and transport providers.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Are container shipping services in Sharjah available for both full and part loads?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Container handling scales from full-container loads to smaller part-container shipments depending on cargo volume.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How does OSS track containers from port arrival to delivery?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "A cloud-based WMS logs container contents at each handling point, giving clients visibility from port arrival through inland delivery.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What cargo types can move through OSS's container logistics transport?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "OSS manages general trading commodities, industrial equipment, machinery, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does OSS combine warehousing with container transport?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Storage and inland container transport are managed under a single contract, removing the need to coordinate separate storage and transport providers.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What are the contract terms for container logistics transport?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring container volume.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does OSS support free zone coordination for container shipments?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Storage and container handling near the SAIF Zone and Hamriyah Free Zone support duty-efficient processing as part of the same service.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How is OSS different from using separate port agents and inland carriers?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "A single coordinated service manages the full container journey, reducing the handoff delays and communication gaps common when using multiple unrelated providers.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can container volume scale for businesses with seasonal demand?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Container handling capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What operational standards does OSS follow for container logistics transport?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified equipment operators, defined handling protocols, and routine facility and fleet checks.",
+          text: "Operations follow international supply chain safety standards, including certified equipment operators, defined documentation procedures and routine checks of facilities and vehicles.",
         },
       },
     ],
@@ -765,6 +679,22 @@ export default {
       },
       {
         "@type": "Question",
+        name: "Does OSS provide container logistics transport in Sharjah from the port to the final destination?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. OSS container shipping services in Sharjah cover port-side de-stuffing, storage, and inland container transport to the delivery site under one contract, so there is no separate port agent, warehouse, and trucking company to manage.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can container volume scale for businesses with seasonal demand?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. Container handling capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+        },
+      },
+      {
+        "@type": "Question",
         name: "What operational standards does OSS follow across its container freight logistics?",
         acceptedAnswer: {
           "@type": "Answer",
@@ -779,84 +709,84 @@ export default {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Does OSS operate as a logistic truck company in Sharjah?",
+        name: "Is OSS a logistic truck company in Sharjah?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. OSS coordinates road dispatch alongside its wider warehousing and sea and air freight services, giving businesses a dependable option for inland and cross-emirate delivery."
-        }
+          text: "Yes. OSS arranges road transport from its storage base in Hamriyah Free Zone, Sharjah, for deliveries within the emirate and to other parts of the UAE, alongside its warehousing and sea and air freight services.",
+        },
       },
       {
         "@type": "Question",
-        name: "What documentation support is included in the trucking process?",
+        name: "Where does OSS trucking start from?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Routing paperwork and checkpoint requirements are handled as part of the service, reducing the risk of delays en route."
-        }
+          text: "Road dispatch is coordinated from OSS storage in Hamriyah Free Zone, which has access to the E311 and E611 roads for onward travel across the UAE.",
+        },
       },
       {
         "@type": "Question",
-        name: "Can businesses set up recurring trucking schedules with OSS?",
+        name: "Can OSS deliver to other emirates as well as within Sharjah?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Fixed delivery schedules are available for businesses with regular inland routes, reducing the unpredictability of ad hoc bookings."
-        }
+          text: "Yes. Cross-emirate trucking connects Sharjah with warehouses, ports, airports and business locations elsewhere in the UAE.",
+        },
       },
       {
         "@type": "Question",
-        name: "Does OSS combine warehousing with trucking dispatch?",
+        name: "Do I need a separate warehouse if I use OSS for trucking?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage and trucking dispatch are managed under a single contract, removing the need to coordinate separate storage and trucking providers."
-        }
+          text: "No. Storage and local trucking can be covered by one contract, so goods are kept at OSS and loaded for delivery when you need them.",
+        },
       },
       {
         "@type": "Question",
-        name: "What cargo types can be moved through OSS's trucking service?",
+        name: "What paperwork does OSS prepare for local deliveries?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS moves general trading commodities, industrial components, and palletized commercial goods by road. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures."
-        }
+          text: "Route documents, delivery notes and any checkpoint paperwork are prepared before the truck leaves, which helps avoid delays on the way.",
+        },
       },
       {
         "@type": "Question",
-        name: "How is cargo tracked once it's on the road?",
+        name: "Can I set a regular delivery day for the same route?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A digital tracking system provides visibility into shipment status from warehouse dispatch through final delivery."
-        }
+          text: "Yes. Fixed schedules can be agreed for repeat routes, so you do not have to book a truck for each delivery.",
+        },
       },
       {
         "@type": "Question",
-        name: "What are the contract terms for trucking clients?",
+        name: "What kinds of cargo does OSS truck within the UAE?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS offers monthly short-term agreements for occasional deliveries and multi-year contracts for businesses with recurring trucking needs."
-        }
+          text: "OSS carries general trading goods, industrial components and palletized commercial cargo by road. Non-hazardous items are handled under standard procedures, and specialised cargo has its own safety procedures.",
+        },
       },
       {
         "@type": "Question",
-        name: "Does OSS support free zone coordination for trucking shipments?",
+        name: "How will I know when my delivery has arrived?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the trucking process."
-        }
+          text: "Digital tracking shows the status of each load from the moment it leaves the warehouse until delivery is confirmed.",
+        },
       },
       {
         "@type": "Question",
-        name: "Can trucking capacity scale for businesses with seasonal demand?",
+        name: "What contract lengths are available for trucking in Sharjah?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods."
-        }
+          text: "Short-term monthly agreements suit occasional deliveries, and multi-year contracts are available for businesses with ongoing trucking needs.",
+        },
       },
       {
         "@type": "Question",
-        name: "What operational standards does OSS follow as a logistic truck company?",
+        name: "What safety standards does OSS follow as a logistic truck company?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "OSS follows international supply chain safety standards, using certified drivers, defined documentation protocols, and routine vehicle checks."
-        }
-      }
-    ]
+          text: "OSS works to international supply chain safety standards, with certified drivers, clear documentation procedures and routine checks on vehicles.",
+        },
+      },
+    ],
   },
 };

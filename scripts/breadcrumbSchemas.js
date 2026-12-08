@@ -469,7 +469,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -493,37 +493,13 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "Container Freight Logistics",
         item: "https://www.openyardstorage.com/services/container-freight-logistics"
-      }
-    ]
-  },
-  "/services/container-logistics-transport-sharjah": {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: "https://www.openyardstorage.com/"
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Services",
-        item: "https://www.openyardstorage.com/service"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Container Logistics Transport Sharjah",
-        item: "https://www.openyardstorage.com/services/container-logistics-transport-sharjah"
       }
     ]
   },
@@ -541,7 +517,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -565,7 +541,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -589,7 +565,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -613,7 +589,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -637,7 +613,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -661,7 +637,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -685,7 +661,7 @@ export const breadcrumbSchemas = {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://www.openyardstorage.com/service"
+        item: "https://www.openyardstorage.com/services"
       },
       {
         "@type": "ListItem",
@@ -708,12 +684,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Medical",
         item: "https://www.openyardstorage.com/industries/medical"
       }
@@ -732,12 +702,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Foodbeverages",
         item: "https://www.openyardstorage.com/industries/foodbeverages"
       }
@@ -756,12 +720,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Heavyequipment",
         item: "https://www.openyardstorage.com/industries/heavyequipment"
       }
@@ -780,12 +738,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Inventory Management",
         item: "https://www.openyardstorage.com/industries/inventorymanagement"
       }
@@ -804,12 +756,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Offshore Logistics",
         item: "https://www.openyardstorage.com/industries/offshorelogistics"
       }
@@ -828,12 +774,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Ship Spares",
         item: "https://www.openyardstorage.com/industries/shipspares"
       }
@@ -852,12 +792,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Warehousing",
         item: "https://www.openyardstorage.com/industries/warehousing"
       }
@@ -876,12 +810,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Distribution",
         item: "https://www.openyardstorage.com/industries/distribution"
       }
@@ -900,12 +828,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Industries",
-        item: "https://www.openyardstorage.com/industries"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Project Forwarding",
         item: "https://www.openyardstorage.com/industries/projectforwarding"
       }
@@ -924,12 +846,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Locations",
-        item: "https://www.openyardstorage.com/locations"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Shipping Companies In Sharjah",
         item: "https://www.openyardstorage.com/locations/shipping-companies-in-sharjah"
       }
@@ -948,12 +864,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Locations",
-        item: "https://www.openyardstorage.com/locations"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Hamriyah Port Sharjah",
         item: "https://www.openyardstorage.com/locations/hamriyah-port-sharjah"
       }
@@ -972,12 +882,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Locations",
-        item: "https://www.openyardstorage.com/locations"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Cargo Service To Dubai",
         item: "https://www.openyardstorage.com/locations/cargo-service-to-dubai"
       }
@@ -996,12 +900,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Locations",
-        item: "https://www.openyardstorage.com/locations"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Storage Facility In Sharjah",
         item: "https://www.openyardstorage.com/locations/storage-facility-in-sharjah"
       }
@@ -1020,12 +918,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "About",
-        item: "https://www.openyardstorage.com/about"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Our Story",
         item: "https://www.openyardstorage.com/about/our-story"
       }
@@ -1044,12 +936,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "About",
-        item: "https://www.openyardstorage.com/about"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Founder",
         item: "https://www.openyardstorage.com/about/founder"
       }
@@ -1068,12 +954,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "About",
-        item: "https://www.openyardstorage.com/about"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Vision Mission",
         item: "https://www.openyardstorage.com/about/vision-mission"
       }
@@ -1092,12 +972,6 @@ export const breadcrumbSchemas = {
       {
         "@type": "ListItem",
         position: 2,
-        name: "About",
-        item: "https://www.openyardstorage.com/about"
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Inspiration",
         item: "https://www.openyardstorage.com/about/inspiration"
       }

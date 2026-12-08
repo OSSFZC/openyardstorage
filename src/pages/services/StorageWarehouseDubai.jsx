@@ -29,7 +29,7 @@ export default function StorageWarehouseDubai() {
         subtitle="OSS provides storage warehouse space in Dubai through its Sharjah facility network, giving businesses secure, scalable storage minutes from Dubai's ports, free zones, and commercial districts. Trading firms, manufacturers, and e-commerce businesses use OSS to store inventory close to Dubai without the cost of leasing standalone Dubai real estate."
         buttonText="Request a Dubai Storage Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -76,7 +76,7 @@ export default function StorageWarehouseDubai() {
         // description="What businesses get from renting small storage with OSS:"
         features={[
           {
-            image: "/images/locations/money.png",
+            image: "/images/locations/money.webp",
             title: "Lower-cost regional storage.",
             description:
               "Sharjah-based warehousing costs less than direct Dubai real estate while remaining minutes away",
@@ -94,7 +94,7 @@ export default function StorageWarehouseDubai() {
               "real-time visibility into SKU counts, batch numbers, and stock levels through a client portal.",
           },
           {
-            image: "/images/services/speed.png",
+            image: "/images/services/speed.webp",
             title: "Fast transfer to Dubai ",
             description:
               "direct highway access keeps transit time between storage and Dubai delivery points short.",
@@ -122,7 +122,7 @@ Every storage warehouse contract through OSS is built around cargo type, volume,
               "reduces manual processing errors across all inventory.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Direct highway connectivity ",
             description:
               "access to the E311 and E611 corridors supports fast transit into Dubai.",
@@ -149,41 +149,41 @@ Every storage warehouse contract through OSS is built around cargo type, volume,
         services={[
           {
             title: "Secure Commercial Warehousing",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             alt:"Freezone Storage Space in Sharjah by Open Yard Storage FZC",
             description:
               "Storage for raw materials, industrial equipment, and finished goods in reinforced, high-clearance facilities near Dubai.",
           },
           {
             title: "WMS Inventory Tracking",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             alt:"Storage Space in Sharjah by Open Yard Storage FZC",
             description:
               "Real-time stock control through a warehouse management system with batch tracking and replenishment alerts.",
           },
           {
             title: "Long-Term Storage",
-            image: "/images/services/images.jpg",
+            image: "/images/services/images.webp",
             description:
               "Fixed pallet positions for manufacturing components and seasonal overstock destined for Dubai distribution.",
           },
           {
             title: "Short-Term Warehousing",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             alt:"Storage Warehouse Dubai by Open Yard Storage FZC",
             description:
               "Temporary space for sudden inbound shipments or promotional inventory spikes ahead of Dubai sales periods.",
           },
           {
             title: "Cross-Docking to Dubai",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             alt:"Warehouse Companies in UAE by Open Yard Storage FZC",
             description:
               "Cargo moves from container arrival directly to outbound delivery into Dubai, cutting storage time.",
           },
           {
             title: "Scalable B2B and E-Commerce Storage",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description:
               "Dedicated picking zones and sorting stations for high-SKU inventory serving Dubai retail channels.",
           },
@@ -213,13 +213,13 @@ Every storage warehouse contract through OSS is built around cargo type, volume,
               "storage scales to handle high order volumes during Dubai peak sales periods.",
           },
           {
-            image: "/images/services/engineer.png",
+            image: "/images/services/engineer.webp",
             title: "Construction and Infrastructure",
             description:
               "open-yard and covered storage for building materials headed to Dubai project sites.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             title: "Import and Export Operators ",
             description:
               "cross-docking supports fast ocean and air freight transit connected to Dubai.",
@@ -366,7 +366,7 @@ Every storage warehouse contract through OSS is built around cargo type, volume,
         description="Whether you need scalable B2B warehousing, real-time WMS visibility, or a reliable storage warehouse in Dubai's reach, OSS has the facility infrastructure to support it. Contact the OSS logistics team for a storage layout and quote."
         buttonText="Contact OSS for a Dubai Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

@@ -38,27 +38,27 @@ export default function LashingRepackingServices() {
         services={[
           {
             title: "Professional cargo lashing and securing",
-            image: "/images/services/cargo-lashing-securing.png",
+            image: "/images/services/cargo-lashing-securing.webp",
             alt: "OSS Logistics team lashing a wooden crate onto a flatbed truck and wrapping machinery on a pallet",
           },
           {
             title: "Repacking and re-packing of cargo",
-            image: "/images/services/secure.jpg",
+            image: "/images/services/secure.webp",
             alt: "Warehouse team checking packed cartons on shelves",
           },
           {
             title: "Container stuffing and cargo arrangement",
-            image: "/images/services/container-cross-stuffing.jpeg",
+            image: "/images/services/container-cross-stuffing.webp",
             alt: "Forklift loading cartons into a shipping container at the port",
           },
           {
             title: "Protection of heavy, oversized, and delicate cargo",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             alt: "Wrapped palletized cargo stored on warehouse racking",
           },
           {
             title: "Secure preparation for transportation and storage",
-            image: "/images/services/warehousing.jpeg",
+            image: "/images/services/warehousing.webp",
             alt: "Palletized cargo prepared for dispatch in a warehouse",
           },
         ]}
@@ -70,7 +70,7 @@ export default function LashingRepackingServices() {
         description="With proper packing and secure lashing, we help ensure your cargo reaches its destination safely and in good condition."
         buttonText="Contact Us"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

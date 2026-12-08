@@ -17,7 +17,7 @@ export default function ChallengeSection({
             {title}
           </h2>
 
-          <p className="mt-4 text-red-500 font-medium">
+          <p className="mt-4 text-red-600 font-medium">
             {subtitle}
           </p>
 

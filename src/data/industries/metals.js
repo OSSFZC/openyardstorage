@@ -18,7 +18,7 @@ title:"Specialised Storage & Logistics Solutions for the Metals and Scrap Indust
 subtitle:"Streamline Your Metal and Scrap Operations – Request a Custom Solution",
 buttonText:"Request a Custom Solution",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,37 +97,37 @@ title:"Comprehensive Metals & Scrap Logistics Services",
 services:[
 {
 title:"Open Yard Storage for Bulk Metals and Scrap",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure storage environments designed for heavy and high-volume materials."
 },
 {
 title:"Heavy-Duty Industrial Storage Solutions",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Infrastructure designed to support oversized loads and industrial materials."
 },
 {
 title:"Material Segregation and Staging Support",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Organised yard layouts for efficient separation and access."
 },
 {
 title:"Overflow Storage for Processing Operations",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Buffer storage supporting fluctuating scrap and metal volumes."
 },
 {
 title:"Inbound and Outbound Cargo Coordination",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Structured receiving and dispatch coordination."
 },
 {
 title:"Secure Industrial Yard Management",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Controlled access environments ensuring safety and accountability."
 },
 {
 title:"Custom Storage Frameworks for Metals & Scrap Businesses",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Tailored yard layouts aligned with operational workflows."
 }
 ]
@@ -212,7 +212,7 @@ cta:{
 title:"Strengthen Your Metals & Scrap Operations with OSS",
 buttonText:"Speak to Our Industrial Logistics Experts",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 }
 
 };

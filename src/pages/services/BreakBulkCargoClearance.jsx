@@ -34,7 +34,7 @@ export default function BreakBulkCargoClearance() {
         subtitle="Get Started with a Free Consultation"
         buttonText="Contact Us for Expert Solutions"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/custom-clerance.jpeg"
+        backgroundImage="/images/services/custom-clerance.webp"
       />
 
       <TrustedSlider />
@@ -107,27 +107,27 @@ export default function BreakBulkCargoClearance() {
         services={[
           {
             title: "Customs Brokerage",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Fast and accurate customs clearance for break bulk and project cargo.",
           },
           {
             title: "Port Handling & Coordination",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Efficient vessel discharge, cargo handling, and terminal coordination.",
           },
           {
             title: "Freight Forwarding",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Seamless transportation planning for oversized and non-containerized cargo",
           },
           {
             title: "Regulatory Compliance",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Complete documentation and compliance management for international shipments",
           },
           {
             title: "Project Cargo Logistics",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Specialized logistics solutions for heavy, oversized, and complex cargo movements.",
           },
         ]}
@@ -224,7 +224,7 @@ export default function BreakBulkCargoClearance() {
         title="Ready to Streamline Your Cargo Operations?"
         buttonText="Contact Us for Expert Solutions"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

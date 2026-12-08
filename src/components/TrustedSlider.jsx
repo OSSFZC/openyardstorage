@@ -1,7 +1,3 @@
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay } from "swiper/modules";
-import "swiper/css";
-
 const logos = [
   "/logos/amazon.png",
   "/logos/Google.png",
@@ -31,36 +27,25 @@ export default function TrustedSlider({
           )}
         </div>
 
-        {/* Slider */}
-        <Swiper
-          modules={[Autoplay]}
-          slidesPerView={2}
-          spaceBetween={40}
-          loop={true}
-          speed={4000}
-          autoplay={{
-            delay: 0,
-            disableOnInteraction: false,
-          }}
-          breakpoints={{
-            640: { slidesPerView: 3 },
-            768: { slidesPerView: 4 },
-            1024: { slidesPerView: 6 },
-          }}
-          className="!ease-linear"
-        >
-          {logos.map((logo, index) => (
-            <SwiperSlide key={index}>
-              <div className="flex items-center justify-center h-20">
-                <img
-                  src={logo}
-                  alt="brand logo"
-                  className="h-10 object-contain opacity-80 hover:opacity-100 transition"
-                />
+        {/* Continuously scrolling logos. Pure CSS (see .logo-marquee in index.css),
+            so this section needs no slider JavaScript: 2 / 3 / 4 / 6 logos in view
+            by screen width, 40px apart, one logo every 4 seconds. The list is
+            repeated once so the loop has no gap. */}
+        <div className="logo-marquee overflow-hidden">
+          <div className="logo-marquee-track">
+            {[...logos, ...logos].map((logo, index) => (
+              <div key={index} className="logo-marquee-item" aria-hidden={index >= logos.length || undefined}>
+                <div className="flex items-center justify-center h-20">
+                  <img loading="lazy" decoding="async"
+                    src={logo}
+                    alt="brand logo"
+                    className="h-10 object-contain opacity-80 hover:opacity-100 transition"
+                  />
+                </div>
               </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,27 +1,33 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { client } from "../sanityClient";
+import { fetchAllPosts } from "../lib/posts";
 
 export default function Hero() {
   const [slides, setSlides] = useState([]);
   const [active, setActive] = useState(0);
 
-  // ✅ Fetch blogs from Sanity
+  // Latest posts (Sanity + src/data/localPosts.js), newest first.
   useEffect(() => {
-    client
-      .fetch(`*[_type == "post"] | order(coalesce(publishedAt, _createdAt) desc)[0...5]{
-        _id,
-        title,
-        slug,
-        "publishedAt": coalesce(publishedAt, _createdAt),
-        mainImage{
-          asset->{url}
-        }
-      }`)
-      .then((data) => {
-        setSlides(data);
-      })
-      .catch(console.error);
+    fetchAllPosts().then((posts) => setSlides(posts.slice(0, 5)));
+  }, []);
+
+  // Background video: the poster shows straight away; the video file (smaller on
+  // phones) starts loading only after the page has finished loading, so it does
+  // not slow down the first view. Skipped when the visitor asked to save data.
+  const video = useRef(null);
+  useEffect(() => {
+    const el = video.current;
+    if (!el || navigator.connection?.saveData) return;
+    const start = () => {
+      el.src = window.matchMedia("(max-width: 767px)").matches ? "/videos/hero-mobile.mp4" : "/videos/hero.mp4";
+      el.play?.().catch(() => {});
+    };
+    if (document.readyState === "complete") {
+      const id = setTimeout(start, 300);
+      return () => clearTimeout(id);
+    }
+    window.addEventListener("load", start, { once: true });
+    return () => window.removeEventListener("load", start);
   }, []);
 
   // ✅ Auto slide
@@ -40,14 +46,15 @@ export default function Hero() {
       
       {/* Background Video */}
       <video
+        ref={video}
         className="absolute inset-0 h-full w-full object-cover"
-        autoPlay
+        poster="/videos/hero-poster.webp"
         muted
         loop
         playsInline
-      >
-        <source src="/videos/hero.mp4" type="video/mp4" />
-      </video>
+        preload="none"
+        aria-hidden="true"
+      />
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/50"></div>
@@ -79,7 +86,7 @@ export default function Hero() {
           <div className="relative ml-auto hidden lg:flex items-center mt-16">
 
             {/* LEFT ARROW */}
-            <button
+            <button aria-label="Previous post"
               onClick={() =>
                 setActive((active - 1 + slides.length) % slides.length)
               }
@@ -96,7 +103,7 @@ export default function Hero() {
                 <img
                   src={
                     slides[active]?.mainImage?.asset?.url ||
-                    "/images/default.jpg"
+                    "/images/services/Yard-for-Rent-in-Sharjah.webp"
                   }
                   alt={slides[active]?.title}
                   className="h-[200px] w-full rounded-[22px] object-cover"
@@ -123,14 +130,14 @@ export default function Hero() {
               {/* RED ARROW BUTTON */}
               <Link
                 to={`/blogs/${slides[active]?.slug?.current}`}
-                className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-red-100 text-red-600"
+                className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-red-100 text-red-700"
               >
                 ↗
               </Link>
             </div>
 
             {/* RIGHT ARROW */}
-            <button
+            <button aria-label="Next post"
               onClick={() =>
                 setActive((active + 1) % slides.length)
               }

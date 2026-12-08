@@ -16,7 +16,7 @@ export default function OurStory() {
        subtitle="Your One-Stop Solution for Industrial Needs"
         buttonText="Discover Our Journey"
         buttonLink="#contact"
-        backgroundImage="/images/ship-sailing-sea-against-sky.jpg"
+        backgroundImage="/images/ship-sailing-sea-against-sky.webp"
       title="The OSS Story: From Storage to Strategic Logistics Partnership." /> 
        
 
@@ -27,7 +27,7 @@ export default function OurStory() {
         {/* Left Image */}
         {/*<div className="flex justify-center">
           <img
-            src="/images/founder.jpg"  // replace with your image path
+            src="/images/founder.webp"  // replace with your image path
             alt="Founder"
             className="w-full max-w-md rounded-md object-cover"
           />
@@ -36,7 +36,7 @@ export default function OurStory() {
         {/* Right Content */}
         <div>
           <div className="flex items-center gap-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Our Origins
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -90,7 +90,7 @@ export default function OurStory() {
         <div>
           {/* Small heading with line */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Growth & Evolution
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -142,7 +142,7 @@ export default function OurStory() {
         {/* Right Image */}
         <div className="flex justify-center">
           <img
-            src="/images/warehouse.jpg" // replace with your image
+            src="/images/warehouse.webp" // replace with your image
             alt="Warehouse operations"
             className="w-full max-w-lg object-cover rounded-md"
           />
@@ -185,7 +185,7 @@ export default function OurStory() {
         {/* Left Image */}
         <div className="flex justify-center">
           <img
-            src="/images/team-warehouse.jpg" // replace image path
+            src="/images/team-warehouse.webp" // replace image path
             alt="Our team culture"
             className="w-full max-w-lg object-cover rounded-md"
           />
@@ -195,7 +195,7 @@ export default function OurStory() {
         <div>
           {/* Small heading with line */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Growth & Evolution
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -242,7 +242,7 @@ export default function OurStory() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/images/cta-about.jpg')", // replace image
+          backgroundImage: "url('/images/cta-about.webp')", // replace image
         }}
       ></div>
 
@@ -284,7 +284,7 @@ export default function OurStory() {
         <div>
           {/* Small heading */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Contact Us
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>

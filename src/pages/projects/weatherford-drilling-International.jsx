@@ -10,7 +10,7 @@ export default function WeatherfordDrillingInternational() {
 <>
     <InnerHero
            
-            backgroundImage="/images/industries/medical-bg.jpg"
+            backgroundImage="/images/industries/medical-bg.webp"
           title="Weatherford Drilling International - Project " /> 
     
     
@@ -60,22 +60,22 @@ export default function WeatherfordDrillingInternational() {
         {/* Image Grid */}
         <div className="grid md:grid-cols-2 gap-8">
           <img
-            src="/images/projects/weatherford1.png"
+            src="/images/projects/weatherford1.webp"
             alt="Weatherford Project"
             className="rounded-lg shadow-md w-full h-80 object-cover"
           />
           <img
-            src="/images/projects/weatherford2.png"
+            src="/images/projects/weatherford2.webp"
             alt="Weatherford Project"
             className="rounded-lg shadow-md w-full h-80 object-cover"
           />
           <img
-            src="/images/projects//weatherford3.png"
+            src="/images/projects/weatherford3.webp"
             alt="Weatherford Project"
             className="rounded-lg shadow-md w-full h-80 object-cover"
           />
           <img
-            src="/images/projects/weatherford4.png"
+            src="/images/projects/weatherford4.webp"
             alt="Weatherford Project"
             className="rounded-lg shadow-md w-full h-80 object-cover"
           />

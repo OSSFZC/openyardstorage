@@ -40,7 +40,6 @@ export const canonicalRoutes = [
   "/services/cargo-service-dubai",
   "/services/logistic-truck-company-sharjah",
   "/services/container-freight-logistics",
-  "/services/container-logistics-transport-sharjah",
   "/services/freight-logistics-services",
   "/services/freight-forwarding-management",
   "/services/hamriyah-port-sharjah",

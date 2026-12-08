@@ -27,7 +27,7 @@ export default function OpenYardStorage() {
         subtitle="OSS provides open yard storage for rent in Sharjah for heavy equipment, containers, vehicles, construction materials, and oversized cargo, offering secure facilities, flexible rental terms, scalable storage solutions, and convenient highway access for efficient operations."
         buttonText="Request an Open Yard Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/warehousing.jpeg"
+        backgroundImage="/images/services/warehousing.webp"
       />
 
       <TrustedSlider
@@ -79,19 +79,19 @@ export default function OpenYardStorage() {
               "space for machinery, containers, vehicles, and project materials.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Flexible rental terms ",
             description:
               "short-term and long-term agreements to suit changing project requirements.",
           },
           {
-            image: "/images/services/insurance.png",
+            image: "/images/services/insurance.webp",
             title: "Secure storage environment ",
             description:
               "monitored facilities with controlled site access and perimeter security.",
           },
           {
-            image: "/images/locations/small-distance.png",
+            image: "/images/locations/small-distance.webp",
             title: "Excellent transport connectivity ",
             description:
               "quick access to major highways for efficient cargo movement.",
@@ -107,7 +107,7 @@ Each yard for rent in Sharjah is selected based on storage volume, equipment siz
         description="Benefits of choosing OSS open yard storage include"
         features={[
           {
-            image: "/images/services/24-7.png",
+            image: "/images/services/24-7.webp",
             title: "24/7 monitored security",
             description:
               "CCTV surveillance, controlled entry points, and secure perimeter fencing. ",
@@ -125,13 +125,13 @@ Each yard for rent in Sharjah is selected based on storage volume, equipment siz
               "customised space allocation based on equipment size and project needs.",
           },
           {
-            image: "/images/services/pin.png",
+            image: "/images/services/pin.webp",
             title: "Strategic location  ",
             description:
               "convenient access to E311 and E611 highways for efficient logistics.",
           },
           {
-            image: "/images/services/rental-service.png",
+            image: "/images/services/rental-service.webp",
             title: "Scalable rental options ",
             description:
               "increase or reduce storage capacity as operational requirements change.",
@@ -146,37 +146,37 @@ Each yard for rent in Sharjah is selected based on storage volume, equipment siz
         services={[
           {
             title: "Equipment Storage",
-            image: "/images/services/short-warehouse.jpeg",
+            image: "/images/services/short-warehouse.webp",
             description:
               "Secure outdoor storage for construction equipment, generators, cranes, and heavy machinery.",
           },
           {
             title: "Container Storage",
-            image: "/images/industries/container-storage.jpg",
+            image: "/images/industries/container-storage.webp",
             description:
               "Dedicated yard space for loaded or empty shipping containers with convenient transport access.",
           },
           {
             title: "Construction Material Storage",
-            image: "/images/services/freezone-mainland.jpg",
+            image: "/images/services/freezone-mainland.webp",
             description:
               "Store steel, pipes, timber, concrete products, scaffolding, and bulk project materials safely.",
           },
           {
             title: "Vehicle and Fleet Storage",
-            image: "/images/industries/vehicle-and-fleet.jpg",
+            image: "/images/industries/vehicle-and-fleet.webp",
             description:
               "Secure parking and storage for commercial vehicles, trailers, buses, and industrial fleets.",
           },
           {
             title: "Project-Based Yard Rental",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             description:
               "Flexible outdoor storage for temporary construction, infrastructure, and industrial projects.",
           },
           {
             title: "Oversized Cargo Storage",
-            image: "/images/warehouse.png",
+            image: "/images/warehouse.webp",
             description:
               "Space for large industrial components, fabricated structures, transformers, and heavy equipment that require outdoor handling.",
           },
@@ -206,13 +206,13 @@ Each yard for rent in Sharjah is selected based on storage volume, equipment siz
               "storage for pipes, fabrication materials, and field equipment.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Manufacturing Businesses",
             description:
               "overflow storage for raw materials and finished industrial products.",
           },
           {
-            image: "/images/services/engineer.png",
+            image: "/images/services/engineer.webp",
             title: "Infrastructure and Engineering Firms",
             description:
               "outdoor space for heavy equipment, project components, and temporary site inventory.",
@@ -349,7 +349,7 @@ Each yard for rent in Sharjah is selected based on storage volume, equipment siz
         description="Whether you need temporary project storage or a long-term yard for rent in Sharjah, OSS provides secure outdoor facilities with flexible rental options and excellent transport access. Speak with our team today to discuss your storage requirements and receive a customised quotation."
         buttonText="Contact OSS for an Open Yard Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

@@ -24,219 +24,219 @@ export default function FreightForwardingCompaniesSharjah() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Superior Freight Solutions Tailored for You"
+        eyebrow="Local Storage for Sharjah Forwarders"
         title="Storage Support for Freight Forwarding Companies in Sharjah"
-        subtitle="OSS provides warehousing and dispatch coordination for freight forwarding companies in Sharjah that need reliable storage paired with dependable cargo movement. Combined with the OSS air and sea freight network, storage in Sharjah connects directly to outbound dispatch, so freight forwarding companies don't need to manage separate storage and freight vendors for the same cargo."
+        subtitle="OSS gives freight forwarding companies in Sharjah a local warehouse in Hamriyah Free Zone with sea and air freight coordination attached. Cargo can be received, held and released for export from within the emirate, close to Sharjah's ports and with access to the E311 and E611 roads, without being passed between separate storage and freight vendors."
         buttonText="Request a Sharjah Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
-        title="Trusted by Businesses Across the UAE and Worldwide"
-        description="Companies relying on OSS for storage and dispatch support include international freight forwarders, customs brokers, and freight forwarding companies that need consistent warehousing to consolidate client cargo before onward dispatch."
+        title="Relied On by Forwarders Operating in Sharjah"
+        description="Forwarders, customs brokers and logistics firms based in and around Sharjah use OSS to keep client cargo near the ports they ship from, instead of trucking it in from storage elsewhere in the UAE."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
-        // subtitle="Struggling with Inefficient Freight Management?"
-        title="Why Freight Forwarding Companies in Sharjah Need a Coordinated Storage Partner"
-        description="Freight forwarding companies operating without a dedicated storage partner commonly face four problems:"
-        // description2="OSS FZC simplifies freight forwarding by combining advanced logistics planning, real-time tracking technology, and regulatory expertise to ensure smooth cargo movement."
+        // subtitle="Where Sharjah forwarders lose time"
+        title="Why Freight Forwarding Companies in Sharjah Need a Local Storage Partner"
+        description="Forwarders in the emirate who store client cargo far from their port of loading, or with an unrelated warehouse, often report the same four issues:"
+        // description2="Keeping storage close to the port of loading shortens the last leg of every export."
         rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiPackage,
-            title: "Disconnected storage and freight booking",
-            text: "Coordinating separate warehousing and freight providers adds delays before client cargo reaches the port or airport.",
+            title: "Long transfers to the port",
+            text: "Cargo stored outside Sharjah has further to travel on export day, and any delay on the road eats into the vessel cut-off.",
           },
           {
             icon: FiClock,
-            title: "Inconsistent dispatch scheduling",
-            text: "Ad hoc bookings without a fixed storage partner lead to unpredictable loading and departure windows.",
+            title: "Unplanned loading slots",
+            text: "Booking a different warehouse for each job makes it hard to fix loading times with the shipping line or airline.",
           },
           {
             icon: FiFileText,
-            title: "Complex customs and documentation",
-            text: "Forwarded shipments require accurate paperwork, and errors at the port cause costly delays for downstream clients.",
+            title: "Customs paperwork errors",
+            text: "A wrong HS code or a mismatched packing list can stop a shipment at a Sharjah port and delay every client waiting on it.",
           },
           {
             icon: FiEye,
-            title: "Limited visibility once cargo leaves storage",
-            text: "Forwarders lose track of shipment status once freight moves out of the warehouse, making client updates harder to manage.",
+            title: "Status gaps after gate-out",
+            text: "Once a truck leaves an outside warehouse, forwarders often have to call around to find out where the cargo has got to.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Freight Coordination That Simplifies Every Shipment"
-        description="OSS addresses each of these directly:"
+        title="How a Sharjah-Based Partner Closes Those Gaps"
+        description="Keeping storage and dispatch with one local operator changes four things:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and freight dispatch",
+            title: "Short road leg to export",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "Storage in Hamriyah Free Zone has direct access to the E311 and E611 roads, close to Sharjah's ports.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable dispatch scheduling",
+            title: "Fixed loading appointments",
             description:
-              "Dedicated freight coordination reduces the unpredictability of ad hoc bookings.",
+              "Regular release slots are agreed with one local team instead of negotiated job by job.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Documentation support",
+            image: "/images/services/offer.webp",
+            title: "Documents checked locally",
             description:
-              "Export paperwork and customs requirements are managed as part of the shipping process.",
+              "Export paperwork and customs documents are reviewed in Sharjah before the cargo moves.",
           },
           {
             image: "/icons/Real-time.png",
-            title: "End-to-end tracking",
+            title: "Status from the same team",
             description:
-              "Cargo status is visible from Sharjah storage through arrival at the destination.",
+              "The team that stored the cargo also updates its status from Sharjah through to destination.",
           },
         ]}
       />
 
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS Difference Section"
-        title="Storage Built Around the Needs of Freight Forwarding Companies"
-        description="OSS operates a warehousing network built to support freight forwarding companies in Sharjah, so client cargo doesn't need to move between unrelated storage and freight vendors before dispatch. Inventory can move from an OSS warehouse straight into sea or air freight without added transfer delays.
+        eyebrow="Why a Sharjah Base Matters"
+        title="A Forwarding Warehouse Inside the Emirate You Ship From"
+        description="Freight forwarding companies in Sharjah work to tight port cut-offs, so the distance and the number of handovers between warehouse and quay matter. OSS keeps client cargo in Hamriyah Free Zone and books the outbound sea or air leg through the same team, which removes the transfer between an outside warehouse and a separate freight agent.
 
-Every storage contract through OSS is structured around cargo type, shipment frequency, and destination, giving forwarders a faster path from storage to dispatch than working with disconnected vendors. This matters most for operators managing multiple client accounts, where consistent handling and scheduling directly affect delivery reliability and client trust.
+Each storage arrangement is planned around what the forwarder ships, how often and to where. For Sharjah forwarders handling several shippers, a local and consistent setup makes it easier to commit to loading dates and to keep each client informed.
 
-What freight forwarding companies get from OSS's storage and freight coordination:"
+What forwarders in Sharjah get from working with OSS:"
         features={[
           {
             image: "/images/services/tracking.png",
             title: "Barcode and RFID tracking",
             description:
-              "Cargo status is logged at each handling point, from warehouse storage through dispatch.",
+              "Every pallet is scanned at our Sharjah facility on arrival, in storage and at release.",
           },
           {
             image: "/images/services/logistic.png",
             title: "Trained freight coordinators",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for consolidated shipments.",
+              "Local coordinators handle documents, loading and dispatch timing for grouped shipments.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Port and airport connectivity",
             description:
-              "Direct access to major transport corridors supports fast transfer from storage to departure points.",
+              "E311 and E611 road access links Hamriyah storage with Sharjah's ports and the region's airports.",
           },
           {
             image: "/images/industries/boxes.png",
             title: "Flexible shipment sizes",
             description:
-              "Small parcels and full pallet-level cargo are both supported.",
+              "Loose cartons and full pallets can both be received and held in Sharjah.",
           },
           {
             image: "/images/services/stock.png",
             title: "Consolidated warehousing and dispatch",
             description:
-              "Storage and freight are managed under a single contract.",
+              "Local storage and the outbound freight booking sit under one agreement.",
           },
         ]}
       />
 
       {/* SERVICES */}
       <ServiceGridSection
-        eyebrow="Services"
-        title="Storage and Freight Offerings for Forwarding Companies"
+        eyebrow="Sharjah Services"
+        title="Forwarder Services Delivered From Hamriyah, Sharjah"
         services={[
           {
-            title: "Cargo Consolidation and Warehousing",
-            image: "/images/warehouse.png",
+            title: "Sharjah Consolidation Point",
+            image: "/images/warehouse.webp",
             alt: "International Logistics and Transport by Open Yard Storage FZC",
             description:
-              "Storage in Sharjah for forwarders that need a staging point between inbound client cargo and outbound dispatch.",
+              "A warehouse in the emirate where inbound client cargo can be gathered and grouped before export from a Sharjah port.",
           },
           {
-            title: "Export Documentation and Customs Support",
-            image: "/images/services/bill-of-entry.jpg",
+            title: "Customs Paperwork in Sharjah",
+            image: "/images/services/bill-of-entry.webp",
             alt: "Forwarding Freight Companies  by Open Yard Storage FZC",
             description:
-              "Paperwork and clearance handling built into the shipping process to reduce delays at the port or airport.",
+              "Export documents and clearance paperwork are prepared locally alongside the cargo, lowering the risk of holds at the port.",
           },
           {
-            title: "Warehouse-to-Port Coordination",
-            image: "/images/services/security.jpg",
+            title: "Hamriyah-to-Port Transfers",
+            image: "/images/services/security.webp",
             description:
-              "Storage and outbound freight are managed together, removing the need to coordinate separate providers.",
+              "Cargo leaves our Hamriyah storage on a schedule matched to the vessel or flight, handled by the same team that stored it.",
           },
           {
-            title: "Full and Part Shipment Options",
-            image: "/images/services/logistics.jpg",
+            title: "Space Matched to Your Volume",
+            image: "/images/services/logistics.webp",
             description:
-              "Flexible storage and freight capacity so forwarders only pay for the space their client cargo requires.",
+              "Forwarders rent only the Sharjah storage their client cargo needs, whether that is a few pallets or a larger allocation.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Local Status Reporting",
+            image: "/images/services/shipment-tracking.webp",
             description:
-              "Digital tracking gives forwarders visibility into cargo status from storage through international arrival, useful for keeping their own clients updated.",
+              "Status updates from our Sharjah facility onward help forwarders keep shippers informed without chasing third parties.",
           },
           {
-            title: "Combined Sea and Air Coordination",
-            image: "/images/locations/sea-freight.jpg",
+            title: "Sea and Air Departures From Sharjah",
+            image: "/images/locations/sea-freight.webp",
             alt: "Freight Forwarding Companies in Sharjah by Open Yard Storage FZC",
             description:
-              "Freight forwarding companies can pair sea freight for bulk cargo with air freight for urgent client shipments under the same provider.",
+              "Heavy, non-urgent cargo can leave Sharjah by sea while time-critical items go by air, arranged by one local team.",
           },
         ]}
       />
 
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry Section"
-        title="Storage Support Across Five Business Sectors"
+        eyebrow="Sectors Served From Sharjah"
+        title="Sharjah Storage Support for Five Sectors"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Commodity shipments move faster with dedicated storage and dispatch coordination.",
+              "Sharjah trading houses stage mixed commodity loads close to their port of export.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Components and finished goods move on scheduled freight lanes.",
+              "Locally made components and finished goods wait near the port until their freight slot.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Sensitive shipments benefit from controlled storage ahead of dispatch.",
+              "Sensitive goods are kept in controlled storage in Sharjah before onward shipment.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Fast replenishment during peak sales periods relies on quick dispatch from storage.",
+              "Peak-season stock is held in Sharjah and released quickly when retailers reorder.",
           },
           {
             image: "/images/locations/shipped.png",
             title: "Freight Forwarding and Logistics",
             description:
-              "Freight forwarding companies use OSS storage to consolidate multi-client cargo before onward dispatch.",
+              "Forwarders based in the emirate group cargo from several shippers before dispatch.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
-        eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Freight Forwarding Companies"
-        description="Freight forwarding companies moving client cargo internationally need customs processing that moves as fast as their freight. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving forwarders duty-efficient handling built directly into the storage and dispatch process rather than managed as a separate step."
+        eyebrow="Sharjah Free Zones"
+        title="Free Zone Access for Freight Forwarding Companies in Sharjah"
+        description="OSS is close to two Sharjah free zones, the SAIF Zone and Hamriyah Free Zone. For forwarders based in the emirate, storing client cargo nearby means duty-efficient handling can be part of the normal storage and dispatch routine, rather than a separate arrangement made for every shipment."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Operational Performance That Businesses Trust"
-        subtitle="Storage and freight forwarding supported by secure infrastructure, reliable routing, and coordinated transport services."
+        title="Our Sharjah Operation in Numbers"
+        subtitle="Infrastructure and routing that forwarders in Sharjah work with every day."
         stats={[
           {
             value: 260000,
@@ -251,27 +251,27 @@ What freight forwarding companies get from OSS's storage and freight coordinatio
             unit: "Clients",
             label: "Enterprise Client Base",
             description:
-              "Active manufacturing, trading, and forwarding clients.",
+              "Businesses in manufacturing, trading and forwarding.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Handled through our Sharjah facility monthly.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Round-the-clock CCTV and automated fire suppression on site.",
           },
           {
             value: 2,
             unit: "Modes",
             label: "Route Coverage",
             description:
-              "Sea and air freight lanes connecting Sharjah to regional and global destinations.",
+              "Sea and air routes from Sharjah to the region and beyond.",
           },
         ]}
       />
@@ -282,91 +282,91 @@ What freight forwarding companies get from OSS's storage and freight coordinatio
           {
             title: "About Us",
             subtitle:
-              "Storage and Freight Experience Built for Freight Forwarding Companies",
+              "Supporting Sharjah Forwarders With Storage Experience Since 2006",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, developing warehousing capabilities that support freight forwarding companies alongside its wider sea and air freight services. Fast documentation turnaround, warehouse-to-port coordination, and destination-specific handling are built into how OSS structures every shipment for its forwarding clients. \n\n Forwarders using OSS for storage in Sharjah get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating consolidated cargo movement across multiple destination countries.",
+              "OSS has provided storage and logistics in the UAE since 2006 and works from Hamriyah Free Zone in Sharjah, alongside its sea and air freight services. Forwarders benefit from prompt document turnaround, releases timed to Sharjah port bookings and handling suited to each destination. \n\n Freight forwarders storing with OSS in Sharjah have a dedicated account manager, schedules that can flex with client orders, and a local logistics team used to consolidating cargo for many destination countries.",
           },
           {
             title: "Our Team",
             subtitle:
-              "Staff Coordinating Storage and Dispatch for Forwarding Companies",
+              "Our Sharjah Team for Forwarding Clients",
             description:
-              "OSS storage operations for freight forwarding companies are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling for cargo moving through Sharjah's ports and airports.",
+              "At our Hamriyah facility, dispatch coordinators, documentation specialists and warehouse technicians receive forwarders' cargo, prepare export documents and plan each load for Sharjah's ports and airports.",
           },
         ]}
       />
 
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Storage for Freight Forwarding Companies in Sharjah"
+        title="Questions From Freight Forwarding Companies in Sharjah"
         faqs={[
           {
             question:
-              "Does OSS offer storage support for freight forwarding companies?",
+              "Where is OSS storage located in Sharjah?",
             answer:
-              "Yes. OSS coordinates warehousing alongside its wider sea and air freight services, giving forwarders a single partner for storage and dispatch.",
+              "OSS operates in Hamriyah Free Zone, Sharjah, with access to the E311 and E611 roads and close to the SAIF Zone and Sharjah's ports.",
           },
           {
             question:
-              "What documentation support is included in the forwarding and shipping process?",
+              "Do forwarders need a separate freight agent if they store with OSS?",
             answer:
-              "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port or airport.",
+              "No. OSS arranges sea and air freight alongside its Sharjah warehousing, so freight forwarding companies in Sharjah can use one partner for storage and dispatch.",
           },
           {
             question:
-              "Can freight forwarding companies combine sea and air freight for the same client shipment?",
+              "How does OSS help avoid paperwork delays at Sharjah ports?",
             answer:
-              "Yes. Bulk cargo can move by sea while urgent portions move by air, under the same provider.",
+              "Export documents and customs clearance coordination are handled together with the cargo, so files can be checked before the shipment reaches the port.",
           },
           {
             question:
-              "Does OSS support cargo consolidation for freight forwarding companies?",
+              "Can cargo leave Sharjah partly by sea and partly by air?",
             answer:
-              "Yes. OSS provides warehousing that forwarders use to consolidate multi-client cargo before onward dispatch.",
+              "Yes. Larger volumes can ship by sea while urgent items go by air, with both arranged from the same Sharjah stock.",
           },
           {
-            question: "What cargo types can be stored and shipped through OSS?",
+            question: "Can a Sharjah forwarder consolidate cargo from different clients at OSS?",
             answer:
-              "OSS stores and ships general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+              "Yes. Forwarders use the OSS warehouse to gather and group multi-client cargo before it is dispatched onward.",
           },
           {
-            question: "How is cargo tracked once it leaves storage?",
+            question: "Which goods can be kept at the OSS facility in Sharjah?",
             answer:
-              "A digital tracking system provides visibility into shipment status from storage through arrival at the destination, which forwarders can pass on to their own clients.",
-          },
-          {
-            question:
-              "What are the contract terms for freight forwarding company clients?",
-            answer:
-              "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring storage and freight needs.",
+              "Typical cargo includes general trading goods, industrial components and palletized commercial goods. Non-hazardous items are handled under standard procedures, and specialized goods follow separate safety rules.",
           },
           {
             question:
-              "Does OSS support free zone coordination for freight forwarding companies?",
+              "Can I follow cargo after it leaves the Sharjah warehouse?",
             answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the storage and shipping process.",
+              "Yes. OSS tracks shipment status digitally from Sharjah storage through to arrival, and forwarders can pass these updates on to their clients.",
           },
           {
             question:
-              "Can storage capacity scale for forwarders with seasonal demand?",
+              "Are short-term storage agreements available in Sharjah?",
             answer:
-              "Yes. Capacity adjusts to shipment volume, supporting freight forwarding companies through both steady and high-demand periods.",
+              "Yes. Monthly agreements suit forwarders with occasional shipments, and multi-year contracts are available for regular storage and freight volumes.",
           },
           {
             question:
-              "What operational standards does OSS follow for storage and freight forwarding support?",
+              "Which free zones are near the OSS facility?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+              "The SAIF Zone and Hamriyah Free Zone are both close by, which supports duty-efficient handling within the storage and dispatch process.",
+          },
+          {
+            question:
+              "Can Sharjah storage space grow during busy shipping seasons?",
+            answer:
+              "Yes. Space is adjusted to the volume you are moving, so forwarders can expand for peak periods and scale back when demand eases.",
           },
         ]}
       />
       {/* CTA */}
       <CTASection
-        title="Move Client Cargo with a Coordinated Storage and Freight Partner"
-        description="Whether you need standalone storage in Sharjah or a combined service that pairs warehousing with sea and air freight dispatch, OSS has the infrastructure and experience to support freight forwarding companies in Sharjah of any size. Contact the OSS team for a storage and shipping schedule quote."
+        title="Keep Client Cargo in Sharjah, Close to Where It Ships"
+        description="Whether you only need local warehousing or want storage combined with sea and air freight dispatch, OSS supports freight forwarding companies in Sharjah of any size from its Hamriyah Free Zone facility. Speak to the OSS team for a Sharjah storage and dispatch quote."
         buttonText="Contact OSS for a Freight Forwarding Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

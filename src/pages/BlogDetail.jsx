@@ -3,15 +3,20 @@ import { useParams, Link } from "react-router-dom";
 import { client } from "../sanityClient";
 import useMeta from "../hooks/useMeta";
 import { PortableText } from "@portabletext/react";
+import { fetchAllPosts } from "../lib/posts";
+import { localPosts } from "../data/localPosts";
+import NotFound from "./NotFound";
 
 export default function BlogDetail() {
   const { slug } = useParams();
 
-  const [blog, setBlog] = useState(null);
+  const localPost = localPosts.find((p) => p.slug.current === slug) || null;
+  const [fetched, setFetched] = useState({ slug: null, blog: null });
   const [relatedBlogs, setRelatedBlogs] = useState([]);
 
-  // ✅ Fetch Blog
+  // Fetch the post from Sanity (posts in src/data/localPosts.js are already here).
   useEffect(() => {
+    if (localPost) return;
     client
       .fetch(
         `*[_type == "post" && slug.current == $slug][0]{
@@ -29,38 +34,29 @@ export default function BlogDetail() {
         }`,
         { slug }
       )
-       .then((data) => {
-      console.log("BLOG DATA:", data); // ✅ ADD HERE
-      setBlog(data);
-    })
-      .catch(console.error);
+      .then((data) => setFetched({ slug, blog: data }))
+      .catch((error) => {
+        console.error(error);
+        setFetched({ slug, blog: undefined });
+      });
+  }, [slug, localPost]);
+
+  // Related blogs: the latest 3 posts other than this one.
+  useEffect(() => {
+    fetchAllPosts().then((posts) => setRelatedBlogs(posts.filter((p) => p.slug?.current !== slug).slice(0, 3)));
   }, [slug]);
 
-  // ✅ Fetch Related Blogs
-  useEffect(() => {
-    client
-      .fetch(
-        `*[_type == "post"] | order(coalesce(publishedAt, _createdAt) desc)[0...3]{
-          _id,
-          title,
-          slug,
-          mainImage{
-            asset->{url}
-          }
-        }`
-      )
-      .then((data) => setRelatedBlogs(data))
-      .catch(console.error);
-  }, []);
+  const blog = localPost || (fetched.slug === slug ? fetched.blog : undefined);
 
-  // ✅ SEO
+  // SEO
   useMeta(
     blog?.title || "Blog",
-    blog?.title
-      ? blog.title + " | OSS Logistics Blog"
-      : "OSS Logistics Blog"
+    blog?.description ||
+      (blog?.title ? blog.title + " | OSS Logistics Blog" : "OSS Logistics Blog")
   );
 
+  // null: Sanity answered that there is no post with this address.
+  if (blog === null) return <NotFound />;
   if (!blog) return <p className="text-center py-20">Loading...</p>;
 
   // ✅ PortableText Styling

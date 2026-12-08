@@ -15,9 +15,9 @@ export default function ServiceGridSection({
         )}
 
         {/* Title */}
-        <h3 className="text-3xl md:text-4xl font-semibold text-gray-800 mt-2 mb-12">
+        <h2 className="text-3xl md:text-4xl font-semibold text-gray-800 mt-2 mb-12">
           {title}
-        </h3>
+        </h2>
 
         {/* Grid */}
         <div className="flex flex-wrap justify-center gap-8">
@@ -27,7 +27,7 @@ export default function ServiceGridSection({
               className="w-full sm:w-[calc(50%-2rem)] md:w-[calc(33.333%-2rem)] relative group overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-500"
             >
               {/* Image */}
-              <img
+              <img loading="lazy" decoding="async"
                 src={item.image}
                 alt={item.alt || item.title}
                 className="w-full h-72 object-cover transition duration-700 group-hover:scale-110"

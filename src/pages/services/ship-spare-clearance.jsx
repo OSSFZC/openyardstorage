@@ -33,7 +33,7 @@ export default function ShipSpareClearance() {
         subtitle="Expedite Your Clearance Needs Today – Contact Our Experts!"
         buttonText="Contact Us Today for Expert Guidance"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function ShipSpareClearance() {
         services={[
           {
             title: "Documentation Services",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Simplify complex paperwork and documentation.",
           },
           {
             title: "Customs Clearance",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Efficiently navigate through regulatory hurdles.",
           },
           {
             title: "Logistics Coordination",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Ensure smooth transit and delivery of spare parts.",
           },
           {
             title: "Real-Time Tracking",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Keep tabs on your shipments with advanced tracking.",
           },
           {
             title: "Cost Management",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Optimize expenditure with strategic cost solutions.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function ShipSpareClearance() {
         title="Ready to Revolutionize Your Ship Spare Management?"
         buttonText="Contact Us Today for Expert Guidance"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

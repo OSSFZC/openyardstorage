@@ -6,7 +6,7 @@ export default function ThankYou() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/images/contact/bg.png')"
+          backgroundImage: "url('/images/contact/bg.webp')"
         }}
       ></div>
 

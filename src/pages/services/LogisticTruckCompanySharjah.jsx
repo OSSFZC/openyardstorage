@@ -27,120 +27,120 @@ export default function LogisticTruckCompanySharjah() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Get Your Cargo Moving with Ease"
+        eyebrow="Local Haulage Based in Hamriyah, Sharjah"
         title="Logistic Truck Company in Sharjah"
-        subtitle="OSS operates as a logistic truck company in Sharjah, providing reliable road transport between storage, ports, airports, and business locations across the UAE. Combined with the OSS storage network in Sharjah, trucking connects warehousing directly to road dispatch, so businesses don't need to coordinate separate storage and trucking providers for the same shipment."
+        subtitle="OSS is a logistic truck company in Sharjah that moves cargo by road from its base in Hamriyah Free Zone to ports, airports, factories and business premises across the emirates. Because road dispatch runs from the same site where goods are stored, Sharjah businesses can arrange storage and local haulage with one company instead of two."
         buttonText="Request a Trucking Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
-        title="Used by Businesses Moving Cargo by Road"
-        description="Companies relying on OSS as a logistic truck company include general trading firms, manufacturers with regular inland deliveries, and import-export operators who need dependable road transport between storage and destination points."
+        title="Trusted by Sharjah and UAE Businesses for Local Haulage"
+        description="Customers using OSS as a logistic truck company include trading firms based in Sharjah's free zones, manufacturers making regular deliveries within the UAE, and importers who need goods moved from the port to their own premises or to their customers."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Facing Delays and Complexities?"
         title="Why Businesses Need a Dedicated Logistic Truck Company in Sharjah"
-        description="Businesses without a dedicated logistic truck partner commonly face four problems:"
+        description="Companies moving goods around Sharjah and the wider UAE without a regular trucking partner often run into four issues:"
         // description2="Navigating the logistics landscape in Sharjah can be daunting, with its unique infrastructure challenges and regulatory hurdles. Traditional logistic companies often struggle to deliver on their promises, leaving you frustrated and incurring additional costs."
         rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiClock,
-            title: "Disconnected storage and trucking booking",
-            text: "Coordinating separate warehousing and trucking providers adds delays before cargo even leaves the yard.",
+            title: "Storage in one place, trucks from another",
+            text: "When the warehouse and the haulier are separate firms, every local delivery needs two bookings and extra waiting.",
           },
           {
             icon: FiTrendingUp,
-            title: "Inconsistent delivery scheduling",
-            text: "Ad hoc trucking bookings without a fixed partner lead to unpredictable pickup and delivery windows.",
+            title: "Delivery slots that keep changing",
+            text: "Booking a different truck each time makes it hard to promise customers a reliable delivery window.",
           },
           {
             icon: FiFileText,
-            title: "Complex routing and documentation",
-            text: "Inland and cross-emirate trucking requires accurate paperwork, and errors at checkpoints cause costly delays.",
+            title: "Paperwork for moves between emirates",
+            text: "Goods leaving a free zone or travelling between emirates need correct documents, and mistakes hold trucks up.",
           },
           {
             icon: FiDollarSign,
-            title: "Limited visibility once cargo is on the road",
-            text: "Businesses lose track of shipment status once trucks leave the warehouse.",
+            title: "No update after the truck leaves",
+            text: "Once a local delivery is on its way, many businesses have no way to check its progress.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Road Transport Solutions That Keep Deliveries on Schedule"
-        description="OSS addresses each of these directly:"
+        title="How OSS Handles Local Trucking in Sharjah"
+        description="What changes when OSS runs your haulage:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and trucking dispatch",
+            title: "Warehouse and truck on one site",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "Goods are stored in Hamriyah and loaded for dispatch without leaving OSS hands.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable delivery scheduling",
+            title: "A regular trucking partner",
             description:
-              "Dedicated trucking coordination reduces the unpredictability of ad hoc bookings.",
+              "Working with one coordinated team makes pickup and delivery times more predictable.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Documentation support",
+            image: "/images/services/offer.webp",
+            title: "Documents prepared before loading",
             description:
-              "Routing paperwork and checkpoint requirements are managed as part of the trucking process.",
+              "Delivery and route paperwork is ready before the truck sets off.",
           },
           {
             image: "/images/services/online-test.png",
-            title: "En-route tracking",
+            title: "Updates during the journey",
             description:
-              "Shipment status is visible from warehouse dispatch through final delivery.",
+              "You can see when cargo leaves the warehouse and when it is delivered.",
           },
         ]}
       />
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS Difference Section"
-        title="Logistic Truck Company In Sharjah Built Around Storage Coordination"
-        description={`OSS operates a service that combines warehousing with road freight dispatch, so cargo doesn't need to move between unrelated storage and trucking providers before delivery. Inventory can move from an OSS warehouse straight onto a truck without added transfer delays, which is what sets OSS apart from a standalone logistic truck company that has no storage of its own.
+        eyebrow="What Sets OSS Apart"
+        title="A Logistic Truck Company in Sharjah With Its Own Storage Base"
+        description={`Many trucking firms in the UAE only move cargo; they do not store it. OSS does both. Goods held in an OSS warehouse in Hamriyah Free Zone can be loaded straight onto a truck, so there is no transfer to another company's vehicle and no extra wait between storage and delivery. This is the main difference between OSS and a standalone logistic truck company.
 
-Every trucking contract through OSS is structured around cargo type, delivery frequency, and destination, giving businesses a faster path from storage to delivery than working with disconnected vendors. This matters most for businesses with recurring inland deliveries, where consistent handling and scheduling directly affect delivery reliability.
+From Hamriyah, the E311 and E611 roads give quick access to the rest of Sharjah, Dubai and the northern emirates. Each trucking contract is set up around the cargo type, how often deliveries run and where they go, which matters most for businesses making regular deliveries inside the UAE.
 
-What businesses get from OSS's trucking and warehousing coordination:`}
+What local customers get from OSS trucking and storage together:`}
         features={[
           {
             image: "/images/services/tracking.png",
-            title: "Barcode and RFID tracking",
+            title: "Barcode and RFID records",
             description:
-              "Shipment status is logged at each handling point, from warehouse dispatch through delivery.",
+              "Each load is scanned as it is handled, from the warehouse floor to the delivery point.",
           },
           {
             image: "/images/services/logistic.png",
-            title: "Trained dispatch coordinators",
+            title: "Local dispatch team",
             description:
-              "Staff manage documentation, loading, and delivery scheduling for road shipments.",
+              "Coordinators in Sharjah arrange loading, paperwork and delivery times for each truck.",
           },
           {
-            image: "/images/services/track.png",
-            title: "Highway connectivity",
+            image: "/images/services/track.webp",
+            title: "Close to E311 and E611",
             description:
-              "Direct access to major transport corridors supports fast transfer from storage to delivery points across the UAE.",
+              "Quick road access from Hamriyah to destinations across Sharjah and the wider UAE.",
           },
           {
             image: "/images/services/truck.png",
-            title: "Flexible shipment sizes",
+            title: "Small or full loads",
             description:
-              "Small parcels and full truckload cargo are both supported.",
+              "From small parcels to a full truckload, local deliveries of different sizes are handled.",
           },
           {
             image: "/images/services/stock.png",
-            title: "Consolidated warehousing and dispatch",
+            title: "Storage and haulage, one agreement",
             description:
-              "Storage and trucking are managed under a single contract.",
+              "Warehousing and local trucking are covered in a single contract.",
           },
         ]}
       />
@@ -148,129 +148,129 @@ What businesses get from OSS's trucking and warehousing coordination:`}
       {/* SERVICES */}
       <ServiceGridSection
         eyebrow="Services"
-        title="End-to-End Trucking Solutions"
+        title="Trucking Services From Our Sharjah Base"
         services={[
           {
-            title: "Inland and Cross-Emirate Trucking",
-            image: "/images/services/inland-transport.jpg",
+            title: "Sharjah and Cross-Emirate Haulage",
+            image: "/images/services/inland-transport.webp",
             description:
-              "Scheduled road transport connecting warehouses, ports, airports, and business locations across the UAE with dependable transit planning and timely deliveries.",
+              "Planned road transport from Sharjah to warehouses, ports, airports and business locations in other emirates, with delivery times agreed before the truck leaves.",
           },
           {
-            title: "Warehouse-to-Destination Dispatch",
-            image: "/images/services/dispatch.jpg",
+            title: "Dispatch From Hamriyah Storage",
+            image: "/images/services/dispatch.webp",
             description:
-              "Storage and outbound trucking are coordinated under one service, simplifying cargo movement and reducing the need to manage multiple logistics providers.",
+              "Stock kept in OSS storage is loaded and sent out by the same team, so local deliveries do not depend on a second logistics provider.",
           },
           {
-            title: "Full and Part Truckload Options",
-            image: "/images/services/cross-docking.jpg",
+            title: "FTL and LTL Within the UAE",
+            image: "/images/services/cross-docking.webp",
             alt: "Warehouse Companies in UAE by Open Yard Storage FZC",
             description:
-              "Flexible FTL and LTL solutions allow businesses to move full shipments or smaller loads while paying only for the transport capacity required.",
+              "Send a full truck for larger orders or share space for smaller loads, and pay only for the truck capacity your goods need.",
           },
           {
-            title: "Route Documentation Support",
-            image: "/images/locations/fleet-reoute.jpg",
+            title: "Delivery and Route Paperwork",
+            image: "/images/locations/fleet-reoute.webp",
             alt: "Logistic Truck Company in Sharjah by Open Yard Storage FZC",
             description:
-              "Transport paperwork, delivery documentation, and checkpoint requirements are managed to help minimise delays and maintain efficient road freight operations.",
+              "Transport documents, delivery notes and any checkpoint paperwork are arranged before departure to help trucks keep moving.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Local Delivery Tracking",
+            image: "/images/services/shipment-tracking.webp",
             description:
-              "Digital tracking provides real-time visibility into cargo location, transit progress, and delivery confirmation throughout the journey.",
+              "Digital tracking shows where a load is, how the trip is progressing and when it has been delivered.",
           },
           {
-            title: "Recurring Delivery Scheduling",
-            image: "/images/services/schedule.jpg",
+            title: "Regular Route Schedules",
+            image: "/images/services/schedule.webp",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
             description:
-              "Fixed trucking schedules support regular distribution routes, ensuring predictable deliveries and reliable transport for ongoing business operations.",
+              "Businesses supplying the same customers or sites on a regular basis can set fixed trucking days for predictable local distribution.",
           },
         ]}
       />
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry Section"
-        title="Trucking Support Across Five Business Sectors"
+        eyebrow="Industries We Serve"
+        title="Local Trucking for Five Business Sectors"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Commodity shipments move on scheduled trucking routes between storage and destination.",
+              "Traded goods move between storage, buyers and ports on regular road runs.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Components and finished goods move by road on fixed delivery schedules.",
+              "Factories receive parts and send out finished products on fixed local schedules.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Time-sensitive shipments benefit from reliable road transport between storage and delivery points.",
+              "Time-sensitive supplies travel directly from storage to their delivery points within the UAE.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Fast replenishment during peak sales periods relies on consistent trucking dispatch.",
+              "Shops and online sellers restock quickly from Sharjah storage during busy periods.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Urgent equipment and parts move by road to support active project timelines.",
+              "Urgent parts are trucked from storage to project sites to keep work on track.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
         eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Trucking Operations"
-        description="Businesses moving cargo by road between free zones and other destinations need customs processing that keeps pace with their delivery schedule. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving trucking clients duty-efficient handling built directly into the dispatch process rather than managed as a separate step."
+        title="Trucking In and Out of Sharjah's Free Zones"
+        description="Local haulage often starts or ends in a free zone, and customs steps can slow a truck down if they are left until the last minute. OSS storage is near the SAIF Zone and Hamriyah Free Zone, so customs handling for trucked goods is arranged while the load is being prepared, keeping duty-related steps efficient and part of the dispatch."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Achievement Stats"
+        title="OSS in Numbers"
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Of storage space behind our Sharjah trucking.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Manufacturing, trading and export businesses served.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Pallets received and dispatched every month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Camera monitoring and automatic fire suppression on site.",
           },
           {
             value: 1,
             unit: "Network",
             label: "Route Coverage",
             description:
-              "Trucking lanes connecting Sharjah to ports, airports, and destinations across the UAE.",
+              "Haulage routes from Hamriyah to business locations around the UAE.",
           },
         ]}
       />
@@ -279,15 +279,15 @@ What businesses get from OSS's trucking and warehousing coordination:`}
         items={[
           {
             title: "About Us",
-            subtitle: "Trucking Experience Built Around Reliability",
+            subtitle: "Sharjah Haulage Backed by Warehousing Experience",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, growing into a logistic truck company in Sharjah alongside its wider warehousing and sea and air freight services. Fast documentation turnaround, warehouse-to-destination coordination, and route-specific handling are built into how OSS structures every trucking shipment. \n\n Clients using OSS for trucking get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating road transport across multiple UAE destinations.",
+              "OSS has been a storage and logistics provider in the UAE since 2006 and has grown into a logistic truck company in Sharjah next to its warehousing and sea and air freight services. Quick paperwork, coordination from warehouse to delivery point and planning for each route are standard on every trucking job. \n\n Local trucking clients work with a dedicated account manager, can adjust schedules as their needs change, and rely on a team that regularly arranges road transport to many UAE destinations.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Storage and Road Dispatch",
+            subtitle: "Our Sharjah Dispatch and Warehouse Team",
             description:
-              "OSS trucking operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage routing paperwork, loading, and delivery scheduling for shipments moving by road across the UAE.",
+              "Trucking at OSS is organised by dispatch coordinators, documentation specialists and warehouse technicians based in Sharjah, who prepare route paperwork, load vehicles and set delivery times for haulage across the UAE.",
           },
         ]}
       />
@@ -295,75 +295,72 @@ What businesses get from OSS's trucking and warehousing coordination:`}
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Trucking in Sharjah"
+        title="Questions About Our Sharjah Trucking Service"
         faqs={[
           {
-            question:
-              "Does OSS operate as a logistic truck company in Sharjah?",
+            question: "Is OSS a logistic truck company in Sharjah?",
             answer:
-              "Yes. OSS coordinates road dispatch alongside its wider warehousing and sea and air freight services, giving businesses a dependable option for inland and cross-emirate delivery.",
+              "Yes. OSS arranges road transport from its storage base in Hamriyah Free Zone, Sharjah, for deliveries within the emirate and to other parts of the UAE, alongside its warehousing and sea and air freight services.",
+          },
+          {
+            question: "Where does OSS trucking start from?",
+            answer:
+              "Road dispatch is coordinated from OSS storage in Hamriyah Free Zone, which has access to the E311 and E611 roads for onward travel across the UAE.",
           },
           {
             question:
-              "What documentation support is included in the trucking process?",
+              "Can OSS deliver to other emirates as well as within Sharjah?",
             answer:
-              "Routing paperwork and checkpoint requirements are handled as part of the service, reducing the risk of delays en route.",
+              "Yes. Cross-emirate trucking connects Sharjah with warehouses, ports, airports and business locations elsewhere in the UAE.",
           },
           {
             question:
-              "Can businesses set up recurring trucking schedules with OSS?",
+              "Do I need a separate warehouse if I use OSS for trucking?",
             answer:
-              "Yes. Fixed delivery schedules are available for businesses with regular inland routes, reducing the unpredictability of ad hoc bookings.",
+              "No. Storage and local trucking can be covered by one contract, so goods are kept at OSS and loaded for delivery when you need them.",
           },
           {
-            question: "Does OSS combine warehousing with trucking dispatch?",
+            question: "What paperwork does OSS prepare for local deliveries?",
             answer:
-              "Yes. Storage and trucking dispatch are managed under a single contract, removing the need to coordinate separate storage and trucking providers.",
+              "Route documents, delivery notes and any checkpoint paperwork are prepared before the truck leaves, which helps avoid delays on the way.",
           },
           {
-            question:
-              "What cargo types can be moved through OSS's trucking service?",
+            question: "Can I set a regular delivery day for the same route?",
             answer:
-              "OSS moves general trading commodities, industrial components, and palletized commercial goods by road. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+              "Yes. Fixed schedules can be agreed for repeat routes, so you do not have to book a truck for each delivery.",
           },
           {
-            question: "How is cargo tracked once it's on the road?",
+            question: "What kinds of cargo does OSS truck within the UAE?",
             answer:
-              "A digital tracking system provides visibility into shipment status from warehouse dispatch through final delivery.",
+              "OSS carries general trading goods, industrial components and palletized commercial cargo by road. Non-hazardous items are handled under standard procedures, and specialised cargo has its own safety procedures.",
           },
           {
-            question: "What are the contract terms for trucking clients?",
+            question: "How will I know when my delivery has arrived?",
             answer:
-              "OSS offers monthly short-term agreements for occasional deliveries and multi-year contracts for businesses with recurring trucking needs.",
-          },
-          {
-            question:
-              "Does OSS support free zone coordination for trucking shipments?",
-            answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the trucking process.",
+              "Digital tracking shows the status of each load from the moment it leaves the warehouse until delivery is confirmed.",
           },
           {
             question:
-              "Can trucking capacity scale for businesses with seasonal demand?",
+              "What contract lengths are available for trucking in Sharjah?",
             answer:
-              "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+              "Short-term monthly agreements suit occasional deliveries, and multi-year contracts are available for businesses with ongoing trucking needs.",
           },
           {
             question:
-              "What operational standards does OSS follow as a logistic truck company?",
+              "What safety standards does OSS follow as a logistic truck company?",
             answer:
-              "OSS follows international supply chain safety standards, using certified drivers, defined documentation protocols, and routine vehicle checks.",
+              "OSS works to international supply chain safety standards, with certified drivers, clear documentation procedures and routine checks on vehicles.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Cargo with a Coordinated Logistic Truck Company in Sharjah"
-        description="Whether you need standalone trucking or a combined service that pairs warehousing with road freight dispatch, OSS has the infrastructure and experience to support it. Contact the OSS team for a trucking schedule and quote."
-        buttonText="Contact OSS for a Trucking Quote"
+        title="Arrange Local Haulage With a Logistic Truck Company in Sharjah"
+        description="Use OSS for trucking only, or keep your goods in our Hamriyah storage and have them delivered from there. Tell the OSS team where your cargo needs to go to get a trucking schedule and quote."
+        buttonText="Get a Sharjah Trucking Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

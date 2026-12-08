@@ -31,16 +31,16 @@ export default function TestimonialsSection() {
         <div className="text-center mb-14">
           <div className="flex items-center justify-center gap-4 mb-4">
             <span className="w-24 h-px bg-gray-300"></span>
-            <p className="text-xs uppercase tracking-widest text-gray-400">
+            <p className="text-xs uppercase tracking-widest text-gray-600">
               Testimonials
             </p>
             <span className="w-24 h-px bg-gray-300"></span>
           </div>
 
-          <h3 className="text-4xl font-bold text-gray-800">
+          <h2 className="text-4xl font-bold text-gray-800">
             What Our Clients <br />
             <span className="text-red-600">Say About Us</span>
-          </h3>
+          </h2>
 
           <div className="mt-5 flex items-center justify-center gap-2 text-sm text-gray-500">
             <FcGoogle className="text-lg" />
@@ -72,12 +72,12 @@ export default function TestimonialsSection() {
               </p>
 
               <div className="mt-6 flex items-center gap-3 border-t border-gray-100 pt-5">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-50 font-semibold text-red-600">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-50 font-semibold text-red-700">
                   {item.name.charAt(0)}
                 </span>
                 <div>
                   <p className="font-medium text-gray-800">{item.name}</p>
-                  <p className="text-xs text-gray-400">Google Review</p>
+                  <p className="text-xs text-gray-600">Google Review</p>
                 </div>
               </div>
             </div>

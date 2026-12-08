@@ -18,7 +18,7 @@ title:"End-to-End Distribution Services Built for Speed, Accuracy, and Scale",
 subtitle:"Streamline Your Distribution Network – Request a Customized Solution",
 buttonText:"Request a Customized Solution",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,27 +97,27 @@ title:"Comprehensive Distribution Services",
 services:[
 {
 title:"Inbound & Outbound Distribution Management",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Coordination of inbound cargo from ports and outbound delivery to customers, warehouses, or project sites."
 },
 {
 title:"Staging & Consolidation",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Structured staging zones and load consolidation to optimize transport efficiency."
 },
 {
 title:"Route Planning & Dispatch Coordination",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Strategic route planning and synchronized dispatch to improve delivery timelines."
 },
 {
 title:"Last-Mile & Multi-Point Distribution",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Support for urban, industrial, and remote deliveries including complex multi-drop routes."
 },
 {
 title:"Project-Based Distribution",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Phased distribution aligned with infrastructure and industrial project schedules."
 }
 ]
@@ -202,7 +202,7 @@ cta:{
 title:"Ready to Optimize Your Distribution Network?",
 buttonText:"Connect with OSS for Tailored Distribution Solutions",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

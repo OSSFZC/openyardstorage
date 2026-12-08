@@ -33,7 +33,9 @@ export default function LeadDrawer({ id, onClose, onDelete }) {
           <>
             <div className="drawer-head">
               <div className="who">
-                <span className="avatar" style={{ background: '#dc2626' }}>{l.initials}</span>
+                <span className="avatar" style={{ background: l.subject === 'WhatsApp chat' ? '#16a34a' : '#dc2626' }}>
+                  {l.subject === 'WhatsApp chat' ? 'WA' : l.initials}
+                </span>
                 <div>
                   <h3>{l.name || 'Unknown visitor'}</h3>
                   <small>{l.receivedLong}</small>

@@ -105,10 +105,6 @@ const services = [
     link: "/services/container-freight-logistics",
   },
   {
-    title: "Container Logistics Transport Sharjah",
-    link: "/services/container-logistics-transport-sharjah",
-  },
-  {
     title: "Freight Logistics Services",
     link: "/services/freight-logistics-services",
   },
@@ -121,7 +117,7 @@ const services = [
     link: "/services/hamriyah-port-sharjah",
   },
   {
-    title: "International Shipping Air",
+    title: "Air Freight from UAE",
     link: "/services/international-shipping-air",
   },
   {
@@ -153,7 +149,7 @@ export default function ServicesPage() {
             subtitle="Experience seamless global transportation—contact us today!"
             buttonText="Contact Us"
             buttonLink="/contact-us"
-            backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+            backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
           />
    <section className="bg-white pt-[100px] pb-24">
       <div className="mx-auto max-w-[1300px] px-6">

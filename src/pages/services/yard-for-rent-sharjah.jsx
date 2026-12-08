@@ -28,7 +28,7 @@ export default function YardForRentInSharjah() {
        subtitle="Secure your spot today for seamless operations in Sharjah’s thriving market."
         buttonText="Discover Our Journey"
         buttonLink="#story"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       title="Yard for Rent in Sharjah" /> 
 
       <TrustedSlider />
@@ -97,23 +97,23 @@ export default function YardForRentInSharjah() {
   services={[
     {
       title: "Flexible Yard Rentals",
-      image: "/images/services/flexible-yard.jpg",
+      image: "/images/services/flexible-yard.webp",
     },
     {
       title: "Custom Storage Solutions",
-      image: "/images/services/custom-storage.jpg",
+      image: "/images/services/custom-storage.webp",
     },
     {
       title: "Security Enhancements",
-      image: "/images/services/security.jpg",
+      image: "/images/services/security.webp",
     },
     {
       title: "Logistical Support",
-      image: "/images/services/logistics.jpg",
+      image: "/images/services/logistics.webp",
     },
     {
       title: "Facility Maintenance",
-      image: "/images/services/maintenance.jpg",
+      image: "/images/services/maintenance.webp",
     },
   ]}
 />
@@ -214,7 +214,7 @@ export default function YardForRentInSharjah() {
   title="Ready to Upgrade Your Yard Space?"
   buttonText="Contact Us Today to Reserve Your Yard in Sharjah"
   buttonLink="/contact-us"
-  backgroundImage="/images/services/Explore-More.jpg"
+  backgroundImage="/images/services/Explore-More.webp"
 />
     </>
 

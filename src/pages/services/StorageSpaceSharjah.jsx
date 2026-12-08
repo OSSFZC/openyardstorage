@@ -29,7 +29,7 @@ export default function StorageSpaceSharjah() {
         subtitle="OSS is a 3PL warehousing provider operating 260,000+ square ft of ambient, temperature-controlled, and open-yard storage across Sharjah. OSS serves trading firms, industrial manufacturers, and e-commerce businesses with cloud-based warehouse management system (WMS) tracking, real-time inventory visibility, and multimodal logistics support."
         buttonText="Request a 3PL Storage Consultation"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
         alt="Storage Space in Sharjah by Open Yard Storage FZC"
       />
 
@@ -85,21 +85,21 @@ export default function StorageSpaceSharjah() {
               "pallet positions and square footage scale up or down with stock levels.",
           },
           {
-            image: "/images/services/api.png",
+            image: "/images/services/api.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             title: "WMS digital integration",
             description:
               "SKU counts, batch numbers, and expiration dates are tracked in real time through a client portal.",
           },
           {
-            image: "/images/services/insurance.png",
+            image: "/images/services/insurance.webp",
             alt: "Storage & Logistics Company Sharjah by Open Yard Storage FZC",
             title: "Reduced asset risk",
             description:
               "facilities include continuous CCTV, biometric access control, and civil defense-approved fire suppression.",
           },
           {
-            image: "/images/services/speed.png",
+            image: "/images/services/speed.webp",
             alt: "Fast freight handling and logistics movement icon",
             title: "Faster freight handling ",
             description:
@@ -149,7 +149,7 @@ export default function StorageSpaceSharjah() {
               " inbound container destuffing connects directly to outbound last-mile delivery.",
           },
           {
-            image: "/images/services/24-7.png",
+            image: "/images/services/24-7.webp",
             alt: "24 hour security monitoring icon",
             title: "24/7 monitoring",
             description:
@@ -166,42 +166,42 @@ export default function StorageSpaceSharjah() {
           {
             title: "Secure Commercial Warehousing",
             alt: "Freezone Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description:
               "Storage for raw materials, industrial equipment, and finished goods in facilities with reinforced flooring, high-clearance ceilings, and environmental controls.",
           },
           {
             title: "WMS Inventory Tracking",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description:
               "Real-time stock control through a warehouse management system that tracks batch numbers, supports FIFO/LIFO methods, and sends automatic replenishment alerts.",
           },
           {
             title: "Long-Term Storage",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description:
               "Fixed pallet positions for manufacturing components, safety stock, and seasonal overstock that needs extended retention.",
           },
           {
             title: "Short-Term Warehousing",
             alt: "Freezone Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/short-warehouse.jpeg",
+            image: "/images/services/short-warehouse.webp",
             description:
               " Temporary space for sudden inbound shipments, promotional inventory spikes, or cross-border transit drops.",
           },
           {
             title: "Cross-Docking and Distribution Coordination",
             alt: "Storage & Logistics Company Sharjah by Open Yard Storage FZC",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             description:
               "Cargo moves from container arrival directly to outbound delivery, cutting storage time to under 24 hours.",
           },
           {
             title: "B2B and E-Commerce Storage",
             alt: "B2B and e-commerce fulfillment storage area",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description:
               "Dedicated picking zones and sorting stations for high-SKU inventory in fast-moving retail operations.",
           },
@@ -234,14 +234,14 @@ export default function StorageSpaceSharjah() {
               "space scales to handle high order volumes during peak sales periods.",
           },
           {
-            image: "/images/services/engineer.png",
+            image: "/images/services/engineer.webp",
             alt: "Construction materials and infrastructure storage icon",
             title: "Construction and Infrastructure ",
             description:
               " open-yard and covered storage hold building materials, machinery, and structural components.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             alt: "Import and export logistics icon",
             title: "Import and Export Operators ",
             description:
@@ -386,7 +386,7 @@ export default function StorageSpaceSharjah() {
         description="Whether you need scalable B2B warehousing, real-time WMS visibility, or free zone storage access, OSS has the facility infrastructure to support it. Contact the OSS logistics team for a warehouse layout plan and quote."
         buttonText="Contact OSS for a 3PL Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

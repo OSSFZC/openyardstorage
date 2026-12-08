@@ -33,7 +33,7 @@ export default function HealthCareStorageSolutions() {
         subtitle="Unlock the Potential of Your Space Today - Contact Us for a Consultation"
         buttonText="Get Started with OSS FZC Solutions Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function HealthCareStorageSolutions() {
         services={[
           {
             title: "Space Planning",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Strategic layouts for maximum efficiency.",
           },
           {
             title: "Secure Document Storage",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Keep records safe and compliant.",
           },
           {
             title: "Medical Equipment Shelving",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Optimal organization for essential tools.",
           },
           {
             title: "Supply Chain Solutions",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Streamlining inventory management.",
           },
           {
             title: "Custom Storage Solutions",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Unique designs tailored to your needs.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function HealthCareStorageSolutions() {
         title="Ready to Transform Your Health Care Facility?"
         buttonText="Get Started with OSS FZC Solutions Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

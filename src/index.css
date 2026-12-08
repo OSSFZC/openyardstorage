@@ -5,3 +5,28 @@
 body {
   font-family: 'Inter', sans-serif;
 }
+
+/* Logo strip in TrustedSlider: continuous right-to-left scroll in CSS (replaces a
+   JavaScript slider). Item width = (row width - gaps) / logos in view, like the
+   old slider: 2 in view, 3 from 640px, 4 from 768px, 6 from 1024px. The track
+   holds the 7 logos twice and moves by one set (7 logos x 4s = 28s), then repeats. */
+.logo-marquee { --in-view: 2; --gap: 40px; }
+@media (min-width: 640px) { .logo-marquee { --in-view: 3; } }
+@media (min-width: 768px) { .logo-marquee { --in-view: 4; } }
+@media (min-width: 1024px) { .logo-marquee { --in-view: 6; } }
+.logo-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: logo-marquee 28s linear infinite;
+}
+.logo-marquee-item {
+  flex: none;
+  width: calc((min(100vw - 48px, 1352px) - (var(--in-view) - 1) * var(--gap)) / var(--in-view));
+  margin-right: var(--gap);
+}
+@keyframes logo-marquee {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee-track { animation: none; }
+}

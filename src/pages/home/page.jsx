@@ -9,9 +9,8 @@ import { FiArrowUpRight, FiArrowRight } from "react-icons/fi";
 import "swiper/css";
 import "swiper/css/navigation";
 
-import { blogs as localBlogs } from "../../data/blogs";
 import { useEffect } from "react";
-import { client } from "../../sanityClient";
+import { fetchAllPosts } from "../../lib/posts";
 import Hero from "../../components/Hero";
 import TestimonialsSection from "../../components/TestimonialsSection";
 import { Link } from "react-router-dom";
@@ -23,9 +22,9 @@ const projects = [
   {
     title: "Rig Moment Storage",
     subtitle: "",
-    image: "/images/project-1.jpg",
+    image: "/images/project-1.webp",
     alt: "International Logistics and Transport by Open Yard Storage FZC",
-    slug: "weatherford-drilling-International",
+    slug: "weatherford-drilling-international",
   },
 ];
 
@@ -48,33 +47,6 @@ const faqs = [
 ];
 
 export default function Page() {
-  const localBlogPosts = localBlogs.map((blog) => ({
-    _id: `local-${blog.id}`,
-    title: blog.title,
-    slug: { current: blog.slug },
-    publishedAt: blog.date,
-    mainImage: { asset: { url: blog.image } },
-  }));
-
-  useEffect(() => {
-    client
-      .fetch(
-        `*[_type == "post"] | order(coalesce(publishedAt, _createdAt) desc){
-      _id,
-      title,
-      slug,
-      "publishedAt": coalesce(publishedAt, _createdAt),
-      mainImage{
-        asset->{
-          url
-        }
-      }
-    }`,
-      )
-      .then((data) => setBlogs(data.length ? data : localBlogPosts))
-      .catch(() => setBlogs(localBlogPosts));
-  }, []);
-
   const navigate = useNavigate();
 
   const [name, setName] = useState("");
@@ -88,6 +60,11 @@ export default function Page() {
   useMeta(pageMeta["/"].title, pageMeta["/"].description);
 
   const [blogs, setBlogs] = useState([]);
+
+  // Latest posts (Sanity + src/data/localPosts.js), newest first.
+  useEffect(() => {
+    fetchAllPosts().then(setBlogs);
+  }, []);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -125,55 +102,55 @@ export default function Page() {
   const services = [
     {
       title: "Ship Freight",
-      image: "/images/ship-s1.png",
+      image: "/images/ship-s1.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/freight-shipping-service",
     },
     {
-      title: "Air Freight",
-      image: "/images/Air-s1.png",
+      title: "Air Freight from UAE",
+      image: "/images/Air-s1.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/international-shipping-air",
     },
     {
       title: "Land Transport",
-      image: "/images/land-transport.png",
+      image: "/images/land-transport.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/freight-logistics-trucking",
     },
     {
       title: "Open Yard Storage",
-      image: "/images/Open-yard-storage-s6.png",
+      image: "/images/Open-yard-storage-s6.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/logistics-transport-sharjah",
     },
     {
       title: "Customs Clearance",
-      image: "/images/Customer-clearance-s3.png",
+      image: "/images/Customer-clearance-s3.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/break-bulk-cargo-clearance",
     },
     {
       title: "Warehousing",
-      image: "/images/warehousing-s7.png",
+      image: "/images/warehousing-s7.webp",
       alt: "International Logistics and Transport by Open Yard Storage FZC",
       link: "/services/warehouse-storage-space-for-rent",
     },
     {
       title: "Cross Stuffing & Port Handling Services",
-      image: "/images/container-cross-stuffing-s4.png",
+      image: "/images/container-cross-stuffing-s4.webp",
       alt: "International Logistics and Transport by Open Yard Storage FZC",
       link: "/services/container-cross-stuffing",
     },
     {
       title: "Container Certification & ISO Tank Decanting",
-      image: "/images/container-certification-ISO-tank-s5.png",
+      image: "/images/container-certification-ISO-tank-s5.webp",
       alt: "International Logistics and Transport by Open Yard Storage FZC",
-      link: "/services/container-logistics-transport-sharjah",
+      link: "/services/container-freight-logistics",
     },
     {
       title: "Retail Partnership & e-Retailing Solutions",
-      image: "/images/retail.jpg",
+      image: "/images/retail.webp",
       alt: "Shipping Companies in UAE by Open Yard Storage FZC",
       link: "/services/inventory-management-solutions",
     },
@@ -223,7 +200,7 @@ export default function Page() {
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-16 px-10 lg:grid-cols-2">
           <div className="relative">
             <img
-              src="/images/warehouse.png"
+              src="/images/warehouse.webp"
               alt="International Logistics and Transport by Open Yard Storage FZC"
               className="w-full rounded-lg object-cover"
             />
@@ -238,7 +215,7 @@ export default function Page() {
 
           <div>
             <div className="flex items-center gap-4">
-              <p className="text-xs uppercase tracking-widest text-gray-400">
+              <p className="text-xs uppercase tracking-widest text-gray-600">
                 What we do
               </p>
               <span className="h-px w-12 bg-gray-300"></span>
@@ -294,7 +271,7 @@ export default function Page() {
           {/* Eyebrow */}
           <div className="flex items-center justify-center gap-4">
             <span className="w-24 h-px bg-gray-300"></span>
-            <p className="text-xs uppercase tracking-widest text-gray-400">
+            <p className="text-xs uppercase tracking-widest text-gray-600">
               Our Services
             </p>
             <span className="w-24 h-px bg-gray-300"></span>
@@ -344,16 +321,16 @@ export default function Page() {
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-4 mb-4">
               <span className="w-16 h-px bg-gray-300"></span>
-              <p className="text-xs uppercase tracking-widest text-gray-400">
+              <p className="text-xs uppercase tracking-widest text-gray-600">
                 Project Gallery
               </p>
               <span className="w-16 h-px bg-gray-300"></span>
             </div>
 
-            <h3 className="text-4xl font-bold">
+            <h2 className="text-4xl font-bold">
               <span className="text-red-600">Our Featured</span>{" "}
               <span className="text-gray-800">Projects</span>
-            </h3>
+            </h2>
           </div>
 
           {/* Slider */}
@@ -395,6 +372,7 @@ export default function Page() {
                   {/* Arrow */}
                   <Link
                     to={`/projects/${item.slug}`}
+                    aria-label={`View project: ${item.title}`}
                     className="absolute bottom-6 right-6 w-10 h-10 bg-red-600
                           rounded-full flex items-center justify-center
                           text-white z-10
@@ -413,7 +391,7 @@ export default function Page() {
             <div className="flex gap-3">
               <button
                 className="project-prev w-12 h-12 rounded-full
-                         bg-red-100 text-red-600
+                         bg-red-100 text-red-700
                          flex items-center justify-center
                          hover:bg-red-600 hover:text-white transition"
               >
@@ -422,7 +400,7 @@ export default function Page() {
 
               <button
                 className="project-next w-12 h-12 rounded-full
-                         bg-red-100 text-red-600
+                         bg-red-100 text-red-700
                          flex items-center justify-center
                          hover:bg-red-600 hover:text-white transition"
               >
@@ -449,16 +427,16 @@ export default function Page() {
           <div className="text-center mb-20">
             <div className="flex items-center justify-center gap-4 mb-4">
               <span className="w-20 h-px bg-gray-300"></span>
-              <p className="text-xs uppercase tracking-widest text-gray-400">
+              <p className="text-xs uppercase tracking-widest text-gray-600">
                 Why Choose Us
               </p>
               <span className="w-20 h-px bg-gray-300"></span>
             </div>
 
-            <h3 className="text-4xl font-bold text-gray-800">
+            <h2 className="text-4xl font-bold text-gray-800">
               Shipping Company in UAE Built on Excellence, <br />
               <span className="text-red-600">Delivered with Precision.</span>
-            </h3>
+            </h2>
           </div>
 
           {/* Features */}
@@ -525,17 +503,17 @@ export default function Page() {
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-4 mb-4">
               <span className="w-24 h-px bg-gray-300"></span>
-              <p className="text-xs uppercase tracking-widest text-gray-400">
+              <p className="text-xs uppercase tracking-widest text-gray-600">
                 Our Blogs
               </p>
               <span className="w-24 h-px bg-gray-300"></span>
             </div>
 
-            <h3 className="text-4xl font-bold">
+            <h2 className="text-4xl font-bold">
               Logistics News,
               <br />
               <span className="text-red-600">Trends & Expertise</span>
-            </h3>
+            </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -557,7 +535,7 @@ export default function Page() {
 
                     <div className="absolute bottom-3 right-3 bg-white rounded-lg px-3 py-1 shadow">
                       <p className="text-sm font-semibold">{date.getDate()}</p>
-                      <p className="text-[10px] text-gray-400 uppercase">
+                      <p className="text-[10px] text-gray-600 uppercase">
                         {date.toLocaleString("en-US", { month: "short" })}
                       </p>
                     </div>
@@ -586,16 +564,16 @@ export default function Page() {
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-4 mb-4">
               <span className="w-24 h-px bg-gray-300"></span>
-              <p className="text-xs uppercase tracking-widest text-gray-400">
+              <p className="text-xs uppercase tracking-widest text-gray-600">
                 FAQs
               </p>
               <span className="w-24 h-px bg-gray-300"></span>
             </div>
 
-            <h4 className="text-4xl font-bold">
+            <h2 className="text-4xl font-bold">
               Everything You <br />
               <span className="text-red-600">Need to Know</span>
-            </h4>
+            </h2>
           </div>
 
           <div className="space-y-6">
@@ -610,7 +588,7 @@ export default function Page() {
                   <span className="font-medium text-gray-700">
                     {item.question}
                   </span>
-                  <span className="text-gray-400">
+                  <span className="text-gray-600">
                     {activeIndex === index ? "▲" : "▼"}
                   </span>
                 </button>
@@ -658,7 +636,7 @@ export default function Page() {
               <div className="mb-10">
                 <div className="flex items-center gap-4 mb-4">
                   <span className="w-16 h-px bg-gray-300"></span>
-                  <p className="text-xs uppercase tracking-widest text-gray-400">
+                  <p className="text-xs uppercase tracking-widest text-gray-600">
                     Contact Us
                   </p>
                   <span className="w-16 h-px bg-gray-300"></span>
@@ -741,7 +719,7 @@ export default function Page() {
             role="img"
             aria-label="Openyard Storage cargo and logistics operations with containers and warehouse activity"
             style={{
-              backgroundImage: "url('/images/Explore-More.jpg')",
+              backgroundImage: "url('/images/Explore-More.webp')",
               backgroundSize: "cover",
               backgroundPosition: "center",
             }}

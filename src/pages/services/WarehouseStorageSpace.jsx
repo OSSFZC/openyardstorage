@@ -34,7 +34,7 @@ export default function WarehouseStorageSpace() {
         subtitle="OSS offers a storage warehouse for rent with flexible, secure warehouse storage space for startups, traders, and growing businesses. Standard racking and temperature control warehouse storage options scale easily as inventory requirements increase."
         buttonText="Request a Small Storage Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/warehousing.jpeg"
+        backgroundImage="/images/services/warehousing.webp"
       />
 
       <TrustedSlider
@@ -87,18 +87,18 @@ export default function WarehouseStorageSpace() {
               "units are scaled to small inventory volumes instead of forcing a large minimum footprint.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Flexible rental terms",
             description:
               "short-term and month-to-month options suit early-stage and seasonal businesses.",
           },
           {
-            image: "/images/locations/money.png",
+            image: "/images/locations/money.webp",
             title: "Lower overhead",
             description: "businesses pay only for the space they actually use.",
           },
           {
-            image: "/images/services/speed.png",
+            image: "/images/services/speed.webp",
             title: "Built-in scalability ",
             description:
               "a storage warehouse at OSS can expand within the same facility network as the business grows.",
@@ -120,13 +120,13 @@ export default function WarehouseStorageSpace() {
               "even small units benefit from digital inventory logging. ",
           },
           {
-            image: "/images/services/24-7.png",
+            image: "/images/services/24-7.webp",
             title: "24/7 security ",
             description:
               "CCTV monitoring and access control apply to all storage sizes, not just large accounts.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway access ",
             description:
               "proximity to the E311 and E611 corridors supports fast distribution regardless of unit size.",
@@ -153,49 +153,49 @@ export default function WarehouseStorageSpace() {
         services={[
           {
             title: "Compact Unit Storage",
-            image: "/images/services/compact-unit.jpg",
+            image: "/images/services/compact-unit.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "storage warehouse in sizes suited to startups, small trading firms, and low-volume inventory.",
           },
           {
             title: "Temperature Control Warehouse Storage",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             description:
               "Climate-controlled storage options for pharmaceuticals, cosmetics, food products, electronics, and other temperature-sensitive inventory requiring stable environmental conditions.",
           },
           {
             title: "Short-Term Rental",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             alt: "Storage Warehouse Dubai by Open Yard Storage FZC",
             description:
               "Month-to-month options for businesses testing new product lines or managing seasonal stock.",
           },
           {
             title: "Secure Small-Scale Warehousing",
-            image: "/images/services/secure.jpg",
+            image: "/images/services/secure.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Reinforced flooring, CCTV monitoring, and access control applied to smaller storage units",
           },
           {
             title: "Inventory Tracking for Small Units",
-            image: "/images/services/dispatch.jpg",
+            image: "/images/services/dispatch.webp",
             alt: "Shipping Cargo Services Dubai by Open Yard Storage FZC",
             description:
               "WMS-based tracking so small businesses get the same visibility as larger accounts.",
           },
           {
             title: "Scalable Storage Path",
-            image: "/images/services/scalable.jpg",
+            image: "/images/services/scalable.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "A clear upgrade route from small storage to larger warehouse space as inventory grows.",
           },
           {
             title: "Pallet-Level Storage",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Rent by pallet position for businesses that don't need a full warehouse unit.",
@@ -208,7 +208,7 @@ export default function WarehouseStorageSpace() {
         title="Warehouse Storage Space Across Five Business Types"
         features={[
           {
-            image: "/images/services/startup.png",
+            image: "/images/services/startup.webp",
             title: "Startups and New Businesses",
             description:
               "low-commitment storage while inventory volume is still being established.",
@@ -226,13 +226,13 @@ export default function WarehouseStorageSpace() {
               "flexible short-term storage for smaller import-export volumes.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Seasonal Retailers ",
             description:
               "storage warehouse for rent during peak seasons without committing to a year-round lease.",
           },
           {
-            image: "/images/locations/small-distance.png",
+            image: "/images/locations/small-distance.webp",
             title: "Service and Contracting Businesses ",
             description:
               "compact space for equipment, spare parts, and project materials between job sites.",
@@ -377,7 +377,7 @@ export default function WarehouseStorageSpace() {
         description="Whether you need a flexible warehouse storage space for rent for a short-term project or temperature control warehouse storage that grows alongside your business, OSS has the infrastructure and flexibility to support your operations."
         buttonText="Contact OSS for a Storage Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

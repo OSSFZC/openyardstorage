@@ -17,24 +17,26 @@ const localRedirects = [
   { source: '/services/StorageFacilityAbuDhabi', destination: '/services/storage-facility-abu-dhabi' },
   { source: '/services/SmallStorageWarehouse', destination: '/services/small-storage-warehouse-for-rent' },
   { source: '/services/ShippingLogisticManagement', destination: '/services/shipping-logistic-management' },
-  { source: '/services/ShippingCompaniesSharjah', destination: '/service/shipping-companies-sharjah' },
+  { source: '/services/ShippingCompaniesSharjah', destination: '/services/shipping-companies-sharjah' },
   { source: '/services/MedicalEquipmentHealthcareStorage', destination: '/services/medical-equipment-healthcare-storage' },
-  { source: '/services/MarineLogisticsSharjah', destination: '/projects/marine-logistics-sharjah' },
-  { source: '/services/LogisticTruckCompanySharjah', destination: '/service/logistic-truck-company-sharjah' },
+  { source: '/services/MarineLogisticsSharjah', destination: '/services/container-freight-logistics' },
+  { source: '/services/LogisticTruckCompanySharjah', destination: '/services/logistic-truck-company-sharjah' },
   { source: '/services/LogisticsTransportSharjah', destination: '/services/logistics-transport-sharjah' },
   { source: '/services/InventoryManagementSolutions', destination: '/services/inventory-management-solutions' },
   { source: '/services/InternationalTruckShipping', destination: '/services/international-truck-shipping' },
   { source: '/services/InternationalShippingForwarder', destination: '/services/international-shipping-forwarder' },
-  { source: '/services/InternationalShippingAir', destination: '/service/international-shipping-air' },
+  { source: '/services/InternationalShippingAir', destination: '/services/international-shipping-air' },
   { source: '/services/HealthCareStorageSolutions', destination: '/services/health-care-storage-solutions' },
-  { source: '/services/HamriyahPortSharjah', destination: '/service/hamriyah-port-sharjah' },
+  { source: '/services/HamriyahPortSharjah', destination: '/services/hamriyah-port-sharjah' },
   { source: '/services/FreightShippingService', destination: '/services/freight-shipping-service' },
   { source: '/services/FreightLogisticsTrucking', destination: '/services/freight-logistics-trucking' },
-  { source: '/services/FreightLogisticsServices', destination: '/service/freight-logistics-services' },
+  { source: '/services/FreightLogisticsServices', destination: '/services/freight-logistics-services' },
   { source: '/services/FreightForwardingCompaniesSharjah', destination: '/services/freight-forwarding-companies-sharjah' },
   { source: '/services/ForwardingFreightCompanies', destination: '/services/forwarding-freight-companies' },
-  { source: '/services/ContainerLogisticsTransportSharjah', destination: '/service/container-logistics-transport-sharjah' },
-  { source: '/services/ContainerFreightLogistics', destination: '/service/container-freight-logistics' },
+  { source: '/services/ContainerLogisticsTransportSharjah', destination: '/services/container-freight-logistics' },
+  { source: '/services/container-logistics-transport-sharjah', destination: '/services/container-freight-logistics' },
+  { source: '/service/container-logistics-transport-sharjah', destination: '/services/container-freight-logistics' },
+  { source: '/services/ContainerFreightLogistics', destination: '/services/container-freight-logistics' },
   { source: '/services/ContainerCrossStuffing', destination: '/services/container-cross-stuffing' },
   { source: '/services/ChillerStorageWarehouse', destination: '/services/chiller-storage-warehouse' },
   { source: '/services/CargoServiceDubai', destination: '/services/cargo-service-dubai' },
@@ -48,13 +50,13 @@ const localRedirects = [
   { source: '/contacts', destination: '/contact-us' },
   { source: '/offshore-logistics', destination: '/industries/offshorelogistics' },
   { source: '/ship-spares-clearance', destination: '/industries/shipspares' },
-  { source: '/services/WarehouseStorageSpace', destination: '/service/warehouse-storage-space-for-rent' },
+  { source: '/services/WarehouseStorageSpace', destination: '/services/warehouse-storage-space-for-rent' },
   { source: '/services/StorageSpaceDubai', destination: '/services/storage-space-rent-dubai' },
   { source: '/services/HamriyahWarehouse', destination: '/services/hamriyah-free-zone-warehouse-rent' },
-  { source: '/services/FreightForwardingManagement', destination: '/service/freight-forwarding-management' },
+  { source: '/services/FreightForwardingManagement', destination: '/services/freight-forwarding-management' },
   { source: '/home/', destination: '/' },
   { source: '/locations/storage-abu-dhabi', destination: '/services/storage-facility-abu-dhabi' },
-  { source: '/open-yard-storage-facility', destination: '/' },
+  { source: '/open-yard-storage-facility/', destination: '/open-yard-storage-facility' },
 ]
 
 function permanentRedirects() {
@@ -70,14 +72,21 @@ function permanentRedirects() {
           res.end()
           return
         }
+        // Old /service/... addresses -> /services/... (same as vercel.json)
+        if (url.pathname === '/service' || url.pathname.startsWith('/service/')) {
+          res.statusCode = 301
+          res.setHeader('Location', url.pathname.replace(/^\/service/, '/services') + url.search)
+          res.end()
+          return
+        }
         next()
       })
     },
   }
 }
 
-// Local development only: serve POST /api/send with the same api/send.js that
-// Vercel runs in production, so the contact forms work with `npm run dev`.
+// Local development only: serve POST /api/send and /api/whatsapp-lead with the same
+// files Vercel runs in production, so forms and the WhatsApp button work with `npm run dev`.
 // Settings come from .env.local (EMAIL_USER, EMAIL_PASS, EMAIL_TO, LEADHUB_URL).
 function localApi(mode) {
   return {
@@ -87,27 +96,35 @@ function localApi(mode) {
       for (const key of ['EMAIL_USER', 'EMAIL_PASS', 'EMAIL_TO', 'LEADHUB_URL']) {
         if (env[key] && !process.env[key]) process.env[key] = env[key]
       }
-      server.middlewares.use('/api/send', async (req, res, next) => {
-        if (req.method !== 'POST') return next()
-        try {
-          const chunks = []
-          for await (const chunk of req) chunks.push(chunk)
-          const request = new Request('http://localhost/api/send', {
-            method: 'POST',
-            headers: { 'content-type': 'application/json', referer: req.headers.referer || '' },
-            body: Buffer.concat(chunks).toString(),
-          })
-          const { POST } = await server.ssrLoadModule('/api/send.js')
-          const response = await POST(request)
-          res.statusCode = response.status
-          res.setHeader('Content-Type', 'application/json')
-          res.end(await response.text())
-        } catch (error) {
-          res.statusCode = 500
-          res.setHeader('Content-Type', 'application/json')
-          res.end(JSON.stringify({ success: false, error: error.message }))
-        }
-      })
+      // /api/send (contact forms) and /api/whatsapp-lead (WhatsApp button taps)
+      for (const name of ['send', 'whatsapp-lead']) {
+        server.middlewares.use(`/api/${name}`, async (req, res, next) => {
+          if (req.method !== 'POST') return next()
+          try {
+            const chunks = []
+            for await (const chunk of req) chunks.push(chunk)
+            const request = new Request(`http://localhost/api/${name}`, {
+              method: 'POST',
+              headers: {
+                'content-type': 'application/json',
+                referer: req.headers.referer || '',
+                origin: req.headers.origin || '',
+                'user-agent': req.headers['user-agent'] || '',
+              },
+              body: Buffer.concat(chunks).toString(),
+            })
+            const { POST } = await server.ssrLoadModule(`/api/${name}.js`)
+            const response = await POST(request)
+            res.statusCode = response.status
+            res.setHeader('Content-Type', 'application/json')
+            res.end(await response.text())
+          } catch (error) {
+            res.statusCode = 500
+            res.setHeader('Content-Type', 'application/json')
+            res.end(JSON.stringify({ success: false, error: error.message }))
+          }
+        })
+      }
     },
   }
 }

@@ -46,7 +46,7 @@ export default function VisionMission() {
        subtitle="The Principles That Drive Us Forward"
         buttonText="Discover Our Journey"
         buttonLink="/contact-us"
-        backgroundImage="/images/vision-bg.jpg"
+        backgroundImage="/images/vision-bg.webp"
       title="Our Mission, Vision & Values " /> 
 
       <section className="w-full bg-white py-16">
@@ -75,7 +75,7 @@ export default function VisionMission() {
         <div>
           {/* Small label */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Our Mission (Our “Why”)
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -118,7 +118,7 @@ export default function VisionMission() {
         {/* RIGHT – IMAGE */}
         <div className="overflow-hidden rounded-md">
           <img
-            src="/images/mission.jpg" // replace if needed
+            src="/images/mission.webp" // replace if needed
             alt="Industrial logistics"
             className="w-full h-full object-cover"
           />
@@ -133,7 +133,7 @@ export default function VisionMission() {
         {/* LEFT – IMAGE */}
         <div className="overflow-hidden rounded-md">
           <img
-            src="/images/vision-ecosystem.jpg" // replace if needed
+            src="/images/vision-ecosystem.webp" // replace if needed
             alt="Industrial ecosystem"
             className="w-full h-full object-cover"
           />
@@ -143,7 +143,7 @@ export default function VisionMission() {
         <div>
           {/* Small label */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Our Vision (Our “Where”)
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -191,7 +191,7 @@ export default function VisionMission() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="flex items-center justify-center gap-6 mb-6">
             <span className="h-[1px] w-12 bg-gray-300"></span>
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               Our Values (Our "How")
             </span>
             <span className="h-[1px] w-12 bg-gray-300"></span>
@@ -240,7 +240,7 @@ export default function VisionMission() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/images/cta-about.jpg')", // change if needed
+          backgroundImage: "url('/images/cta-about.webp')", // change if needed
         }}
       />
 

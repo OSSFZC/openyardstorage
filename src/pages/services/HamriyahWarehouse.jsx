@@ -28,7 +28,7 @@ export default function HamriyahWarehouse() {
         subtitle="OSS offers a Hamriyah Free Zone warehouse for rent with secure, duty-efficient storage near Hamriyah Port, helping trading companies, manufacturers, and import-export businesses streamline customs clearance and cargo movement efficiently."
         buttonText="Request a Hamriyah Free Zone Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -74,19 +74,19 @@ export default function HamriyahWarehouse() {
         // description="What businesses get from renting small storage with OSS:"
         features={[
           {
-            image: "/images/services/pin.png",
+            image: "/images/services/pin.webp",
             title: "Proximity to customs points ",
             description:
               "storage sits close to Hamriyah Port and its free zone, reducing transfer time after clearance.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Duty-efficient storage ",
             description:
               "a Hamriyah free zone warehouse supports tax suspension and simplified customs processing.",
           },
           {
-            image: "/images/services/insurance.png",
+            image: "/images/services/insurance.webp",
             title: "Flexible lease terms ",
             description:
               "monthly and multi-year options fit both steady and fluctuating trade volumes.",
@@ -115,13 +115,13 @@ Every Hamriyah free zone warehouse through OSS is set up around cargo type, trad
               "Inventory is logged at each handling point, including customs-cleared stock.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "24/7 Security",
             description:
               "CCTV monitoring, biometric access, and civil defense-approved fire suppression.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway Access",
             description:
               "Proximity to the E311 and E611 corridors supports fast distribution beyond the free zone.",
@@ -148,38 +148,38 @@ Every Hamriyah free zone warehouse through OSS is set up around cargo type, trad
         services={[
           {
             title: "Duty-Efficient Warehousing",
-            image: "/images/services/duty-efficient-warehouse.jpg",
+            image: "/images/services/duty-efficient-warehouse.webp",
             alt: "Hamriyah Free Zone Warehouse Rent by Open Yard Storage FZC",
             description:
               "A Hamriyah free zone warehouse for rent built to support duty suspension and simplified customs handling.",
           },
           {
             title: "Short-Term and Long-Term Rental",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             description:
               "Monthly and multi-year lease options to match fluctuating or steady trade volumes.",
           },
           {
             title: "Open Yard Storage",
-            image: "/images/services/open-yard.jpg",
+            image: "/images/services/open-yard.webp",
             description:
               "Outdoor space for heavy equipment, pipes, and industrial materials tied to free zone trade.",
           },
           {
             title: "Cross-Docking and Customs Coordination",
-            image: "/images/services/cross-docking.jpg",
+            image: "/images/services/cross-docking.webp",
             description:
               "Cargo moves from customs clearance directly to outbound delivery, reducing handling time.",
           },
           {
             title: "Inventory Tracking for Free Zone Stock",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description:
               "WMS-based tracking to confirm customs status and stock location in real time.",
           },
           {
             title: "Pallet-Level Storage",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             description:
               "Rent by pallet position for businesses that don't need a full free zone warehouse unit.",
           },
@@ -202,7 +202,7 @@ Every Hamriyah free zone warehouse through OSS is set up around cargo type, trad
               "duty-efficient storage supports fast-moving international shipments.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing ",
             description:
               "raw materials and machinery are staged close to customs and port access.",
@@ -358,7 +358,7 @@ Every Hamriyah free zone warehouse through OSS is set up around cargo type, trad
         description="Whether you need short-term or long-term storage, a Hamriyah free zone warehouse for rent through OSS gives your business duty-efficient space close to the port. Contact the OSS team for a storage layout and quote."
         buttonText="Contact OSS for a Hamriyah Free Zone Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

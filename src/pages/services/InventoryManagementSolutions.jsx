@@ -33,7 +33,7 @@ export default function InventoryManagementSolutions() {
         subtitle="Revolutionize how you manage your inventory. Get started today!"
         buttonText="Contact Us Today"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function InventoryManagementSolutions() {
         services={[
           {
             title: "Inventory Optimization",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Smart strategies for perfect balance and efficiency.",
           },
           {
             title: "Supply Chain Integration",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Streamlined coordination across procurement, storage, and distribution.",
           },
           {
             title: "Real-Time Inventory Monitoring",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Live inventory tracking for improved visibility and control.",
           },
           {
             title: "Data-Driven Analytics",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Actionable insights to support smarter inventory decisions..",
           },
           {
             title: "Custom System Implementation",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Tailored inventory management solutions designed for your business needs.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function InventoryManagementSolutions() {
         title="Ready to Transform Your Inventory Management?"
         buttonText="Contact Us Today"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

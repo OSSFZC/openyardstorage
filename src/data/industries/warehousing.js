@@ -13,7 +13,7 @@ const warehousingData = {
       "OSS is one of the established warehouse companies in the UAE, providing tailored storage solutions for general cargo, manufacturing, and temperature-sensitive healthcare products, including medicines and vaccines, with industry-specific handling standards.",
     buttonText: "Talk to our team",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/services/Yard-for-Rent-in-Sharjah.jpg",
+    backgroundImage: "/images/services/Yard-for-Rent-in-Sharjah.webp",
   },
 
   trustedSlider: {
@@ -78,7 +78,7 @@ const warehousingData = {
           "coordinators and technicians are trained on industry-specific handling requirements.",
       },
       {
-        image: "/images/services/track.png",
+        image: "/images/services/track.webp",
         title: "Highway access",
         description:
           "proximity to the E311 and E611 corridors supports fast distribution across the UAE.",
@@ -110,13 +110,13 @@ const warehousingData = {
           "space is set up according to cargo type, not a single generic layout.",
       },
       {
-        image: "/images/industries/cold-storage.png",
+        image: "/images/industries/cold-storage.webp",
         title: "Temperature-controlled storage",
         description:
           "dedicated infrastructure supports warehouse storage of healthcare logistics products, medicines, and vaccines that require consistent cold chain conditions.",
       },
       {
-        image: "/images/industries/product-testing.png",
+        image: "/images/industries/product-testing.webp",
         title: "Batch and condition tracking ",
         description:
           "inventory is logged with condition data to support compliance for regulated goods.",
@@ -136,41 +136,41 @@ const warehousingData = {
     services: [
       {
         title: "General Commercial Warehousing",
-        image: "/images/services/flexible-yard.jpg",
+        image: "/images/services/flexible-yard.webp",
         alt: "Freezone Storage Space in Sharjah by Open Yard Storage FZC",
         description:
           "Secure storage solutions for raw materials, finished goods, industrial equipment, and commercial inventory across purpose-built warehouse facilities in the UAE.",
       },
       {
         title: "Temperature-Controlled Storage",
-        image: "/images/services/custom-storage.jpg",
+        image: "/images/services/custom-storage.webp",
         alt: "Storage Space in Sharjah by Open Yard Storage FZC",
         description:
           "Dedicated cold chain infrastructure supporting warehouse storage of healthcare logistics products, medicines, vaccines, and other temperature-sensitive goods requiring monitored conditions.",
       },
       {
         title: "Long-Term Industrial Storage",
-        image: "/images/services/logistics.jpg",
+        image: "/images/services/logistics.webp",
         description:
           "Flexible pallet and bulk storage for manufacturing components, machinery, safety stock, and inventory requiring extended warehousing.",
       },
       {
         title: "Short-Term and Seasonal Storage",
-        image: "/images/services/security.jpg",
+        image: "/images/services/security.webp",
         alt: "Storage Space in Sharjah by Open Yard Storage FZC",
         description:
           "Scalable warehouse space for peak inventory, promotional stock, seasonal demand, and temporary business storage requirements.",
       },
       {
         title: "Cross-Docking and Distribution",
-        image: "/images/services/cross-docking.jpg",
+        image: "/images/services/cross-docking.webp",
         alt: "Warehouse Companies in UAE by Open Yard Storage FZC",
         description:
           "Efficient cargo handling that transfers goods from inbound shipments directly to outbound transport, reducing storage time and improving supply chain efficiency.",
       },
       {
         title: "B2B and E-Commerce Storage",
-        image: "/images/industries/b2b.jpg",
+        image: "/images/industries/b2b.webp",
         alt: "Warehouse Storage of Healthcare Logistics Products, Medicines, Vaccines by Open Yard Storage FZC",
         description:
           "Organised picking, packing, and inventory management solutions supporting wholesalers, retailers, distributors, and high-SKU e-commerce operations across the UAE.",
@@ -182,19 +182,19 @@ const warehousingData = {
     title: "Warehousing Configured for Six Business Sectors",
     features: [
       {
-        image: "/images/industries/protection.png",
+        image: "/images/industries/protection.webp",
         title: "Healthcare and Pharmaceutical",
         description:
           "temperature-controlled zones support warehouse storage of healthcare logistics products, medicines, and vaccines under monitored conditions.",
       },
       {
-        image: "/images/services/delivery-truck.png",
+        image: "/images/services/delivery-truck.webp",
         title: "FMCG and General Trading",
         description:
           " high-density racking and picking lanes support faster product rotation.",
       },
       {
-        image: "/images/locations/factory.png",
+        image: "/images/locations/factory.webp",
         title: "Industrial Manufacturing",
         description:
           " staging areas hold raw materials and finished machinery before distribution.",
@@ -212,7 +212,7 @@ const warehousingData = {
           " open-yard and covered storage for building materials and equipment.",
       },
       {
-        image: "/images/services/world.png",
+        image: "/images/services/world.webp",
         title: "Import and Export Operators",
         description:
           "cross-docking supports fast ocean and air freight transit.",
@@ -356,7 +356,7 @@ const warehousingData = {
       "Whether you need general commercial storage, cold chain infrastructure, or dedicated warehouse storage of healthcare logistics products, medicines, and vaccines, OSS has the facility configurations to support it. Contact the OSS team for an industry-specific storage plan and quote.",
     buttonText: "Contact OSS for an Industry Warehousing Quote",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/services/Explore-More.jpg",
+    backgroundImage: "/images/services/Explore-More.webp",
   },
 };
 

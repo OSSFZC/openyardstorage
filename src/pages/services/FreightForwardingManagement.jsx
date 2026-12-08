@@ -22,213 +22,213 @@ export default function FreightForwardingManagement() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Simplify Your Supply Chain"
+        eyebrow="Planning and Control for Every Shipment"
         title="Freight Forwarding Management Backed by Sharjah Storage"
-        subtitle="OSS provides freight forwarding management with integrated warehousing, air freight, and sea freight, connecting secure Sharjah storage to efficient outbound cargo movement through one coordinated logistics solution."
+        subtitle="OSS handles freight forwarding management from planning to dispatch: cargo is held in secure Sharjah storage, documents are prepared in step with it, and sea or air bookings are scheduled and monitored by one coordinating team."
         buttonText="Request a Freight Forwarding Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
-        title="Used by Businesses Managing Multi-Destination Freight"
-        description="Companies relying on OSS for freight forwarding include export-focused trading firms, manufacturers with recurring overseas orders, and import-export operators who need a single partner to coordinate storage and dispatch across multiple destinations."
+        title="Used by Businesses That Want One Team in Charge of Their Freight"
+        description="Exporters, manufacturers with repeat overseas orders and import-export traders hand OSS the day-to-day running of their shipments, from deciding when stock is released to keeping track of it on the way."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Navigating Challenges, Delivering Solutions"
-        title="Why Businesses Need Coordinated Freight Forwarding Management"
-        description="Businesses without a coordinated approach to freight forwarding commonly face four problems:"
-        // description2="OSS FZC is here to unravel these complexities. With intricate precision, we streamline processes, ensuring timely and cost-effective delivery of your goods."
+        title="Why Freight Forwarding Needs Active Management, Not Just Bookings"
+        description="When nobody owns the whole shipment from warehouse to destination, businesses usually see four recurring problems:"
+        // description2="Good freight management is mostly about fewer handovers and earlier decisions."
         rightTitle="Problem statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiPackage,
-            title: "Disconnected Storage and Freight Booking",
-            text: "Coordinating separate warehousing and freight providers adds delays before cargo reaches the port or airport.",
+            title: "No Single Owner of the Shipment",
+            text: "Storage, trucking and freight are each handled by someone different, so no one is responsible when cargo stalls between steps.",
           },
           {
             icon: FiClock,
-            title: "Inconsistent Dispatch Scheduling",
-            text: "Ad hoc bookings without a fixed forwarding partner lead to unpredictable loading and departure windows.",
+            title: "Reactive Scheduling",
+            text: "Releases are arranged at the last minute, which leads to missed cut-offs and rushed loading.",
           },
           {
             icon: FiFileText,
-            title: "Complex Customs and Documentation",
-            text: "Forwarded shipments require accurate paperwork, and errors at the port cause costly delays.",
+            title: "Documents Prepared Too Late",
+            text: "Paperwork started after cargo has left storage is more likely to contain errors that hold the shipment at the port.",
           },
           {
             icon: FiEye,
-            title: "Limited Visibility Once Cargo Leaves Storage",
-            text: "Businesses lose track of shipment status once freight moves out of the warehouse.",
+            title: "Little Oversight After Dispatch",
+            text: "Without anyone monitoring the shipment, problems are often noticed only when the consignee asks where it is.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Integrated Freight Solutions for Better Logistics"
-        description="OSS addresses each of these directly:"
+        title="How OSS Manages the Shipment From Start to Finish"
+        description="Our freight forwarding management approach covers each of these:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and freight dispatch",
+            title: "A single point of contact",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "One account contact oversees storage, documents and booking for your shipments.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable dispatch scheduling",
+            title: "Planned release schedule",
             description:
-              "Dedicated freight coordination reduces the unpredictability of ad hoc bookings.",
+              "Dispatch dates are set in advance around sailing and flight cut-offs.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Documentation support",
+            image: "/images/services/offer.webp",
+            title: "Documents prepared early",
             description:
-              "Export paperwork and customs requirements are managed as part of the shipping process.",
+              "Export paperwork is built while the cargo is still in storage, not after it leaves.",
           },
           {
             image: "/icons/Real-time.png",
-            title: "End-to-end tracking",
+            title: "Monitored after dispatch",
             description:
-              "Shipment status is visible from Sharjah storage through arrival at the destination.",
+              "Shipment status is followed from Sharjah storage through to arrival at destination.",
           },
         ]}
       />
       {/* SOLUTIONS */}
       <FeatureSection
-        eyebrow="The OSS FZC Difference"
-        title="Freight Forwarding Management Built Around Storage Coordination"
-        subtitle="OSS operates a service that combines warehousing with outbound dispatch, so cargo doesn't need to move between unrelated storage and freight vendors before it ships. Inventory can move from an OSS warehouse straight into sea or air freight without added transfer delays, giving businesses freight forwarding that starts at the storage stage rather than after cargo has already left the warehouse. Every contract through OSS is structured around cargo type, shipment frequency, and destination, giving businesses a faster path from storage to dispatch than working with disconnected vendors. This matters most for businesses with recurring multi-destination shipments, where consistent handling and scheduling directly affect delivery reliability."
-        description="What businesses get from OSS's freight forwarding:"
+        eyebrow="How We Manage It"
+        title="Freight Forwarding Management That Starts in the Warehouse"
+        subtitle="Most shipping problems begin before cargo leaves storage: stock released late, documents incomplete, or a booking made without checking what is actually ready. OSS manages freight from the warehouse stage, so the people holding your inventory are the same people planning its sea or air movement. Each contract is set up around cargo type, how often you ship and where to, and our coordinators use that plan to time releases, prepare paperwork and confirm bookings. For businesses shipping regularly to several destinations, this gives one consistent process instead of a new arrangement for every order."
+        description="What a managed freight forwarding service from OSS includes:"
         features={[
           {
             image: "/images/services/tracking.png",
             title: "Barcode and RFID tracking",
             description:
-              "Shipment status is logged at each handling point, from warehouse storage through dispatch.",
+              "Each handling step is recorded, giving coordinators an accurate picture of what is ready to ship.",
           },
           {
             image: "/images/services/logistic.png",
             title: "Trained freight coordinators",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for outbound shipments.",
+              "Coordinators plan loads, check documents and confirm dispatch times for every outbound shipment.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Port and airport connectivity",
             description:
-              "Direct access to major transport corridors supports fast transfer from storage to departure points.",
+              "Quick road access to departure points keeps the warehouse-to-port leg short and easier to plan.",
           },
           {
             image: "/images/industries/boxes.png",
             title: "Flexible shipment sizes",
             description:
-              "Small parcels and full pallet-level cargo are both supported.",
+              "Single parcels and full pallet loads are planned within the same schedule.",
           },
           {
             image: "/images/services/stock.png",
             title: "Consolidated warehousing and dispatch",
             description:
-              "Storage and freight are managed under a single contract.",
+              "One contract and one team cover storage and freight.",
           },
         ]}
       />
 
       {/* SERVICES */}
       <ServiceGridSection
-        eyebrow="Our Services"
-        title="Freight Forwarding Offerings"
+        eyebrow="Managed Services"
+        title="What Our Freight Forwarding Management Covers"
         services={[
           {
-            title: "Cargo Consolidation and Warehousing",
-            image: "/images/warehouse.png",
+            title: "Inventory Staging and Consolidation",
+            image: "/images/warehouse.webp",
             alt: "International Logistics and Transport by Open Yard Storage FZC",
             description:
-              "Storage in Sharjah for businesses that need a staging point between inbound cargo and outbound dispatch.",
+              "Stock is held in Sharjah and grouped into shipments according to the agreed dispatch plan.",
           },
           {
-            title: "Export Documentation and Customs Support",
-            image: "/images/services/bill-of-entry.jpg",
+            title: "Document Control",
+            image: "/images/services/bill-of-entry.webp",
             alt: "Forwarding Freight Companies  by Open Yard Storage FZC",
             description:
-              "Paperwork and clearance handling built into the shipping process to reduce delays at the port or airport.",
+              "Export and customs paperwork is assembled while cargo is in storage and reviewed before release, reducing holds at the port or airport.",
           },
           {
-            title: "Warehouse-to-Port Coordination",
-            image: "/images/services/security.jpg",
+            title: "Release and Transfer Planning",
+            image: "/images/services/security.webp",
             description:
-              "Storage and outbound freight are managed together, removing the need to coordinate separate providers.",
+              "Warehouse releases and the transfer to port are scheduled together, so cargo arrives in time for its booking.",
           },
           {
-            title: "Full and Part Shipment Options",
-            image: "/images/services/logistics.jpg",
+            title: "Right-Sized Capacity",
+            image: "/images/services/logistics.webp",
             description:
-              "Flexible storage and freight capacity so businesses only pay for the space their shipment requires.",
+              "Storage and freight space are planned around each shipment, so you pay only for what the cargo actually needs.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/maintenance.jpg",
+            title: "Shipment Monitoring and Reports",
+            image: "/images/services/maintenance.webp",
             description:
-              "Digital tracking gives businesses visibility into cargo status from storage through international arrival.",
+              "Coordinators follow each consignment after dispatch and report its status through to international arrival.",
           },
           {
-            title: "Combined Sea and Air Coordination",
-            image: "/images/services/ocean-freight.png",
+            title: "Planned Sea and Air Mix",
+            image: "/images/services/ocean-freight.webp",
             description:
-              "Businesses can pair sea freight for bulk cargo with air freight for urgent shipments under the same provider as part of a single freight forwarding management plan.",
+              "Bulk cargo by sea and urgent items by air can be planned together within one freight forwarding management plan.",
           },
         ]}
       />
 
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry Section"
-        title="Storage Support Across Five Business Sectors"
+        eyebrow="Sectors We Manage Freight For"
+        title="Managed Freight Across Five Business Sectors"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Commodity shipments move faster with dedicated storage and dispatch coordination.",
+              "Regular commodity exports follow a planned release and booking cycle.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Components and finished goods move on scheduled freight lanes.",
+              "Production output is scheduled onto freight slots as orders are completed.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Sensitive shipments benefit from controlled storage ahead of dispatch.",
+              "Sensitive goods stay in controlled storage until their planned dispatch.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Fast replenishment during peak sales periods relies on quick dispatch from storage.",
+              "Replenishment shipments are planned well ahead of peak sales periods.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Urgent equipment and parts move quickly to support active project timelines.",
+              "Urgent parts and equipment are prioritised to match active project schedules.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
-        eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Freight Forwarding"
-        description="Businesses shipping cargo internationally need customs processing that moves as fast as their freight. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving businesses duty-efficient handling built directly into the storage and dispatch process rather than managed as a separate step."
+        eyebrow="Free Zone Coordination"
+        title="Free Zone Handling Built Into Freight Management"
+        description="Duty and customs status affect when cargo can move, so they need to be part of the shipment plan from the start. With OSS storage near the SAIF Zone and Hamriyah Free Zone, duty-efficient handling is managed within the same storage and dispatch process as the rest of the shipment."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Achievement Stats "
+        title="Scale of the Operation We Manage"
         stats={[
           {
             value: 260000,
@@ -242,27 +242,27 @@ export default function FreightForwardingManagement() {
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Manufacturers, traders and exporters under active contracts.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Pallets planned, processed and dispatched each month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Continuous video monitoring backed by automated fire suppression.",
           },
           {
             value: 2,
             unit: "Modes",
             label: "Route Coverage",
             description:
-              "Sea and air freight lanes connecting Sharjah to regional and global destinations.",
+              "Sea and air freight coordinated under one management plan.",
           },
         ]}
       />
@@ -271,15 +271,15 @@ export default function FreightForwardingManagement() {
         items={[
           {
             title: "About Us",
-            subtitle: "Freight Forwarding Experience Built Around Reliability",
+            subtitle: "Managing Freight Alongside Storage Since 2006",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, developing freight forwarding capabilities alongside its wider warehousing and sea and air freight services. Fast documentation turnaround, warehouse-to-port coordination, and destination-specific handling are built into how OSS structures every shipment. \n\n Clients using OSS for freight forwarding get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating cargo movement across multiple destination countries.",
+              "OSS has provided storage and logistics in the UAE since 2006 and has built its freight forwarding work on that warehousing base, together with sea and air freight services. Prompt documentation, releases timed to port bookings and handling planned for each destination are standard parts of how every shipment is managed. \n\n Clients have a dedicated account manager who keeps track of their shipments, schedules that can change with demand, and a logistics team that coordinates cargo to many destination countries.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Storage and Dispatch",
+            subtitle: "The Team That Plans and Runs Your Shipments",
             description:
-              "OSS freight forwarding operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling for shipments moving through Sharjah's ports and airports.",
+              "Freight forwarding management at OSS is carried out by dispatch coordinators who plan the schedule, documentation specialists who prepare export paperwork, and warehouse technicians who handle loading for shipments leaving through Sharjah's ports and airports.",
           },
         ]}
       />
@@ -287,76 +287,76 @@ export default function FreightForwardingManagement() {
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Freight Forwarding"
+        title="Questions About Freight Forwarding Management"
         faqs={[
           {
             question:
-              "Does OSS offer freight forwarding management in Sharjah?",
+              "What does freight forwarding management include at OSS?",
             answer:
-              "Yes. OSS coordinates warehousing alongside its wider sea and air freight services, giving businesses a single partner for storage and dispatch.",
+              "It covers storage in Sharjah, release planning, export documentation, sea and air freight bookings and status tracking, all coordinated by one team.",
           },
           {
             question:
-              "What documentation support is included in the freight forwarding process?",
+              "Who is my point of contact for managed shipments?",
             answer:
-              "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the port or airport.",
+              "Clients work with a dedicated account manager who coordinates with the OSS dispatch and documentation staff on their behalf.",
           },
           {
             question:
-              "Can businesses combine sea and air freight under the same forwarding plan?",
+              "When are export documents prepared?",
             answer:
-              "Yes. Bulk cargo can move by sea while urgent portions move by air, under the same provider.",
+              "Paperwork and customs clearance coordination start while cargo is still in storage, so the file can be checked before dispatch.",
           },
           {
-            question: "Does OSS combine warehousing with freight forwarding?",
+            question: "Can sea and air freight be planned together?",
             answer:
-              "Yes. Storage and freight dispatch are managed under a single contract, removing the need to coordinate separate storage and freight vendors.",
-          },
-          {
-            question:
-              "What cargo types can be handled through OSS's freight forwarding service?",
-            answer:
-              "OSS handles general trading commodities, industrial components, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
-          },
-          {
-            question: "How is cargo tracked once it leaves storage?",
-            answer:
-              "A digital tracking system provides visibility into shipment status from storage through arrival at the destination.",
+              "Yes. A single plan can send bulk cargo by sea and urgent items by air, both coordinated by OSS.",
           },
           {
             question:
-              "What are the contract terms for freight forwarding clients?",
+              "How are dispatch dates decided?",
             answer:
-              "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring storage and freight needs.",
+              "Releases are planned around your order schedule and the cut-off times of the selected sailing or flight, rather than booked at the last minute.",
+          },
+          {
+            question: "What cargo can OSS manage?",
+            answer:
+              "OSS manages general trading commodities, industrial components and palletized commercial goods. Non-hazardous goods follow standard handling, and specialized items follow separate safety procedures.",
           },
           {
             question:
-              "Does OSS support free zone coordination as part of freight forwarding?",
+              "How will I know where my shipment is?",
             answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the storage and shipping process.",
+              "OSS tracks each shipment digitally from storage through to arrival at destination and shares status updates with you.",
           },
           {
             question:
-              "Can freight forwarding capacity scale for businesses with seasonal demand?",
+              "Are managed shipments available on short contracts?",
             answer:
-              "Yes. Capacity adjusts to shipment volume, supporting businesses through both steady and high-demand periods.",
+              "Yes. OSS offers monthly agreements for occasional shipments and multi-year contracts for businesses with steady storage and freight volumes.",
           },
           {
             question:
-              "What operational standards does OSS follow for freight forwarding?",
+              "How is free zone handling managed?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+              "With storage near the SAIF Zone and Hamriyah Free Zone, duty-efficient handling is planned as part of the storage and dispatch process.",
+          },
+          {
+            question:
+              "What standards apply to managed shipments?",
+            answer:
+              "OSS follows international supply chain safety standards, with certified equipment operators, defined documentation procedures and regular facility checks.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Cargo with a Coordinated Freight Forwarding Partner"
-        description="Whether you need standalone storage in Sharjah or a combined service that pairs warehousing with sea and air freight dispatch, OSS has the infrastructure and experience to support your freight forwarding management needs. Contact the OSS team for a storage and shipping schedule quote."
+        title="Hand Your Shipments to One Coordinating Team"
+        description="Whether you want OSS to manage storage only or the full chain from Sharjah warehouse to sea or air dispatch, our team can plan and run it for you. Contact OSS to discuss your freight forwarding management requirements and receive a quote for storage and shipping."
         buttonText="Contact OSS for a Freight Forwarding Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

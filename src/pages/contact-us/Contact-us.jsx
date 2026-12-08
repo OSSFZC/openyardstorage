@@ -1,8 +1,15 @@
 import InnerHero from "../../components/InnerHero";
 import { useState } from "react";
 import { getAttribution, trackLead } from "../../lib/attribution";
+import useMeta from "../../hooks/useMeta";
+import { pageMeta } from "../../data/pageMeta";
+
+const MAP_SRC =
+  "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d57644.219902197685!2d55.553548!3d25.446161!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef5f9dca6b63c8b%3A0x8c8e7c80f486f275!2sOSS%20FZC%20-%20Logistics!5e0!3m2!1sen!2sin!4v1770355968475!5m2!1sen!2sin";
 
 export default function Contact() {
+useMeta(pageMeta["/contact-us"].title, pageMeta["/contact-us"].description);
+const [showMap, setShowMap] = useState(false);
 
 
 const [name, setName] = useState("");
@@ -48,7 +55,7 @@ return (
 subtitle=""
 buttonText=""
 buttonLink="#story"
-backgroundImage="/images/contact/bg.png"
+backgroundImage="/images/contact/bg.webp"
 title="Contact Us"
 />
 
@@ -57,9 +64,9 @@ title="Contact Us"
 
 {/* LEFT FORM */}
 <div>
-<h3 className="text-2xl font-semibold mb-2">
+<h2 className="text-2xl font-semibold mb-2">
 Send us your enquiry online
-</h3>
+</h2>
 
 <p className="text-gray-500 mb-8">
 We’d love to hear from you. Please fill out this form.
@@ -70,6 +77,8 @@ We’d love to hear from you. Please fill out this form.
 <input
 type="text"
 placeholder="Enter your name"
+aria-label="Your name"
+autoComplete="name"
 value={name}
 onChange={(e)=>setName(e.target.value)}
 className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-red-500 outline-none"
@@ -78,22 +87,27 @@ required/>
 <input
 type="email"
 placeholder="you@company.com"
+aria-label="Your email"
+autoComplete="email"
 value={email}
 onChange={(e)=>setEmail(e.target.value)}
 className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-red-500 outline-none"
 required />
 
 <input
-type="text"
+type="tel"
 placeholder="+971 50 000 0000"
+aria-label="Your phone number"
+autoComplete="tel"
 value={phone}
 onChange={(e)=>setPhone(e.target.value)} 
 className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-red-500 outline-none" required
 />
 
 <textarea
-rows="4"cd 
+rows="4"
 placeholder="Leave us a message..."
+aria-label="Your message"
 value={message}
 onChange={(e)=>setMessage(e.target.value)}
 className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-red-500 outline-none"
@@ -116,7 +130,7 @@ Send Message
 
 {/* RIGHT SIDE */}
 <div>
-<h3 className="text-xl font-semibold text-red-600 mb-1">Location</h3>
+<h2 className="text-xl font-semibold text-red-600 mb-1">Location</h2>
 
 <p className="text-gray-600 mb-4">
 Hamriyah Free Zone, Sharjah <br />
@@ -124,11 +138,25 @@ P.O Box 42163
 </p>
 
 <div className="rounded-xl overflow-hidden shadow-lg mb-6">
+{showMap ? (
 <iframe
-src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d57644.219902197685!2d55.553548!3d25.446161!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef5f9dca6b63c8b%3A0x8c8e7c80f486f275!2sOSS%20FZC%20-%20Logistics!5e0!3m2!1sen!2sin!4v1770355968475!5m2!1sen!2sin"
+src={MAP_SRC}
+title="OSS FZC location in Hamriyah Free Zone, Sharjah on Google Maps"
 className="w-full h-[320px] border-0"
 loading="lazy"
+allowFullScreen
 />
+) : (
+// Google Maps adds ~500 KB of JavaScript, so it only loads when the visitor asks for it.
+<button
+type="button"
+onClick={() => setShowMap(true)}
+className="w-full h-[320px] flex flex-col items-center justify-center gap-3 bg-gray-200 text-gray-800 hover:bg-gray-300 transition"
+>
+<span className="text-lg font-semibold">Show map</span>
+<span className="text-sm">OSS FZC – Hamriyah Free Zone, Sharjah</span>
+</button>
+)}
 </div>
 
 <div className="space-y-3 text-sm">

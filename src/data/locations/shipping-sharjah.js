@@ -12,7 +12,7 @@ const shippingSharjah = {
       "OSS is one of the established shipping companies in Sharjah, providing integrated warehousing, container handling, and freight services that streamline cargo movement across the UAE and international markets under one provider.",
     buttonText: "Request a Shipping and Storage Quote",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/locations/locations-bg.png",
+    backgroundImage: "/images/locations/locations-bg.webp",
     backgroundImageAlt:
       "Shipping Companies in Sharjah by Open Yard Storage FZC",
   },
@@ -88,7 +88,7 @@ const shippingSharjah = {
           "Cargo stays within a single coordinated network from storage through delivery.",
       },
       {
-        image: "/images/services/offer.png",
+        image: "/images/services/offer.webp",
         title: "Flexible Contract Terms",
         description:
           "Monthly and multi-year options scale with actual trade volume.",
@@ -120,7 +120,7 @@ const shippingSharjah = {
           "Coordinators manage storage placement, container destuffing, and delivery scheduling.",
       },
       {
-        image: "/images/services/track.png",
+        image: "/images/services/track.webp",
         title: "Highway Connectivity",
         description:
           "Direct access to the E311 and E611 corridors supports fast regional distribution.",
@@ -147,42 +147,42 @@ const shippingSharjah = {
     services: [
       {
         title: "Secure Commercial Warehousing",
-        image: "/images/services/dispatch.jpg",
+        image: "/images/services/dispatch.webp",
         alt: "Shipping Cargo Services Dubai by Open Yard Storage FZC",
         description:
           "Purpose-built facilities for safely storing raw materials, finished goods, commercial inventory, and industrial equipment with secure access and efficient space utilisation.",
       },
       {
         title: "Container Destuffing and Cross-Docking",
-        image: "/images/services/cross-docking.jpg",
+        image: "/images/services/cross-docking.webp",
         alt: "Warehouse Companies in UAE by Open Yard Storage FZC",
         description:
           "Fast container unloading and cargo transfer services that minimise handling time and support smooth onward distribution across the UAE.",
       },
       {
         title: "Inland Freight and Distribution",
-        image: "/images/services/land-transportation.png",
+        image: "/images/services/land-transportation.webp",
         alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
         description:
           "Reliable transportation connecting Sharjah warehouses to delivery destinations with planned scheduling and efficient cargo movement.",
       },
       {
         title: "WMS Inventory Tracking",
-        image: "/images/services/custom-brokerage.png",
+        image: "/images/services/custom-brokerage.webp",
         alt: "International Shipping Forwarder by Open Yard Storage FZC",
         description:
           "Real-time inventory management using barcode tracking, stock monitoring, batch control, and accurate reporting for improved operational visibility.",
       },
       {
         title: "Customs and Documentation Support",
-        image: "/images/locations/customer-support.jpg",
+        image: "/images/locations/customer-support.webp",
         alt: "Shipping and Logistic Management by Open Yard Storage FZC",
         description:
           "Professional assistance with customs documentation and clearance processes to help reduce delays and maintain efficient cargo flow.",
       },
       {
         title: "Open Yard Storage",
-        image: "/images/services/open-yard.jpg",
+        image: "/images/services/open-yard.webp",
         alt: "Container Logistics Transport in Sharjah by Open Yard Storage FZC",
         description:
           "Secure outdoor storage for heavy equipment, machinery, containers, and construction materials requiring flexible open-air space.",
@@ -202,7 +202,7 @@ const shippingSharjah = {
           "High-density racking and freight coordination support faster product rotation.",
       },
       {
-        image: "/images/locations/factory.png",
+        image: "/images/locations/factory.webp",
         title: "Industrial Manufacturing",
         description:
           "Staging areas hold raw materials and machinery before scheduled distribution.",
@@ -220,7 +220,7 @@ const shippingSharjah = {
           "Heavy materials move efficiently between storage and project sites.",
       },
       {
-        image: "/images/services/world.png",
+        image: "/images/services/world.webp",
         title: "Import and Export Operators",
         description:
           "Combined storage and freight support fast international shipment routing.",
@@ -359,7 +359,7 @@ const shippingSharjah = {
       "Whether you need warehousing, container handling, or full freight coordination, OSS offers a combined approach that sets it apart from transport-only logistics companies in Sharjah. Contact the OSS team for a storage and shipping plan and quote.",
     buttonText: "Contact OSS for a Storage and Shipping Quote",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/services/Explore-More.jpg",
+    backgroundImage: "/images/services/Explore-More.webp",
     backgroundImageAlt:
       "Logistics Companies in Sharjah  by Open Yard Storage FZC",
   },

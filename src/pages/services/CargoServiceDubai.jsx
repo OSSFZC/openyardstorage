@@ -30,7 +30,7 @@ export default function CargoServiceDubai() {
         subtitle="OSS provides a reliable cargo service to Dubai, connecting its 260,000+ square-ft Sharjah storage network to Dubai's ports, free zones, and business districts. Businesses use OSS for scheduled freight runs, cross-docking, and full-load or part-load cargo movement between the two Emirates, backed by real-time shipment tracking and a dedicated fleet."
         buttonText="Request a Dubai Cargo Service Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -76,7 +76,7 @@ export default function CargoServiceDubai() {
         description="OSS addresses each of these directly through its cargo service to Dubai"
         features={[
           {
-            image: "/images/services/time-manager.png",
+            image: "/images/services/time-manager.webp",
             title: "Fixed and on-demand transit schedules  ",
             description:
               " cargo moves on a set routing between Sharjah and Dubai, with additional capacity available for urgent shipments.",
@@ -88,13 +88,13 @@ export default function CargoServiceDubai() {
               "clients monitor cargo status from dispatch to delivery through a digital portal.",
           },
           {
-            image: "/images/services/distribution.png",
+            image: "/images/services/distribution.webp",
             title: "Single-operator handling ",
             description:
               " cargo stays within the OSS network from warehouse to final delivery, reducing handling risk.",
           },
           {
-            image: "/images/services/risk-management.png",
+            image: "/images/services/risk-management.webp",
             title: "Consolidated freight options ",
             description:
               "part-load and full-load cargo services in Dubai lower per-shipment costs for smaller consignments.",
@@ -110,7 +110,7 @@ export default function CargoServiceDubai() {
 OSS is a storage and logistics company based in Sharjah, and cargo movement to Dubai is managed as an extension of that warehousing network. Each shipping schedule is set around cargo type, delivery deadline, and consignment volume."
         features={[
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Direct highway routing",
             description:
               "access to the E311 and E611 corridors shortens transit time between Sharjah and Dubai.",
@@ -128,7 +128,7 @@ OSS is a storage and logistics company based in Sharjah, and cargo movement to D
               "dispatch coordinators and drivers manage loading, transit, and delivery confirmation.",
           },
           {
-            image: "/images/services/delivery-truck.png",
+            image: "/images/services/delivery-truck.webp",
             title: "Flexible load sizes ",
             description:
               "businesses can book full-truckload, part-load, or pallet-level cargo service to Dubai depending on shipment volume.",
@@ -150,42 +150,42 @@ OSS is a storage and logistics company based in Sharjah, and cargo movement to D
           {
             title: "Scheduled Cargo Service to Dubai",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
-            image: "/images/services/schedule.jpg",
+            image: "/images/services/schedule.webp",
             description:
               "Regular freight runs on fixed routes and timings for businesses with recurring shipment needs.",
           },
           {
             title: "On-Demand Freight Dispatch",
             alt: "Shipping Cargo Services Dubai by Open Yard Storage FZC",
-            image: "/images/services/dispatch.jpg",
+            image: "/images/services/dispatch.webp",
             description:
               "Urgent or one-off cargo movement to Dubai for time-sensitive orders and stock transfers.",
           },
           {
             title: "Full-Load and Part-Load Shipping",
             alt: "Freezone Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description:
               "Flexible load options so businesses only pay for the freight capacity they use.",
           },
           {
             title: "Cross-Docking to Dubai",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description:
               "Cargo moves from inbound container arrival at Sharjah directly to outbound Dubai delivery, cutting handling time.",
           },
           {
             title: "Warehouse-to-Delivery Coordination",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description:
               "Storage and cargo shipping are managed under a single contract, removing the need to coordinate separate providers.",
           },
           {
             title: "Shipment Tracking and Reporting",
             alt: "Cargo Service to Dubai by Open Yard Storage FZC",
-            image: "/images/services/shipment-tracking.jpg",
+            image: "/images/services/shipment-tracking.webp",
             description:
               "Digital tracking gives clients visibility into cargo location, transit status, and delivery confirmation.",
           },
@@ -215,13 +215,13 @@ OSS is a storage and logistics company based in Sharjah, and cargo movement to D
               "space scales to handle high order volumes during peak sales periods.",
           },
           {
-            image: "/images/services/engineer.png",
+            image: "/images/services/engineer.webp",
             title: "Construction and Infrastructure ",
             description:
               " open-yard and covered storage hold building materials, machinery, and structural components.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             title: "Import and Export Operators ",
             description:
               "cross-docking and customs-compliant processing support fast ocean and air freight transit.",
@@ -367,7 +367,7 @@ OSS is a storage and logistics company based in Sharjah, and cargo movement to D
         description="Whether you need scheduled freight runs, on-demand dispatch, or full-load shipping cargo services in Dubai, OSS has the fleet and warehouse network to support it. Contact the OSS logistics team for a shipping schedule and quote."
         buttonText=" Contact OSS for a Cargo Service to Dubai Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

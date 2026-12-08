@@ -29,7 +29,7 @@ export default function ChillerStorageWarehouse() {
         subtitle="OSS operates a chiller storage warehouse for businesses that need temperature-controlled space for perishable and sensitive goods. Combined with the OSS logistics network, chilled storage connects directly to inbound receiving and outbound distribution, so businesses don't need to coordinate separate cold storage and transport providers for the same inventory."
         buttonText="Request a Chiller Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -75,7 +75,7 @@ export default function ChillerStorageWarehouse() {
         description="OSS addresses each of these directly:"
         features={[
           {
-            image: "/images/industries/cold-storage.png",
+            image: "/images/industries/cold-storage.webp",
             title: "Consistent Chilled Conditions",
             description:
               "Temperature is monitored and maintained across dedicated storage zones.",
@@ -93,7 +93,7 @@ export default function ChillerStorageWarehouse() {
               "Inventory management follows first-in, first-out handling to reduce spoilage risk.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Documented Compliance Standards",
             description:
               "Hygiene and handling protocols are built into daily facility operations.",
@@ -122,7 +122,7 @@ Every storage arrangement through OSS is structured around product type, require
               "Coordinators manage stock rotation, temperature checks, and dispatch scheduling.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway Connectivity",
             description:
               "Direct access to major transport corridors supports fast movement from storage to delivery.",
@@ -149,40 +149,40 @@ Every storage arrangement through OSS is structured around product type, require
         services={[
           {
             title: "Temperature-Controlled Warehousing",
-            image: "/images/services/controlled-temperature.jpg",
+            image: "/images/services/controlled-temperature.webp",
             alt: "Chiller Storage Warehouse by Open Yard Storage FZC",
             description:
               "Dedicated chiller storage designed for perishable products requiring stable, continuously monitored temperatures to help preserve quality, freshness, and product integrity.",
           },
           {
             title: "Stock Rotation and Inventory Management",
-            image: "/images/services/secure.jpg",
+            image: "/images/services/secure.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "FIFO inventory handling supports efficient stock rotation, helping reduce spoilage, manage shelf life, and maintain product availability.",
           },
           {
             title: "Receiving and Dispatch Coordination",
-            image: "/images/services/dispatch.jpg",
+            image: "/images/services/dispatch.webp",
             description:
               "Chiller storage and outbound dispatch are managed under one coordinated operation, simplifying product movement and reducing unnecessary handling.",
           },
           {
             title: "Full and Part Pallet Storage",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Flexible chilled storage options allow businesses to rent pallet positions or larger areas based on actual storage requirements.",
           },
           {
             title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            image: "/images/services/shipment-tracking.webp",
             description:
               "Digital inventory tracking provides real-time visibility into stock levels, storage status, and dispatch activity.",
           },
           {
             title: "Combined Chilled and Ambient Storage",
-            image: "/images/services/ocean-freight.png",
+            image: "/images/services/ocean-freight.webp",
             description:
               "Businesses can store temperature-sensitive and standard goods within the same logistics network, simplifying inventory management and distribution.",
           },
@@ -200,13 +200,13 @@ Every storage arrangement through OSS is structured around product type, require
               "Perishable stock stays within a controlled temperature range from receiving through dispatch.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
               "Temperature-sensitive components and materials are stored under monitored conditions.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
               "Chilled storage supports products that require consistent, documented temperature handling.",
@@ -362,7 +362,7 @@ Every storage arrangement through OSS is structured around product type, require
         description="Whether you need standalone chilled storage or a combined service that pairs cold storage with distribution, OSS has the infrastructure and experience to support it. Contact the OSS team for a storage plan and quote."
         buttonText="Contact OSS for a Chiller Storage Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

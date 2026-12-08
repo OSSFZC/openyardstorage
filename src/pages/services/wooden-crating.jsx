@@ -33,7 +33,7 @@ export default function WoodenCrating() {
         subtitle="Get a custom quote today for expertly-crafted, protective crating."
         buttonText="Contact Us for a Customized Solution!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function WoodenCrating() {
         services={[
           {
             title: "Custom Crating Design",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Tailored plans for unique requirements.",
           },
           {
             title: "Eco-Friendly Materials",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Sustainable crating for a greener tomorrow.",
           },
           {
             title: "On-Demand Services",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Quick response for urgent needs.",
           },
           {
             title: "Global Shipping Assistance",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Coordinating logistics worldwide.",
           },
           {
             title: "Repair & Maintenance",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Keeping crates in top condition.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function WoodenCrating() {
         title="Protect Your Valuables with Our Expert Crating Services"
         buttonText="Contact Us for a Customized Solution!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

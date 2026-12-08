@@ -33,8 +33,8 @@ export const projects = [
     name: "Weatherford Drilling International",
     slug: "weatherford-drilling-international",
   },
-  { name: "Marine Logistics Sharjah", slug: "marine-logistics-sharjah" },
-  { name: "Warehouse Storage Space", slug: "warehouse-storage-space" },
+  { name: "Apache", slug: "apache" },
+  { name: "Trinidad Drilling", slug: "trinidad-drilling" },
 ];
 
 export const locations = [

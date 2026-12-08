@@ -243,7 +243,7 @@
     },
     {
       "source": "/services/MarineLogisticsSharjah",
-      "destination": "https://www.openyardstorage.com/projects/marine-logistics-sharjah",
+      "destination": "https://www.openyardstorage.com/services/container-freight-logistics",
       "statusCode": 301
     },
     {
@@ -312,8 +312,13 @@
       "statusCode": 301
     },
     {
+      "source": "/:dir(service|services)/container-logistics-transport-sharjah{/}?",
+      "destination": "https://www.openyardstorage.com/services/container-freight-logistics",
+      "statusCode": 301
+    },
+    {
       "source": "/services/ContainerLogisticsTransportSharjah",
-      "destination": "https://www.openyardstorage.com/services/container-logistics-transport-sharjah",
+      "destination": "https://www.openyardstorage.com/services/container-freight-logistics",
       "statusCode": 301
     },
     {
@@ -442,7 +447,7 @@
       "destination": "https://openyardstorageleads.vercel.app/app/:path*"
     },
     {
-      "source": "/(.*)",
+      "source": "/blogs/:slug",
       "destination": "/app-shell.html"
     }
   ]

@@ -18,7 +18,7 @@ title:"Smart Inventory Management Services Built for Modern Supply Chains",
 subtitle:"Streamline, Track, and Optimize Your Inventory with OSS Logistics",
 buttonText:"Talk to Our Inventory Experts Now",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,32 +97,32 @@ title:"Comprehensive Inventory Management Services",
 services:[
 {
 title:"Inventory Receiving & Recording",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Accurate digital entry of stock at the point of receipt."
 },
 {
 title:"Stock Classification & Labeling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Organized labeling systems for clear identification."
 },
 {
 title:"Real-Time Inventory Tracking",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Continuous monitoring of stock movements and locations."
 },
 {
 title:"Inventory Audits & Reconciliation",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Periodic checks ensuring data accuracy and consistency."
 },
 {
 title:"Inbound & Outbound Control",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Managed dispatch and receipt documentation processes."
 },
 {
 title:"Customized Reporting & Dashboards",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Business-specific insights and operational analytics."
 }
 ]
@@ -207,7 +207,7 @@ cta:{
 title:"Take Control of Your Inventory Today",
 buttonText:"Talk to Our Inventory Experts Now",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

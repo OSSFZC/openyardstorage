@@ -28,7 +28,7 @@ export default function StorageSpaceDubai() {
         subtitle="OSS provides storage space for rent in Dubai with flexible leasing, secure facilities, and scalable solutions for trading, retail, manufacturing, e-commerce, and logistics businesses, supporting both short-term and long-term storage requirements."
         buttonText="Request a Storage Space Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
@@ -82,13 +82,13 @@ export default function StorageSpaceDubai() {
               "Rent only the amount of space your inventory requires.",
           },
           {
-            image: "/images/services/back-in-time.png",
+            image: "/images/services/back-in-time.webp",
             alt: "Short and long-term storage agreements icon",
             title: "Short and long-term agreements",
             description: "Suitable for changing business demands.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             alt: "Secure warehouse environment icon",
             title: "Secure warehouse environment",
             description:
@@ -125,7 +125,7 @@ export default function StorageSpaceDubai() {
               "Warehouse Management System (WMS) with barcode and RFID inventory tracking.",
           },
           {
-            image: "/images/services/24-7.png",
+            image: "/images/services/24-7.webp",
             alt: "Continuous security monitoring icon",
             title: "Continuous security",
             description:
@@ -139,7 +139,7 @@ export default function StorageSpaceDubai() {
               "Experienced warehouse professionals handling inventory safely and efficiently.",
           },
           {
-            image: "/images/services/pin.png",
+            image: "/images/services/pin.webp",
             alt: "Strategic Dubai location access icon",
             title: "Strategic Dubai access",
             description:
@@ -153,14 +153,14 @@ export default function StorageSpaceDubai() {
               "Flexible configurations for pallet storage, bulk goods, cartons, machinery, and commercial inventory.",
           },
           {
-            image: "/images/locations/money.png",
+            image: "/images/locations/money.webp",
             alt: "Cost-efficient storage icon",
             title: "Cost-efficient storage",
             description:
               "Every solution is designed to help businesses reduce storage costs while improving inventory visibility and operational efficiency.",
           },
           {
-            image: "/images/services/speed.png",
+            image: "/images/services/speed.webp",
             alt: "Scalable storage capacity icon",
             title: "Easily scalable capacity",
             description:
@@ -177,42 +177,42 @@ export default function StorageSpaceDubai() {
           {
             title: "General Warehouse Storage",
             alt: "General warehouse storage facility in Dubai",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description:
               "Secure storage space suitable for commercial inventory, trading stock, equipment, and packaged goods.",
           },
           {
             title: "Short-Term Storage",
             alt: "Short-term storage rental for seasonal business inventory",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             description:
               "Flexible rental periods for seasonal demand, temporary projects, promotions, or business expansion.",
           },
           {
             title: "Long-Term Warehouse Rental",
             alt: "Long-term warehouse rental storage facility",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description:
               "Reliable storage for businesses requiring permanent inventory management and distribution support.",
           },
           {
             title: "Inventory Management",
             alt: "Warehouse inventory management and tracking system",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description:
               "Warehouse Management System (WMS), barcode scanning, and inventory tracking improve stock accuracy and visibility.",
           },
           {
             title: "Pallet Storage",
             alt: "Pallet storage and warehouse racking system",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             description:
               "Cost-effective storage charged by pallet position for businesses with lower inventory volumes.",
           },
           {
             title: "Distribution Support",
             alt: "Distribution and shipment handling support image",
-            image: "/images/services/shipment-tracking.jpg",
+            image: "/images/services/shipment-tracking.webp",
             description:
               "Receiving, dispatch, loading, unloading, and inventory movement managed by experienced warehouse staff.",
           },
@@ -225,7 +225,7 @@ export default function StorageSpaceDubai() {
         description="OSS supports businesses across multiple industries with storage solutions tailored to operational requirements."
         features={[
           {
-            image: "/images/services/cooperation.png",
+            image: "/images/services/cooperation.webp",
             alt: "Trading company logistics and storage image",
             title: "Trading Companies",
             description:
@@ -239,7 +239,7 @@ export default function StorageSpaceDubai() {
               "Secure inventory storage supporting online order fulfilment and seasonal demand fluctuations.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             alt: "Manufacturing storage facility image",
             title: "Manufacturing Companies",
             description:
@@ -267,7 +267,7 @@ export default function StorageSpaceDubai() {
             {/* Image / Map */}
             <div className="relative">
               <img
-                src="/images/industries/dubai-network.jpg"
+                src="/images/industries/dubai-network.webp"
                 alt="OSS storage location and transport connectivity across Dubai"
                 className="w-full rounded-2xl"
               />
@@ -434,7 +434,7 @@ export default function StorageSpaceDubai() {
         description="Whether you need additional warehouse capacity for seasonal demand or a long-term logistics partner, OSS provides flexible storage spaces in Dubai that grow with your business. Contact our team today to discuss your storage requirements and receive a customised quotation."
         buttonText="Request Your Storage Space Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

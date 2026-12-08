@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { query } from '@/lib/db';
-import { leadFilters, pickFilters } from '@/lib/leads';
+import { leadFilters, pickFilters, isWhatsApp, WHATSAPP_COLOR, FORM_COLOR } from '@/lib/leads';
 import { Icon } from '@/lib/icons';
 import { fmtDate, fmtDateTime, fmtTime, initials } from '@/lib/time';
 import { withBase } from '@/lib/base';
@@ -22,7 +22,7 @@ export default async function LeadsPage({ searchParams }) {
   const pages = Math.max(1, Math.ceil(count / PER_PAGE));
   const page = Math.min(Math.max(1, parseInt(sp.page, 10) || 1), pages);
   const rows = await query(
-    `SELECT id, name, email, phone, company, message, received_at FROM leads WHERE ${where}
+    `SELECT id, name, email, phone, company, subject, message, received_at FROM leads WHERE ${where}
      ORDER BY received_at DESC LIMIT ${PER_PAGE} OFFSET ${(page - 1) * PER_PAGE}`, params);
 
   const qs = (over) => {
@@ -41,6 +41,11 @@ export default async function LeadsPage({ searchParams }) {
         </div>
         <label className="date"><span>From</span><input type="date" name="from" defaultValue={filters.from || ''} data-autosubmit /></label>
         <label className="date"><span>To</span><input type="date" name="to" defaultValue={filters.to || ''} data-autosubmit /></label>
+        <select name="type" defaultValue={filters.type || ''} data-autosubmit aria-label="Lead type">
+          <option value="">All lead types</option>
+          <option value="form">Website forms</option>
+          <option value="whatsapp">WhatsApp chats</option>
+        </select>
         <button className="btn" type="submit">Apply</button>
         {filtered && <Link className="btn btn-ghost" href="/leads">Clear</Link>}
       </form>
@@ -70,8 +75,8 @@ export default async function LeadsPage({ searchParams }) {
                   <tr key={l.id} data-lead={l.id}>
                     <td>
                       <div className="who">
-                        <span className="avatar sm" style={{ background: '#dc2626' }}>{initials(l.name || l.email)}</span>
-                        <div><b>{l.name || 'Unknown'}</b>{l.company && <small>{l.company}</small>}</div>
+                        <span className="avatar sm" style={{ background: isWhatsApp(l) ? WHATSAPP_COLOR : FORM_COLOR }}>{isWhatsApp(l) ? 'WA' : initials(l.name || l.email)}</span>
+                        <div><b>{l.name || 'Unknown'}</b>{isWhatsApp(l) ? <small>Via WhatsApp{l.company ? ` · ${l.company}` : ''}</small> : l.company && <small>{l.company}</small>}</div>
                       </div>
                     </td>
                     <td className="contact">

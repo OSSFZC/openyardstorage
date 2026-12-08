@@ -34,7 +34,7 @@ export default function SmallStorageWarehouse() {
         subtitle="OSS offers a small storage warehouse for rent to businesses that need compact, secure space without committing to a large industrial footprint. Ideal for startups, small trading firms, and businesses testing new inventory lines, OSS scales storage up as demand grows."
         buttonText="Request a Small Storage Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider 
@@ -85,13 +85,13 @@ export default function SmallStorageWarehouse() {
               "units are scaled to small inventory volumes instead of forcing a large minimum footprint.",
           },
           {
-            image: "/images/services/back-in-time.png",
+            image: "/images/services/back-in-time.webp",
             title: "Flexible rental terms",
             description:
               "short-term and month-to-month options suit early-stage and seasonal businesses.",
           },
           {
-            image: "/images/locations/money.png",
+            image: "/images/locations/money.webp",
             title: "	Lower overhead ",
             description: "businesses pay only for the space they actually use",
           },
@@ -118,19 +118,19 @@ Every small storage warehouse for rent through OSS is set up around actual inven
               "even small units benefit from digital inventory logging.",
           },
           {
-            image: "/images/services/24-7.png",
+            image: "/images/services/24-7.webp",
             title: "24/7 security ",
             description:
               "CCTV monitoring and access control apply to all storage sizes, not just large accounts.",
           },
           {
-            image: "/images/services/track.png",
+            image: "/images/services/track.webp",
             title: "Highway access ",
             description:
               "proximity to the E311 and E611 corridors supports fast distribution regardless of unit size.",
           },
           {
-            image: "/images/services/speed.png",
+            image: "/images/services/speed.webp",
             title: "Flexible upgrade path ",
             description:
               "businesses can move into larger space within the same OSS network without switching providers.",
@@ -152,21 +152,21 @@ Every small storage warehouse for rent through OSS is set up around actual inven
         services={[
           {
             title: "Compact Unit Storage",
-            image: "/images/services/compact-unit.jpg",
+            image: "/images/services/compact-unit.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Small storage warehouse for rent in sizes suited to startups, small trading firms, and low-volume inventory.",
           },
           {
             title: "Short-Term Rentals",
-            image: "/images/services/short-term.jpg",
+            image: "/images/services/short-term.webp",
             alt: "Storage Warehouse Dubai by Open Yard Storage FZC",
             description:
               "Month-to-month options for businesses testing new product lines or managing seasonal stock.",
           },
           {
             title: "Secure Small-Scale Warehousing",
-            image: "/images/services/secure.jpg",
+            image: "/images/services/secure.webp",
             alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Reinforced flooring, CCTV monitoring, and access control applied to smaller storage units.",
@@ -174,20 +174,20 @@ Every small storage warehouse for rent through OSS is set up around actual inven
           {
             title: "Inventory Tracking for Small Units",
             alt:"Shipping Cargo Services Dubai by Open Yard Storage FZC",
-            image: "/images/services/dispatch.jpg",
+            image: "/images/services/dispatch.webp",
             description:
               "WMS-based tracking so small businesses get the same visibility as larger accounts.",
           },
           {
             title: "Scalable Storage Path",
-            image: "/images/services/scalable.jpg",
+            image: "/images/services/scalable.webp",
             alt:"Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "A clear upgrade route from small storage to larger warehouse space as inventory grows.",
           },
           {
             title: "Pallet-Level Storage",
-            image: "/images/services/pallet.jpg",
+            image: "/images/services/pallet.webp",
             alt:"Small Storage Warehouse for Rent  by Open Yard Storage FZC",
             description:
               "Rent by pallet position for businesses that don't need a full unit.",
@@ -200,7 +200,7 @@ Every small storage warehouse for rent through OSS is set up around actual inven
         title="Small Storage Warehouse for Rent Across Five Business Types"
         features={[
           {
-            image: "/images/services/startup.png",
+            image: "/images/services/startup.webp",
             title: "Startups and New Businesses ",
             description:
               "low-commitment storage while inventory volume is still being established.",
@@ -218,7 +218,7 @@ Every small storage warehouse for rent through OSS is set up around actual inven
               "flexible short-term storage for smaller import-export volumes.",
           },
           {
-            image: "/images/services/offer.png",
+            image: "/images/services/offer.webp",
             title: "Service and Contracting Businesses ",
             description:
               "compact space for equipment and materials between job sites.",
@@ -369,7 +369,7 @@ Every small storage warehouse for rent through OSS is set up around actual inven
         description="Whether you need a small storage warehouse for rent short-term, or a scalable unit that grows with your business, OSS has the space and flexibility to support it. Contact the OSS team for a small storage layout and quote."
         buttonText="Contact OSS for a Small Storage Warehouse Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

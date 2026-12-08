@@ -25,7 +25,7 @@ export default function HamriyahPortSharjah() {
         subtitle="Unlock the Potential of Seamless Storage Today"
         buttonText="Get Consultation"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -69,19 +69,19 @@ export default function HamriyahPortSharjah() {
         description="Open Yard Storage redefines the conventional approach at Hamriyah Port Sharjah. Our state-of-the-art facilities offer unmatched security, accessibility, and cost-effectiveness."
         features={[
           {
-            image: "/icons/security.png",
+            image: "/images/industries/protection.webp",
             alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
             title: "Advanced Surveillance Systems",
             description: "Ensuring maximum security for stored goods.",
           },
           {
-            image: "/icons/custom.png",
+            image: "/icons/Regulatory-exper.png",
             alt: "International Shipping Forwarder by Open Yard Storage FZC",
             title: "Customizable Storage Options",
             description: "Flexible storage plans tailored to your needs.",
           },
           {
-            image: "/icons/location.png",
+            image: "/icons/map.png",
             alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
             title: "Strategic Location Proximity",
             description: "Prime location enabling faster logistics.",
@@ -102,31 +102,31 @@ export default function HamriyahPortSharjah() {
         services={[
           {
             title: "Comprehensive Storage Solutions",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             alt: "Freezone Storage Space in Sharjah by Open Yard Storage FZC",
             description: "Tailored to your unique logistical needs.",
           },
           {
             title: "Secure Warehouse Facilities",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             description: "Ensuring safety for your valuable goods.",
           },
           {
             title: "On-Demand Access",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             description: "Flexible access tailored to your schedule.",
           },
           {
             title: "Inventory Management",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             alt: "Storage & Logistics Company Sharjah by Open Yard Storage FZC",
             description: "Streamline operations with integrated solutions.",
           },
           {
             title: "Cost Optimization Services",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             alt: "Storage Space in Sharjah by Open Yard Storage FZC",
             description: "Enhance profitability by minimizing expenses.",
           },
@@ -235,7 +235,7 @@ export default function HamriyahPortSharjah() {
         title="Ready to Revolutionize Your Storage Experience?"
         buttonText="Contact Us for Tailored Solutions Today"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
     </>
   );

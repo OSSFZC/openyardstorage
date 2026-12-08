@@ -17,10 +17,12 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: FaFacebookF,
+      label: "OSS FZC on Facebook",
       link: "https://www.facebook.com/ossfzchamriyah/",
     },
     {
       icon: FaLinkedinIn,
+      label: "OSS FZC on LinkedIn",
       link: "https://www.linkedin.com/company/oss-fzc/",
     },
   ];
@@ -33,7 +35,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-6">
               <a href="/">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/logos/oss.png"
                   alt="Open Yard Storage LOGO for International Logistics and Transport"
                   className="h-16 cursor-pointer"
@@ -56,9 +58,10 @@ export default function Footer() {
                   <a
                     key={i}
                     href={item.link}
+                    aria-label={item.label}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 rounded-full bg-red-100 text-red-600
+                    className="w-10 h-10 rounded-full bg-red-100 text-red-700
                    flex items-center justify-center
                    hover:bg-red-600 hover:text-white transition"
                   >

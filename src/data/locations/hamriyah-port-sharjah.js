@@ -12,7 +12,7 @@ const hamriyahPortSharjah = {
       "OSS operates a storage and logistics facility positioned close to Hamriyah Port in Sharjah, giving businesses fast access to port-side cargo movement. OSS storage is 13 - 15 minute drive from Hamriyah Port, making it a practical base for import, export, and industrial storage operations tied to Hamriyah's shipping activity.",
     buttonText: "Request a Hamriyah Port Storage Consultation",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/locations/hamriyah.jpg",
+    backgroundImage: "/images/locations/hamriyah.webp",
   },
 
   trustedSlider: {
@@ -61,14 +61,14 @@ const hamriyahPortSharjah = {
 
     features: [
       {
-        image: "/images/locations/small-distance.png",
+        image: "/images/locations/small-distance.webp",
         title: "Short transfer distance",
         description:
           "OSS storage is 8km from Hamriyah Port, from the port, reducing cargo transfer time significantly.",
       },
       {
         title: "Lower transport costs",
-        image: "/images/locations/money.png",
+        image: "/images/locations/money.webp",
         description:
           "  the short drive between OSS and the port reduces fuel and labor spend per shipment.",
       },
@@ -120,7 +120,7 @@ const hamriyahPortSharjah = {
           "space scales with import and export volume tied to port activity.",
       },
       {
-        image: "/images/locations/radar.png",
+        image: "/images/locations/radar.webp",
         title: "End-to-end coordination",
         description:
           "inbound cargo from the port connects directly to OSS storage without added transfer points.",
@@ -135,41 +135,41 @@ const hamriyahPortSharjah = {
     services: [
       {
         title: "Port-Proximity Warehousing",
-        image: "/images/services/air-freight.png",
+        image: "/images/services/air-freight.webp",
         alt: "International Shipping Forwarder by Open Yard Storage FZC",
         description:
           "Storage positioned close to Hamriyah port in Sharjah for businesses needing fast transfer between vessel arrival and warehouse placement.",
       },
       {
         title: "Open Yard Storage",
-        image: "/images/locations/open-yard.jpg",
+        image: "/images/locations/open-yard.webp",
         alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
         description:
           "Outdoor storage for heavy equipment, pipes, and industrial materials tied to port and oil and gas operations.",
       },
       {
         title: "Cross-Docking Near the Port",
-        image: "/images/services/land-transportation.png",
+        image: "/images/services/land-transportation.webp",
         alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
         description:
           "Cargo moves from inbound port arrival directly to outbound delivery, reducing handling time.",
       },
       {
         title: "Container Handling and Cross Stuffing",
-        image: "/images/services/custom-brokerage.png",
+        image: "/images/services/custom-brokerage.webp",
         alt: "International Shipping Forwarder by Open Yard Storage FZC",
         description:
           " Support for container transfers and cargo consolidation close to Hamriyah Port operations.",
       },
       {
         title: "Warehouse-to-Port Coordination",
-        image: "/images/services/warehouse.png",
+        image: "/images/services/warehouse.webp",
         description:
           " Storage and transport are managed together, removing the need to coordinate separate providers for port-side logistics.",
       },
       {
         title: "Shipment Tracking",
-        image: "/images/services/shipment-tracking.jpg",
+        image: "/images/services/shipment-tracking.webp",
         alt: "Cargo Service to Dubai by Open Yard Storage FZC",
         description:
           "Digital tracking gives clients visibility into cargo status between OSS storage and Hamriyah Port.",
@@ -192,13 +192,13 @@ const hamriyahPortSharjah = {
       },
       {
         title: "Industrial Manufacturing",
-        image: "/images/locations/factory.png",
+        image: "/images/locations/factory.webp",
         description:
           " raw materials and machinery are staged close to port arrival points.",
       },
       {
         title: "FMCG and General Trading",
-        image: "/images/locations/small-distance.png",
+        image: "/images/locations/small-distance.webp",
         description:
           "short transfer distance supports faster inventory replenishment cycles.",
       },
@@ -210,7 +210,7 @@ const hamriyahPortSharjah = {
       },
       {
         title: "Import and Export Operators ",
-        image: "/images/services/world.png",
+        image: "/images/services/world.webp",
         description:
           "proximity to Hamriyah port in Sharjah shortens the transit chain for international cargo.",
       },
@@ -349,7 +349,7 @@ const hamriyahPortSharjah = {
       "Whether you need open yard storage, port-side warehousing, or full logistics coordination near Hamriyah port in Sharjah, OSS has the facility and location to support it. Contact the OSS logistics team for a storage layout and quote.",
     buttonText: "Contact OSS for a Hamriyah Port Storage Quote",
     buttonLink: "/contact-us",
-    backgroundImage: "/images/services/Explore-More.jpg",
+    backgroundImage: "/images/services/Explore-More.webp",
   },
 };
 

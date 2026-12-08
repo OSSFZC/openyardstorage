@@ -18,7 +18,7 @@ title:"Construction & Infrastructure Logistics That Keep Projects Moving",
 subtitle:"Plan Smarter Storage & Logistics – Request a Custom Solution",
 buttonText:"Request a Custom Solution",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 challenge:{
@@ -97,27 +97,27 @@ title:"Comprehensive Solutions for Construction & Infrastructure",
 services:[
 {
 title:"Open Yard Storage for Bulk Materials",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure, scalable outdoor storage for construction materials."
 },
 {
 title:"Project-Based Material Staging",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Phase-aligned logistics support for construction projects."
 },
 {
 title:"Heavy-Duty Handling & Movement",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Infrastructure built for cranes, forklifts, and flatbed trucks."
 },
 {
 title:"Inventory Visibility & Control",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Clear tracking and material accountability."
 },
 {
 title:"Flexible Short & Long-Term Storage",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Adaptable storage aligned with project timelines."
 }
 ]
@@ -198,7 +198,7 @@ cta:{
 title:"Build Faster with Smarter Logistics",
 buttonText:"Talk to OSS About Your Construction Project",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

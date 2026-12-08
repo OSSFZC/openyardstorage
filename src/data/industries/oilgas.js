@@ -18,7 +18,7 @@ title:"Oil & Gas Storage & Logistics Solutions",
 subtitle:"Secure handling and staging for equipment, materials, and infrastructure supporting energy operations.",
 buttonText:"Talk to Our Oil & Gas Logistics Experts",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 challenge:{
@@ -97,27 +97,27 @@ title:"Comprehensive Energy Logistics Support",
 services:[
 {
 title:"Industrial Equipment Storage",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure storage for oil & gas equipment and machinery."
 },
 {
 title:"Project Cargo Handling",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Handling of oversized and specialised energy cargo."
 },
 {
 title:"Material Staging & Dispatch",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Efficient staging for project deployment."
 },
 {
 title:"Inventory Visibility",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Clear tracking of materials and equipment."
 },
 {
 title:"Flexible Storage Infrastructure",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Adaptable storage supporting project timelines."
 }
 ]
@@ -198,7 +198,7 @@ cta:{
 title:"Strengthen Your Energy Logistics Infrastructure",
 buttonText:"Speak With Our Oil & Gas Logistics Specialists",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

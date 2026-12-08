@@ -18,7 +18,7 @@ title:"Specialised Chemical Storage & Logistics Solutions Built for Operational 
 subtitle:"Protect Your Chemical Supply Chain – Speak to Our Experts Today",
 buttonText:"Speak to Our Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,32 +97,32 @@ title:"Comprehensive Chemical Logistics Services",
 services:[
 {
 title:"Chemical-Grade Open Yard Storage",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure, structured storage for drums, containers, and bulk materials."
 },
 {
 title:"Hazardous Material Handling Support",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Process-driven handling aligned with safety protocols."
 },
 {
 title:"Inbound & Outbound Coordination",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Streamlined receiving and dispatch operations."
 },
 {
 title:"Segregation & Zoning Management",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Customised layouts based on chemical compatibility."
 },
 {
 title:"Project-Based Storage Solutions",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Long-term and short-term storage for shutdowns and expansions."
 },
 {
 title:"Inventory Control & Reporting",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Transparent tracking supporting audits and compliance reviews."
 }
 ]
@@ -207,7 +207,7 @@ cta:{
 title:"Looking for a Safer, Smarter Way to Manage Chemical Storage?",
 buttonText:"Talk to Our Chemical Logistics Specialists Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

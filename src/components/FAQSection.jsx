@@ -19,9 +19,9 @@ export default function FAQSection({ eyebrow, title, faqs = [] }) {
         )}
 
         {/* Title */}
-        <h5 className="text-3xl md:text-4xl font-semibold text-center mb-10">
+        <h2 className="text-3xl md:text-4xl font-semibold text-center mb-10">
           {title}
-        </h5>
+        </h2>
 
         {/* FAQ Items */}
         <div className="divide-y">
@@ -31,7 +31,10 @@ export default function FAQSection({ eyebrow, title, faqs = [] }) {
             return (
               <div key={index} className="py-4">
                 <button
+                  type="button"
                   onClick={() => toggleFAQ(index)}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${index}`}
                   className="w-full flex justify-between items-center text-left"
                 >
                   <span className="font-medium text-gray-900">
@@ -44,11 +47,15 @@ export default function FAQSection({ eyebrow, title, faqs = [] }) {
                   />
                 </button>
 
-                {isOpen && (
-                  <p className="mt-3 text-gray-600 leading-relaxed">
-                    {item.answer}
-                  </p>
-                )}
+                {/* Closed answers stay in the HTML (hidden) so search engines can read
+                    every answer that the FAQ schema lists. */}
+                <p
+                  id={`faq-answer-${index}`}
+                  hidden={!isOpen}
+                  className="mt-3 text-gray-600 leading-relaxed"
+                >
+                  {item.answer}
+                </p>
               </div>
             );
           })}

@@ -1,42 +1,20 @@
 import { useEffect, useState } from "react";
-import { client } from "../sanityClient";
+import { fetchAllPosts } from "../lib/posts";
 import { Link } from "react-router-dom";
 
 export default function News() {
-  const [blogs, setBlogs] = useState([]);
+  const [allBlogs, setAllBlogs] = useState(null); // null while loading
   const [currentPage, setCurrentPage] = useState(1);
-  const [totalBlogs, setTotalBlogs] = useState(0);
 
   const blogsPerPage = 6;
 
+  // All posts (Sanity + src/data/localPosts.js), newest first; paged here in the browser.
   useEffect(() => {
-    const start = (currentPage - 1) * blogsPerPage;
-    const end = start + blogsPerPage;
+    fetchAllPosts().then(setAllBlogs);
+  }, []);
 
-    // ✅ Fetch blogs + total count together
-    client
-      .fetch(`
-        {
-          "blogs": *[_type == "post"] | order(coalesce(publishedAt, _createdAt) desc) [${start}...${end}]{
-            _id,
-            title,
-            slug,
-            "publishedAt": coalesce(publishedAt, _createdAt),
-            mainImage{
-              asset->{url}
-            }
-          },
-          "total": count(*[_type == "post"])
-        }
-      `)
-      .then((data) => {
-        setBlogs(data.blogs);
-        setTotalBlogs(data.total);
-      })
-      .catch(console.error);
-  }, [currentPage]);
-
-  const totalPages = Math.ceil(totalBlogs / blogsPerPage);
+  const totalPages = Math.ceil((allBlogs?.length || 0) / blogsPerPage);
+  const blogs = (allBlogs || []).slice((currentPage - 1) * blogsPerPage, currentPage * blogsPerPage);
 
   return (
     <main>
@@ -53,7 +31,7 @@ export default function News() {
         <div className="max-w-[1200px] mx-auto px-6">
 
           {blogs.length === 0 ? (
-            <p className="text-center">No blogs found</p>
+            <p className="text-center">{allBlogs ? "No blogs found" : "Loading..."}</p>
           ) : (
             <>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -68,14 +46,14 @@ export default function News() {
                     >
                       <div className="rounded-xl overflow-hidden">
                         <img
-                          src={blog.mainImage?.asset?.url || "/images/default.jpg"}
+                          src={blog.mainImage?.asset?.url || "/images/services/Yard-for-Rent-in-Sharjah.webp"}
                           alt={blog.title}
                           className="h-[250px] w-full object-cover group-hover:scale-105 transition"
                         />
                       </div>
 
                       <div className="mt-4">
-                        <p className="text-xs text-gray-400">
+                        <p className="text-xs text-gray-600">
                           {date.toDateString()}
                         </p>
 

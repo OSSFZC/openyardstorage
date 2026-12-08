@@ -18,7 +18,7 @@ title:"Integrated Offshore Logistics Services Built for Mission-Critical Operati
 subtitle:"Strengthen Your Offshore Supply Chain – Speak to Our Experts Today",
 buttonText:"Speak to Our Experts Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,37 +97,37 @@ title:"Comprehensive Offshore Logistics Capabilities",
 services:[
 {
 title:"Onshore Receipt & Material Intake",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Verification, inspection, classification, and system-based inventory registration for offshore-bound materials."
 },
 {
 title:"Specialized Cargo Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Handling of heavy equipment, drilling tools, hazardous materials, and high-value offshore components."
 },
 {
 title:"Offshore Asset & Inventory Management",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Real-time tracking, asset monitoring, and reporting for offshore equipment and materials."
 },
 {
 title:"Warehousing & Staging",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Secure storage and structured staging for offshore campaigns and operational readiness."
 },
 {
 title:"Sea Transport Coordination",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Coordination with supply vessels, port documentation, load planning, and safe discharge supervision."
 },
 {
 title:"Air Transport Support",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Expedited air logistics for urgent offshore deliveries with aviation compliance."
 },
 {
 title:"Customs & Compliance Support",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Documentation management, hazardous declarations, and import/export compliance."
 }
 ]
@@ -212,7 +212,7 @@ cta:{
 title:"Looking for a Smarter Offshore Logistics Partner?",
 buttonText:"Connect with OSS Logistics for Offshore Logistics Excellence",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

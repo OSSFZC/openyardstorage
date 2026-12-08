@@ -33,7 +33,7 @@ export default function TemperatureControlledWarehouse() {
         subtitle="Ensure the Highest Quality Storage - Contact Us Today!"
         buttonText="Contact Us for Tailored Storage Solutions"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function TemperatureControlledWarehouse() {
         services={[
           {
             title: "Climate-Controlled Storage",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Precision control maximizes product durability.",
           },
           {
             title: "Customized Storage Solutions",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Adaptable to unique client specifications.",
           },
           {
             title: "Advanced Security",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "State-of-the-art systems protect your inventory.",
           },
           {
             title: "Inventory Management",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Simplifies tracking and logistics.",
           },
           {
             title: "Compliance Support Services",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Ensures adherence to industry standards.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function TemperatureControlledWarehouse() {
         title="Secure Your Inventory with Reliable Temperature Control Today"
         buttonText="Contact Us for Tailored Storage Solutions"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

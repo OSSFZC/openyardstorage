@@ -143,8 +143,14 @@ export function parseFields(json) {
 
 const isDay = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s);
 
-/** WHERE clause + params for search / date filters (used by list and export). */
-export function leadFilters({ q, from, to } = {}) {
+/** Subject the website gives taps on its WhatsApp button (api/whatsapp-lead.js). */
+export const WHATSAPP_SUBJECT = 'WhatsApp chat';
+export const isWhatsApp = (l) => l?.subject === WHATSAPP_SUBJECT;
+export const WHATSAPP_COLOR = '#16a34a';
+export const FORM_COLOR = '#dc2626';
+
+/** WHERE clause + params for search / date / type filters (used by list and export). */
+export function leadFilters({ q, from, to, type } = {}) {
   const where = ['1=1'];
   const p = [];
   const add = (v) => { p.push(v); return `$${p.length}`; };
@@ -155,11 +161,14 @@ export function leadFilters({ q, from, to } = {}) {
   }
   if (isDay(from)) where.push(`received_at >= (${add(from)}::date)::timestamp AT TIME ZONE ${add(TZ)}`);
   if (isDay(to)) where.push(`received_at < ((${add(to)}::date + 1))::timestamp AT TIME ZONE ${add(TZ)}`);
+  if (type === 'whatsapp') where.push(`subject = ${add(WHATSAPP_SUBJECT)}`);
+  if (type === 'form') where.push(`subject IS DISTINCT FROM ${add(WHATSAPP_SUBJECT)}`);
   return { where: where.join(' AND '), params: p };
 }
 
 export function pickFilters(sp) {
   const f = {};
-  for (const k of ['q', 'from', 'to']) if (typeof sp?.[k] === 'string' && sp[k] !== '') f[k] = sp[k];
+  for (const k of ['q', 'from', 'to', 'type']) if (typeof sp?.[k] === 'string' && sp[k] !== '') f[k] = sp[k];
+  if (f.type && !['whatsapp', 'form'].includes(f.type)) delete f.type;
   return f;
 }

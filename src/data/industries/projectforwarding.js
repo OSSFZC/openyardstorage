@@ -18,7 +18,7 @@ title:"Project Forwarding Solutions Engineered for Heavy, Complex, and Critical 
 subtitle:"Plan Your Next Project with Confidence – Speak to Our Experts",
 buttonText:"Speak to Our Experts",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,32 +97,32 @@ title:"Comprehensive Project Forwarding Services",
 services:[
 {
 title:"Shipment by All Modes",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Sea freight, air freight, road transport, and multimodal logistics for project cargo."
 },
 {
 title:"Heavy Lift & Abnormal Load Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Weight analysis, equipment selection, crane coordination, and regulatory compliance."
 },
 {
 title:"Full and Part Charter Solutions",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Vessel charters, part charters, and aircraft charters for urgent or specialized shipments."
 },
 {
 title:"Rig Mobilization & Demobilization",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Equipment sequencing, lifting coordination, customs support, and on-site assistance."
 },
 {
 title:"On-Site Delivery & Supervision",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Cargo discharge supervision, heavy lift oversight, and final site positioning."
 },
 {
 title:"Feasibility Studies & Route Planning",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Route surveys, infrastructure assessment, permit coordination, and risk mitigation."
 }
 ]
@@ -207,7 +207,7 @@ cta:{
 title:"Plan, Execute, and Deliver with Absolute Confidence",
 buttonText:"Discuss Your Project Forwarding Requirements Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

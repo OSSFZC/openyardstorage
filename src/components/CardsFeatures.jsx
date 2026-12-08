@@ -20,9 +20,9 @@ export default function CardsFeatures({
             </div>
           )}
 
-          <h3 className="text-3xl md:text-4xl font-bold text-gray-900">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
             {title}
-          </h3>
+          </h2>
 
           <p className="mt-6 text-gray-600 leading-8">{description}</p>
         </div>
@@ -36,7 +36,7 @@ export default function CardsFeatures({
             >
               {/* Icon */}
               <div className="w-16 h-16 rounded-full bg-[#F5F2EA] flex items-center justify-center group-hover:bg-[#C59D5F] transition-colors duration-300">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.alt || item.title}
                   className="w-8 h-8 object-contain"

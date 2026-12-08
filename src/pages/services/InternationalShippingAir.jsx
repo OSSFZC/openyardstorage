@@ -11,15 +11,18 @@ import CardsFeatures from "../../components/CardsFeatures";
 import LeftalignedCards from "../../components/LeftalignedCards";
 import FreeZoneFeatureSection from "../../components/FreeZoneFeatureSection";
 import {
-  FiDollarSign,
+  FiAlertTriangle,
   FiClock,
   FiFileText,
-  FiMessageSquare,
+  FiMaximize,
 } from "react-icons/fi";
 
 import useMeta from "../../hooks/useMeta";
 import { pageMeta } from "../../data/pageMeta";
 
+// Air-freight-only content (canonical fix: this page had generic freight text and
+// FAQs shared with the other freight pages). Keep its FAQs in step with
+// scripts/faqSchemas/servicePages.js.
 export default function InternationalShippingAir() {
   useMeta(pageMeta["/services/international-shipping-air"].title, pageMeta["/services/international-shipping-air"].description);
 
@@ -29,77 +32,75 @@ export default function InternationalShippingAir() {
       <InnerHero
         eyebrow="Fast. Reliable. Global."
         title="International Shipping Air Services from the UAE"
-        subtitle="OSS provides air freight in UAE with fast international cargo movement, connecting secure Sharjah warehousing to time-sensitive air shipments through one integrated logistics solution for efficient global distribution."
+        subtitle="OSS arranges air freight from the UAE through Dubai International (DXB), Al Maktoum International at Dubai World Central (DWC), Sharjah International (SHJ) and Abu Dhabi (AUH), from pickup at your warehouse to the air waybill, export clearance and airline handover."
         buttonText="Request an Air Freight Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/freight.jpeg"
-        backgroundImageAlt="International Shipping Forwarder by Open Yard Storage FZC"
+        backgroundImage="/images/services/freight.webp"
+        backgroundImageAlt="Air freight from the UAE by Open Yard Storage FZC"
       />
 
       <TrustedSlider
-        title="Used by Businesses Shipping Time-Sensitive Cargo"
-        description="Companies relying on OSS for urgent air cargo include export-focused trading firms, manufacturers with time-critical overseas orders, and import-export operators who need faster transit than sea freight can offer for select shipments."
+        title="Used by Businesses That Cannot Wait for a Vessel"
+        description="Exporters, oil and gas contractors and traders use OSS air freight for urgent spare parts, samples, documents, high-value goods and replacement components that must be at the destination in days rather than weeks."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
-        // subtitle="Frustrated with Unpredictable Shipping Delays?"
-        title="Why Time-Sensitive Cargo Needs a Dedicated Air Freight Partner in UAE"
-        description="Businesses without a coordinated approach to international shipping air commonly face four problems:"
-        // description2="Open Yard Storage offers a coherent solution to streamline and simplify air freight operations, ensuring smooth, efficient, and competitive logistics strategies."
+        title="What Slows Down Air Freight from the UAE"
+        description="Most air cargo delays happen on the ground, before the aircraft leaves. Four issues come up again and again:"
         rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
-            icon: FiDollarSign,
-            title: "Disconnected storage and air freight booking",
-            text: " Coordinating separate warehousing and airfreight providers adds delays before cargo even reaches the airport.",
-          },
-          {
-            icon: FiClock,
-            title: "Inconsistent transit scheduling",
-            text: "Ad hoc air bookings without a fixed partner lead to unpredictable departure and arrival windows.",
+            icon: FiMaximize,
+            title: "Unexpected chargeable weight",
+            text: "Airlines charge on actual or volumetric weight, whichever is higher. Large, light cartons often cost more than the quote based on gross weight.",
           },
           {
             icon: FiFileText,
-            title: "Complex customs and documentation",
-            text: "Air shipments require accurate export paperwork, and errors at the airport cause costly delays.",
+            title: "Air waybill and invoice mismatches",
+            text: "A wrong consignee, piece count or description on the air waybill can hold cargo at origin or at the destination airport.",
           },
           {
-            icon: FiMessageSquare,
-            title: "Limited visibility once cargo departs",
-            text: "Businesses lose track of shipment status once freight leaves UAE airspace.",
+            icon: FiAlertTriangle,
+            title: "Undeclared dangerous goods",
+            text: "Batteries, aerosols, paints and chemicals need dangerous goods paperwork and packing. Cargo found without it is offloaded.",
+          },
+          {
+            icon: FiClock,
+            title: "Missed airline cut-off times",
+            text: "Cargo that reaches the airline terminal after acceptance cut-off waits for the next available flight.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="End-to-End Air Cargo Solutions"
-        description="OSS addresses each of these directly:"
+        title="How OSS Keeps Air Shipments on Schedule"
+        description="Each of these is checked before the cargo leaves our warehouse:"
         features={[
           {
-            image: "/images/services/transportation.png",
-            title: "Combined Storage and Air Freight",
+            image: "/images/services/time-manager.webp",
+            title: "Chargeable Weight Checked Up Front",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "We measure each piece and quote on the chargeable weight, so the invoice matches the quote.",
+          },
+          {
+            image: "/images/services/offer.webp",
+            title: "Air Waybill Prepared from Your Documents",
+            description:
+              "The air waybill is cross-checked against the commercial invoice and packing list before booking.",
+          },
+          {
+            image: "/images/industries/protection.webp",
+            title: "Dangerous Goods Screened at Booking",
+            description:
+              "Cargo is reviewed for IATA dangerous goods classes, and safety data sheets are requested where needed.",
           },
           {
             image: "/icons/timely-Delivery.png",
-            title: "Reliable Transit Scheduling",
+            title: "Delivery to the Airline Before Cut-Off",
             description:
-              "Dedicated air coordination reduces the unpredictability of ad hoc bookings.",
-          },
-          {
-            image: "/images/services/offer.png",
-            title: "Documentation Support",
-            description:
-              "Export paperwork and customs requirements are managed as part of the shipping process.",
-          },
-          {
-            image: "/images/industries/product-testing.png",
-            title: "End-to-End Tracking",
-            description:
-              "Shipment status is visible from UAE departure through arrival at the destination airport.",
+              "Pickup and terminal delivery are timed to the flight's cargo acceptance window.",
           },
         ]}
       />
@@ -107,39 +108,41 @@ export default function InternationalShippingAir() {
       {/* SOLUTIONS */}
       <FeatureSection
         eyebrow="The OSS Difference"
-        title="Air Freight in UAE Built Around Speed and Storage Coordination"
-        subtitle="OSS operates a service that combines warehousing with air cargo dispatch, so time-sensitive shipments don't need to move between unrelated storage and air freight providers before dispatch. Inventory can move from an OSS warehouse straight into air freight in UAE without added transfer delays.Every air cargo contract through OSS is structured around cargo type, urgency, and destination, giving businesses a faster path from storage to airport dispatch than working with disconnected vendors. This matters most for businesses with recurring urgent shipments, where consistent handling and scheduling directly affect delivery reliability."
-        description="What businesses get from OSS's air freight and warehousing coordination"
+        title="Air Freight from the UAE, Booked Around Your Deadline"
+        subtitle="An air shipment is booked on a specific flight, so every step before departure has a deadline. OSS collects the cargo or releases it from our Sharjah warehouse, checks dimensions and packing, prepares the air waybill and export declaration, and delivers to the airline terminal in time for acceptance.
+
+For urgent cargo we compare direct flights with consolidation through a forwarder's master air waybill: direct or back-to-back bookings are faster, while consolidated cargo usually costs less per kilo. We recommend the airport and routing that suit the destination, the cargo size and your delivery date."
+        description="What is included in an OSS air freight shipment"
         features={[
           {
-            image: "/images/services/tracking.png",
-            title: "Barcode and RFID Tracking",
-            description:
-              "Shipment status is logged at each handling point, from warehouse dispatch through airport handover.",
-          },
-          {
             image: "/images/services/logistic.png",
-            title: "Trained Freight Coordinators",
+            title: "Pickup Anywhere in the UAE",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for time-sensitive shipments.",
-          },
-          {
-            image: "/images/services/track.png",
-            title: "Highway and Airport Connectivity",
-            description:
-              "Direct access to major transport corridors supports fast transfer from storage to departure points.",
+              "Collection from your site, supplier or free zone, or release from OSS storage in Hamriyah.",
           },
           {
             image: "/images/industries/boxes.png",
-            title: "Flexible Shipment Sizes",
+            title: "Air-Worthy Packing and Labelling",
             description:
-              "Small parcels and full pallet-level air cargo are both supported.",
+              "Cargo is packed, palletised and labelled to airline requirements before it reaches the terminal.",
           },
           {
-            image: "/images/services/transportation.png",
-            title: "Consolidated Warehousing and Dispatch",
+            image: "/images/services/track.webp",
+            title: "Choice of UAE Airports",
             description:
-              "Storage and air freight are managed under a single contract.",
+              "Shipments depart from DXB, DWC, SHJ or AUH, depending on the destination and flight options.",
+          },
+          {
+            image: "/images/services/tracking.png",
+            title: "Flight and Air Waybill Tracking",
+            description:
+              "You receive the air waybill number and flight details, with updates until arrival.",
+          },
+          {
+            image: "/images/services/transportation.webp",
+            title: "Destination Clearance and Delivery",
+            description:
+              "Delivery from the destination airport can be arranged through our partner network.",
           },
         ]}
       />
@@ -150,103 +153,102 @@ export default function InternationalShippingAir() {
         title="Air Cargo Offerings"
         services={[
           {
-            title: "Time-Sensitive Air Freight Dispatch",
-            image: "/images/services/air-freight.png",
-            alt: "International Shipping Forwarder by Open Yard Storage FZC",
+            title: "Urgent and Next-Flight-Out Air Freight",
+            image: "/images/services/air-freight.webp",
+            alt: "Urgent air freight from the UAE by Open Yard Storage FZC",
             description:
-              "Urgent air freight in UAE for shipments where transit speed matters more than cost.",
+              "For critical spares and aircraft-on-ground style emergencies, cargo is booked on the first available flight.",
           },
           {
-            title: "Export Documentation and Customs Support",
-            image: "/images/services/custom-brokerage.png",
-            alt: "International Shipping Forwarder by Open Yard Storage FZC",
+            title: "Consolidated Air Cargo",
+            image: "/images/locations/planes-runway.webp",
+            alt: "Consolidated air cargo from UAE airports by Open Yard Storage FZC",
             description:
-              "Paperwork and clearance handling built into the shipping process to reduce delays at the destination airport.",
+              "Smaller shipments travel under a forwarder's master air waybill for a lower rate per kilo.",
           },
           {
-            title: "Warehouse-to-Airport Coordination",
-            image: "/images/services/warehouse.png",
-            alt: "Air Freight in UAE by Open Yard Storage FZC",
+            title: "Dangerous Goods by Air",
+            image: "/images/services/cargo-lashing-securing.webp",
+            alt: "Dangerous goods air freight from the UAE by Open Yard Storage FZC",
             description:
-              "Storage and outbound air freight are managed together, removing the need to coordinate separate providers.",
+              "Batteries, chemicals and other regulated cargo, when classified, packed and declared under the IATA Dangerous Goods Regulations.",
           },
           {
-            title: "Full and Part Shipment Options",
-            image: "/images/services/logistics.jpg",
-            alt: "International Shipping Forwarder by Open Yard Storage FZC",
+            title: "Air Waybill and Export Documentation",
+            image: "/images/services/custom-brokerage.webp",
+            alt: "Air waybill and export documentation by Open Yard Storage FZC",
             description:
-              "Flexible air cargo capacity so businesses only pay for the space their shipment requires.",
+              "Air waybill, export declaration, certificate of origin and any permits your goods need.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
-            alt: "Cargo Service to Dubai by Open Yard Storage FZC",
+            title: "Warehouse-to-Airport Dispatch",
+            image: "/images/services/warehouse.webp",
+            alt: "Warehouse to airport air freight dispatch by Open Yard Storage FZC",
             description:
-              "Digital tracking gives exporters visibility into cargo status from dispatch through international arrival.",
+              "Stock held in OSS storage in Hamriyah Free Zone is picked, packed and trucked to the airline terminal.",
           },
           {
-            title: "Combined Sea and Air Coordination",
-            image: "/images/services/ocean-freight.png",
-            alt: "Ship Management Companies in Sharjah by Open Yard Storage FZC",
+            title: "Sea-Air Combinations",
+            image: "/images/services/ocean-freight.webp",
+            alt: "Sea-air freight combinations by Open Yard Storage FZC",
             description:
-              "Businesses can pair air freight for urgent shipments with sea freight for larger, less time-sensitive cargo under the same provider.",
+              "Part of an order flies for speed while the bulk moves by sea, so you pay airfreight only on what is urgent.",
           },
         ]}
       />
 
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry"
-        title="Air Cargo Support Across Five Business Sectors"
+        eyebrow="Air Cargo by Industry"
+        title="What Businesses Send by Air from the UAE"
         features={[
           {
-            image: "/images/services/warehouseicon.png",
-            title: "General Trading and Export",
+            image: "/images/locations/oil.png",
+            title: "Oil and Gas",
             description:
-              "Time-sensitive commodity shipments move faster with dedicated air dispatch.",
+              "Replacement parts and tools for rigs and plants where downtime costs more than airfreight.",
           },
           {
-            image: "/images/locations/factory.png",
-            title: "Industrial Manufacturing",
+            image: "/images/locations/factory.webp",
+            title: "Industrial and Marine",
             description:
-              "Urgent spare parts and components move on expedited air freight schedules.",
+              "Machinery components and ship spares that must reach a site or vessel on a fixed date.",
           },
           {
-            image: "/images/industries/protection.png",
-            title: "Healthcare and Pharmaceutical",
+            image: "/images/industries/protection.webp",
+            title: "Healthcare",
             description:
-              "Time-critical shipments benefit from faster transit than sea freight allows.",
+              "Medical equipment and supplies that need short transit times and careful handling.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Fast replenishment during peak sales periods relies on quick air dispatch.",
+              "Fast-moving, high-value stock flown in or out to meet launches and peak seasons.",
           },
           {
-            image: "/images/locations/oil.png",
-            title: "Oil and Gas Support",
+            image: "/images/services/warehouseicon.png",
+            title: "Trading and Re-Export",
             description:
-              "Urgent equipment and parts move quickly to support active project timelines.",
+              "Goods held in UAE free zones and re-exported by air to customers across the GCC, Africa and Asia.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
-        eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Air Freight"
-        description="Businesses shipping urgent international cargo need customs processing that moves as fast as their freight. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving air cargo clients duty-efficient handling built directly into the shipping process rather than managed as a separate step."
+        eyebrow="Free Zone Storage"
+        title="Fly Directly from Free Zone Stock"
+        description="Goods stored at OSS in Hamriyah Free Zone can be prepared for air export without leaving the free zone first. Our team picks and packs the order, prepares the export paperwork, and trucks the cargo to Sharjah International, Dubai or Abu Dhabi airport for the booked flight, which suits re-export orders and stock held for regional customers."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Achievement Stats Section"
+        title="Air Freight Backed by UAE Storage and Logistics"
         stats={[
           {
-            value: 260000,
-            suffix: "+",
-            unit: "sq ft",
-            label: "Total Managed Footprint",
-            description: "Square feet of storage capacity.",
+            value: 4,
+            unit: "Airports",
+            label: "UAE Departure Points",
+            description: "DXB, DWC, SHJ and AUH, chosen per shipment.",
           },
           {
             value: 140,
@@ -256,11 +258,11 @@ export default function InternationalShippingAir() {
             description: "Active manufacturing, trading, and export clients.",
           },
           {
-            value: 12000,
+            value: 260000,
             suffix: "+",
-            unit: "Pallets",
-            label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            unit: "sq ft",
+            label: "Storage Before Dispatch",
+            description: "Warehouse and open yard space in Hamriyah Free Zone.",
           },
           {
             value: 24,
@@ -269,11 +271,11 @@ export default function InternationalShippingAir() {
             description: "Video surveillance with automated fire suppression.",
           },
           {
-            value: 1,
-            unit: "Network",
-            label: "Route Coverage",
-            description:
-              "Air freight lanes connecting the UAE to regional and global destinations.",
+            value: 12000,
+            suffix: "+",
+            unit: "Pallets",
+            label: "Monthly Throughput",
+            description: "Processed and dispatched monthly.",
           },
         ]}
       />
@@ -283,16 +285,15 @@ export default function InternationalShippingAir() {
         items={[
           {
             title: "About Us",
-            subtitle:
-              "Air Freight Experience Built Around Speed and Reliability",
+            subtitle: "Air Freight Alongside Storage in Sharjah",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, developing air cargo capabilities alongside its wider warehousing and sea freight services. Fast documentation turnaround, warehouse-to-airport coordination, and destination-specific handling are built into how OSS structures every urgent shipment. \n\n Clients using OSS for international shipping air get dedicated account management, flexible scheduling, and a logistics team experienced in coordinating time-sensitive shipments across multiple destination countries.",
+              "OSS has worked in UAE logistics since 2006. Because we also run warehouse and open yard storage in Hamriyah Free Zone, air shipments can be prepared from stock already in our care, with no extra handover before the airport. \n\n Air freight clients get one coordinator who books the flight, prepares the air waybill and sends updates until the cargo arrives.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Time-Sensitive Air Shipments",
+            subtitle: "Coordinators Who Work to Flight Cut-Offs",
             description:
-              "OSS air cargo operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling for urgent shipments moving through UAE airports.",
+              "Our air freight team measures and checks cargo, screens it for dangerous goods, prepares the air waybill and export documents, and plans pickup so the cargo reaches the airline terminal before acceptance closes.",
           },
         ]}
       />
@@ -300,74 +301,68 @@ export default function InternationalShippingAir() {
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Air Cargo and International Shipping"
+        title="Common Questions About Air Freight from the UAE"
         faqs={[
           {
-            question: "Does OSS offer urgent air cargo dispatch in the UAE?",
+            question: "Which UAE airports does OSS ship air freight from?",
             answer:
-              "Yes. OSS coordinates time-sensitive air dispatch alongside its wider warehousing and sea freight services, giving businesses a faster option when transit speed matters most.",
+              "We book cargo from Dubai International (DXB), Al Maktoum International at Dubai World Central (DWC), Sharjah International (SHJ) and Abu Dhabi (AUH). The airport is chosen by destination, flight options and cargo size.",
           },
           {
-            question:
-              "What documentation support is included in the air shipping process?",
+            question: "How is the cost of air freight calculated?",
             answer:
-              "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at the destination airport.",
+              "Airlines charge on chargeable weight: the higher of the actual gross weight and the volumetric weight. Volumetric weight is usually length x width x height in centimetres divided by 6,000. We measure each piece so the quote reflects the real chargeable weight.",
           },
           {
-            question:
-              "Can businesses combine air freight with sea freight for the same shipment plan?",
+            question: "What is an air waybill?",
             answer:
-              "Yes. Urgent portions of a shipment can move by air while larger, less time-sensitive cargo moves by sea, under the same provider.",
+              "The air waybill (AWB) is the transport document for air cargo. It names the shipper and consignee, lists the pieces and weight, and carries the number used to track the shipment. Consolidated cargo travels on a master air waybill with a house air waybill for each shipper.",
           },
           {
-            question: "Does OSS combine warehousing with air freight dispatch?",
+            question: "What documents do I need to ship cargo by air from the UAE?",
             answer:
-              "Yes. Storage and air freight are managed under a single contract, removing the need to coordinate separate storage and air freight providers.",
+              "Usually a commercial invoice, a packing list and the air waybill, plus an export declaration. Some goods also need a certificate of origin, permits, or a dangerous goods declaration and safety data sheet.",
           },
           {
-            question:
-              "What cargo types can be shipped through OSS's air cargo service?",
+            question: "Can you ship dangerous goods such as lithium batteries by air?",
             answer:
-              "OSS ships general trading commodities, industrial components, and palletized commercial goods by air. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+              "Many dangerous goods can fly when they are correctly classified, packed, labelled and declared under the IATA Dangerous Goods Regulations. Some items are restricted or cargo-aircraft only. Tell us at booking and send the safety data sheet so we can confirm whether and how the cargo can travel.",
           },
           {
-            question: "How is cargo tracked once it departs by air?",
+            question: "How long does air freight from the UAE take?",
             answer:
-              "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination airport.",
+              "Most air shipments arrive within a few days, depending on the route, direct or connecting flights, and destination customs. We confirm the flight schedule and expected arrival when we book.",
           },
           {
-            question: "What are the contract terms for air cargo clients?",
+            question: "What is the difference between direct and consolidated air freight?",
             answer:
-              "OSS offers monthly short-term agreements for occasional urgent shipments and multi-year contracts for businesses with recurring air freight needs.",
+              "A direct or back-to-back booking flies your cargo on its own air waybill, which is fastest. Consolidated cargo is grouped with other shipments under a master air waybill, which usually costs less per kilo but can add a day or two.",
           },
           {
-            question:
-              "Does OSS support free zone coordination for air-shipped exports?",
+            question: "Can goods stored in Hamriyah Free Zone be flown out directly?",
             answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the air shipping process.",
+              "Yes. Stock held at OSS in Hamriyah Free Zone can be picked, packed and documented for air export, then trucked to the airport for the booked flight.",
           },
           {
-            question:
-              "Can air cargo capacity scale for businesses with seasonal urgent demand?",
+            question: "What is the latest time cargo can reach the airport?",
             answer:
-              "Yes. Capacity adjusts to shipment volume, supporting exporters through both steady and high-demand periods for international shipping air needs.",
+              "Each airline sets a cargo acceptance cut-off before departure, which varies by flight and cargo type. We give you the pickup time needed to meet it when the flight is booked.",
           },
           {
-            question:
-              "What operational standards does OSS follow for air freight and international shipping?",
+            question: "When should I choose air freight instead of sea freight?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility checks.",
+              "Choose air when time matters more than freight cost: urgent spares, high-value or perishable goods, and small shipments. For heavy or bulky cargo without a tight deadline, sea freight or a sea-air combination is usually more economical.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Urgent Cargo with a Coordinated Air Freight Partner"
-        description="Whether you need standalone air freight in UAE or a combined service that pairs warehousing with air dispatch, OSS has the infrastructure and experience to support it. Contact the OSS team for a shipping schedule and quote."
+        title="Need Cargo on the Next Flight Out of the UAE?"
+        description="Send us the pieces, dimensions, weight and destination. We will confirm the chargeable weight, the best UAE airport and flight, and the documents needed, then arrange pickup."
         buttonText="Contact OSS for an Air Freight Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
         backgroundImageAlt="Storage Space in Sharjah by Open Yard Storage FZC"
       />
     </>

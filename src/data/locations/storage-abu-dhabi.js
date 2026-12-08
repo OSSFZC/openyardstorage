@@ -96,27 +96,27 @@ title:"Comprehensive Storage Services in Abu Dhabi",
 services: [
 {
 title: "Open Yard Storage",
-image: "/images/services/air-freight.png",
+image: "/images/services/air-freight.webp",
 description: "Large outdoor storage spaces designed for oversized cargo, heavy equipment, and industrial inventory."
 },
 {
 title: "Equipment Storage",
-image: "/images/services/ocean-freight.png",
+image: "/images/services/ocean-freight.webp",
 description: "Safe storage for machinery, vehicles, and construction equipment between project phases."
 },
 {
 title: "Container Storage",
-image: "/images/services/land-transportation.png",
+image: "/images/services/land-transportation.webp",
 description: "Secure storage solutions for shipping containers and cargo units."
 },
 {
 title: "Cargo Handling",
-image: "/images/services/custom-brokerage.png",
+image: "/images/services/custom-brokerage.webp",
 description: "Professional loading, unloading, and cargo movement within the yard."
 },
 {
 title: "Project Logistics Storage",
-image: "/images/services/warehouse.png",
+image: "/images/services/warehouse.webp",
 description: "Scalable storage solutions for infrastructure and industrial project requirements."
 }
 ]
@@ -201,7 +201,7 @@ cta:{
 title:"Looking for a Reliable Storage Facility in Abu Dhabi?",
 buttonText:"Contact OSS Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

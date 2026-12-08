@@ -16,7 +16,7 @@ const Founder = () => {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/images/founder-bg.jpg')", // replace image
+            backgroundImage: "url('/images/founder-bg.webp')", // replace image
           }}
         ></div>
 
@@ -68,7 +68,7 @@ const Founder = () => {
       {/* Big Image (Full Height) */}
       <div className="col-span-1 row-span-2 overflow-hidden rounded-md">
         <img
-          src="/images/fimg.jpg"
+          src="/images/fimg.webp"
           alt=""
           className="w-full h-full object-cover"
         />
@@ -77,7 +77,7 @@ const Founder = () => {
       {/* Top Small Image */}
       <div className="overflow-hidden rounded-md">
         <img
-          src="/images/fimg2.jpg"
+          src="/images/fimg2.webp"
           alt=""
           className="w-full h-full object-cover"
         />
@@ -86,7 +86,7 @@ const Founder = () => {
       {/* Bottom Small Image */}
       <div className="overflow-hidden rounded-md">
         <img
-          src="/images/f3.jpg"
+          src="/images/f3.webp"
           alt=""
           className="w-full h-full object-cover"
         />
@@ -99,7 +99,7 @@ const Founder = () => {
 
       {/* Small heading */}
       <div className="flex items-center gap-4 mb-4">
-        <span className="text-sm tracking-widest text-gray-400 uppercase">
+        <span className="text-sm tracking-widest text-gray-600 uppercase">
           Our History
         </span>
         <span className="h-[1px] w-16 bg-gray-300"></span>
@@ -146,7 +146,7 @@ const Founder = () => {
         {/* Top label with lines */}
         <div className="flex items-center justify-center gap-6 mb-8">
           <span className="h-[1px] w-12 bg-gray-300"></span>
-          <span className="text-sm tracking-widest text-gray-400 uppercase">
+          <span className="text-sm tracking-widest text-gray-600 uppercase">
             Our Core Belief
           </span>
           <span className="h-[1px] w-12 bg-gray-300"></span>
@@ -182,7 +182,7 @@ const Founder = () => {
         {/* LEFT – IMAGE */}
         <div className="overflow-hidden rounded-md">
           <img
-            src="/images/industrial-partner.jpg" // replace with your image
+            src="/images/industrial-partner.webp" // replace with your image
             alt="Industrial logistics"
             className="w-full h-full object-cover"
           />
@@ -192,7 +192,7 @@ const Founder = () => {
         <div>
           {/* Small label */}
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-sm tracking-widest text-gray-400 uppercase">
+            <span className="text-sm tracking-widest text-gray-600 uppercase">
               A Vision for the Future
             </span>
             <span className="h-[1px] w-16 bg-gray-300"></span>

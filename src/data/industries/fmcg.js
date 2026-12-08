@@ -18,7 +18,7 @@ title:"Reliable FMCG Logistics Solutions That Keep Products Moving Without Compr
 subtitle:"Power Your FMCG Supply Chain – Get a Custom Storage & Logistics Plan",
 buttonText:"Get a Custom Storage & Logistics Plan",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,27 +97,27 @@ title:"End-to-End FMCG Logistics Capabilities",
 services:[
 {
 title:"Open Yard & Flexible Storage",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Scalable space for fast-moving FMCG inventory."
 },
 {
 title:"High-Volume Cargo Handling",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Efficient loading and unloading for frequent movement."
 },
 {
 title:"Container & Pallet Management",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Optimised stacking and access for rapid turnover."
 },
 {
 title:"Short-Term & Long-Term Storage",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Adaptable solutions aligned with demand cycles."
 },
 {
 title:"Logistics Coordination Support",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Smooth integration with transport and distribution partners."
 }
 ]
@@ -202,7 +202,7 @@ cta:{
 title:"Ready to Strengthen Your FMCG Supply Chain?",
 buttonText:"Talk to OSS About FMCG Logistics Solutions Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

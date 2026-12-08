@@ -18,7 +18,7 @@ title:"Heavy Equipment Rental Services Built for Performance, Reliability, and S
 subtitle:"Rent the Right Equipment, Right When You Need It – Request a Quote Today",
 buttonText:"Request a Quote Today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 
@@ -97,17 +97,17 @@ title:"Comprehensive Heavy Equipment Rental Services",
 services:[
 {
 title:"Construction Equipment Rental",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Excavators, backhoes, loaders, bulldozers, rollers, compactors, and concrete handling equipment."
 },
 {
 title:"Material Handling Equipment",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Forklifts, reach trucks, stackers, telehandlers, and specialized lifting solutions."
 },
 {
 title:"Logistics & Yard Equipment",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Yard support machinery, trailers, generators, compressors, and customized industrial equipment."
 }
 ]
@@ -192,7 +192,7 @@ cta:{
 title:"Ready to Power Your Project with the Right Equipment?",
 buttonText:"Contact OSS Logistics for Reliable Heavy Equipment Rental Solutions",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

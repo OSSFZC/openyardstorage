@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense } from "react";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import CanonicalTag from "./components/CanonicalTag";
 import WhatsAppButton from "./components/WhatsAppButton";
 import TawkChat from "./components/TawkChat";
@@ -6,72 +7,83 @@ import TawkChat from "./components/TawkChat";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-import HomePage from "./pages/home/page";
-import OurStory from "./pages/about/OurStory";
-import Founder from "./pages/about/Founder";
-import VisionMission from "./pages/about/VisionMission";
-import Inspiration from "./pages/about/Inspiration";
-import YardForRentInSharjah from "./pages/services/yard-for-rent-sharjah";
-import ContactUs from "./pages/contact-us/Contact-us";
+const HomePage = lazy(() => import("./pages/home/page"));
+const OurStory = lazy(() => import("./pages/about/OurStory"));
+const Founder = lazy(() => import("./pages/about/Founder"));
+const VisionMission = lazy(() => import("./pages/about/VisionMission"));
+const Inspiration = lazy(() => import("./pages/about/Inspiration"));
+const YardForRentInSharjah = lazy(() => import("./pages/services/yard-for-rent-sharjah"));
+const ContactUs = lazy(() => import("./pages/contact-us/Contact-us"));
 
-import WeatherfordDrillingInternational from "./pages/projects/weatherford-drilling-International";
-import Apache from "./pages/projects/apache";
-import TrinidadDrilling from "./pages/projects/trinidad-drilling";
+const WeatherfordDrillingInternational = lazy(() => import("./pages/projects/weatherford-drilling-International"));
+const Apache = lazy(() => import("./pages/projects/apache"));
+const TrinidadDrilling = lazy(() => import("./pages/projects/trinidad-drilling"));
 
-import WoodenCrating from "./pages/services/wooden-crating";
-import TemperatureControlledWarehouse from "./pages/services/temperature-controlled-warehouse";
-import StorageWarehouseForRent from "./pages/services/storage-warehouse-for-rent";
-import ShipSpareClearance from "./pages/services/ship-spare-clearance";
-import MedicalEquipmentHealthcareStorage from "./pages/services/MedicalEquipmentHealthcareStorage";
-import LogisticsTransportSharjah from "./pages/services/LogisticsTransportSharjah";
-import InventoryManagementSolutions from "./pages/services/InventoryManagementSolutions";
-import InternationalTruckShipping from "./pages/services/InternationalTruckShipping";
-import HealthCareStorageSolutions from "./pages/services/HealthCareStorageSolutions";
-import FreightShippingService from "./pages/services/FreightShippingService";
-import ContainerCrossStuffing from "./pages/services/ContainerCrossStuffing";
-import BreakBulkCargoClearance from "./pages/services/BreakBulkCargoClearance";
-import LashingRepackingServices from "./pages/services/LashingRepackingServices";
-import ShippingLogisticManagement from "./pages/services/ShippingLogisticManagement";
-import SmallStorageWarehouse from "./pages/services/SmallStorageWarehouse";
-import HamriyahWarehouse from "./pages/services/HamriyahWarehouse";
-import StorageSpaceSharjah from "./pages/services/StorageSpaceSharjah";
-import StorageWarehouseDubai from "./pages/services/StorageWarehouseDubai";
-import StorageSpaceDubai from "./pages/services/StorageSpaceDubai";
-import StorageFacilityAbuDhabi from "./pages/services/StorageFacilityAbuDhabi";
-import ChillerStorageWarehouse from "./pages/services/ChillerStorageWarehouse";
-import FreightLogisticsTrucking from "./pages/services/FreightLogisticsTrucking";
-import ForwardingFreightCompanies from "./pages/services/ForwardingFreightCompanies";
-import InternationalShippingForwarder from "./pages/services/InternationalShippingForwarder";
-import FreightForwardingCompaniesSharjah from "./pages/services/FreightForwardingCompaniesSharjah";
-import CargoServiceDubai from "./pages/services/CargoServiceDubai";
-import LogisticTruckCompanySharjah from "./pages/services/LogisticTruckCompanySharjah";
-import ContainerFreightLogistics from "./pages/services/ContainerFreightLogistics";
-import ContainerLogisticsTransportSharjah from "./pages/services/ContainerLogisticsTransportSharjah";
-import FreightLogisticsServices from "./pages/services/FreightLogisticsServices";
-import FreightForwardingManagement from "./pages/services/FreightForwardingManagement";
-import CustomsClearanceServices from "./pages/services/CustomsClearanceServices";
-import HamriyahPortSharjah from "./pages/services/HamriyahPortSharjah";
-import InternationalShippingAir from "./pages/services/InternationalShippingAir";
-import ShippingCompaniesSharjah from "./pages/services/ShippingCompaniesSharjah";
-import TransportLogisticSharjah from "./pages/services/TransportLogisticSharjah";
-import WarehouseStorageSpace from "./pages/services/WarehouseStorageSpace";
-import IndustryPage from "./pages/industries-we-serve/IndustryPage";
-import LocationPage from "./pages/locations/LocationPage";
-import ServicesPage from "./pages/services";
-import BlogDetail from "./pages/BlogDetail";
-import News from "./pages/News";
-import Terms from "./pages/Terms";
-import OpenYardStorage from "./pages/home/openyardstorangefacility";
+const WoodenCrating = lazy(() => import("./pages/services/wooden-crating"));
+const TemperatureControlledWarehouse = lazy(() => import("./pages/services/temperature-controlled-warehouse"));
+const StorageWarehouseForRent = lazy(() => import("./pages/services/storage-warehouse-for-rent"));
+const ShipSpareClearance = lazy(() => import("./pages/services/ship-spare-clearance"));
+const MedicalEquipmentHealthcareStorage = lazy(() => import("./pages/services/MedicalEquipmentHealthcareStorage"));
+const LogisticsTransportSharjah = lazy(() => import("./pages/services/LogisticsTransportSharjah"));
+const InventoryManagementSolutions = lazy(() => import("./pages/services/InventoryManagementSolutions"));
+const InternationalTruckShipping = lazy(() => import("./pages/services/InternationalTruckShipping"));
+const HealthCareStorageSolutions = lazy(() => import("./pages/services/HealthCareStorageSolutions"));
+const FreightShippingService = lazy(() => import("./pages/services/FreightShippingService"));
+const ContainerCrossStuffing = lazy(() => import("./pages/services/ContainerCrossStuffing"));
+const BreakBulkCargoClearance = lazy(() => import("./pages/services/BreakBulkCargoClearance"));
+const LashingRepackingServices = lazy(() => import("./pages/services/LashingRepackingServices"));
+const ShippingLogisticManagement = lazy(() => import("./pages/services/ShippingLogisticManagement"));
+const SmallStorageWarehouse = lazy(() => import("./pages/services/SmallStorageWarehouse"));
+const HamriyahWarehouse = lazy(() => import("./pages/services/HamriyahWarehouse"));
+const StorageSpaceSharjah = lazy(() => import("./pages/services/StorageSpaceSharjah"));
+const StorageWarehouseDubai = lazy(() => import("./pages/services/StorageWarehouseDubai"));
+const StorageSpaceDubai = lazy(() => import("./pages/services/StorageSpaceDubai"));
+const StorageFacilityAbuDhabi = lazy(() => import("./pages/services/StorageFacilityAbuDhabi"));
+const ChillerStorageWarehouse = lazy(() => import("./pages/services/ChillerStorageWarehouse"));
+const FreightLogisticsTrucking = lazy(() => import("./pages/services/FreightLogisticsTrucking"));
+const ForwardingFreightCompanies = lazy(() => import("./pages/services/ForwardingFreightCompanies"));
+const InternationalShippingForwarder = lazy(() => import("./pages/services/InternationalShippingForwarder"));
+const FreightForwardingCompaniesSharjah = lazy(() => import("./pages/services/FreightForwardingCompaniesSharjah"));
+const CargoServiceDubai = lazy(() => import("./pages/services/CargoServiceDubai"));
+const LogisticTruckCompanySharjah = lazy(() => import("./pages/services/LogisticTruckCompanySharjah"));
+const ContainerFreightLogistics = lazy(() => import("./pages/services/ContainerFreightLogistics"));
+const FreightLogisticsServices = lazy(() => import("./pages/services/FreightLogisticsServices"));
+const FreightForwardingManagement = lazy(() => import("./pages/services/FreightForwardingManagement"));
+const CustomsClearanceServices = lazy(() => import("./pages/services/CustomsClearanceServices"));
+const HamriyahPortSharjah = lazy(() => import("./pages/services/HamriyahPortSharjah"));
+const InternationalShippingAir = lazy(() => import("./pages/services/InternationalShippingAir"));
+const ShippingCompaniesSharjah = lazy(() => import("./pages/services/ShippingCompaniesSharjah"));
+const TransportLogisticSharjah = lazy(() => import("./pages/services/TransportLogisticSharjah"));
+const WarehouseStorageSpace = lazy(() => import("./pages/services/WarehouseStorageSpace"));
+const IndustryPage = lazy(() => import("./pages/industries-we-serve/IndustryPage"));
+const LocationPage = lazy(() => import("./pages/locations/LocationPage"));
+const ServicesPage = lazy(() => import("./pages/services"));
+const BlogDetail = lazy(() => import("./pages/BlogDetail"));
+const News = lazy(() => import("./pages/News"));
+const Terms = lazy(() => import("./pages/Terms"));
+const OpenYardStorage = lazy(() => import("./pages/home/openyardstorangefacility"));
 
-import ThankYou from "./pages/thank-you";
+const ThankYou = lazy(() => import("./pages/thank-you"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
+// In the browser. The build also renders <AppContent> to HTML for every route
+// (src/entry-server.jsx, scripts/prerender.js) so the page text is in the raw HTML.
 export default function App() {
   return (
     <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
+  );
+}
+
+export function AppContent() {
+  return (
+    <>
       <CanonicalTag />
       <Navbar />
 
-      {/* Page Content */}
+      {/* Page Content. Every page except Home is its own JavaScript file, loaded when it is visited. */}
+      <Suspense fallback={<div className="min-h-screen" />}>
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about/our-story" element={<OurStory />} />
@@ -205,7 +217,7 @@ export default function App() {
         />
         <Route
           path="/services/container-logistics-transport-sharjah"
-          element={<ContainerLogisticsTransportSharjah />}
+          element={<Navigate to="/services/container-freight-logistics" replace />}
         />
         <Route
           path="/services/freight-logistics-services"
@@ -245,11 +257,13 @@ export default function App() {
         <Route path="/news" element={<News />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/open-yard-storage-facility" element={<OpenYardStorage />}/>
+        <Route path="*" element={<NotFound />} />
         </Routes>
+      </Suspense>
 
       <Footer />
       <WhatsAppButton />
       <TawkChat />
-    </BrowserRouter>
+    </>
   );
 }

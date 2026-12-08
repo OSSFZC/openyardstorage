@@ -24,48 +24,48 @@ export default function FreightShippingService() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Efficient Freight Solutions for Seamless Logistics"
-        subtitle="OSS provides freight shipping services connecting Sharjah to global markets through integrated sea and air freight, helping businesses manage international cargo with reliable scheduling, customs support, and end-to-end shipment visibility."
+        eyebrow="International Sea and Air Freight from Sharjah"
+        subtitle="Our freight shipping service moves export and import cargo between Sharjah and overseas markets by sea and air, with booking, documentation, port handling and shipment updates managed by one team."
         title="Freight Shipping Service Connecting Sharjah to Global Trade Routes"
         buttonText="Request a Freight Shipping Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/sea.jpeg"
+        backgroundImage="/images/services/sea.webp"
         backgroundImageAlt="Freight Shipping Service by Open Yard Storage FZC"
       />
 
       <TrustedSlider
-        title="Used by Businesses Shipping Across Borders"
-        description="Companies relying on OSS's freight shipping include export-focused trading firms, manufacturers supplying overseas markets, and import-export operators managing multi-country shipment routes through the UAE's regional ports and free zones."
+        title="Chosen by Exporters and Importers Moving Goods Overseas"
+        description="Clients include trading companies sending stock to several countries, manufacturers supplying overseas buyers, and import-export businesses routing goods through UAE ports and free zones."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Facing Shipping Challenges Head-On"
-        title="Why Cross-Border Freight Shipping Service Creates Bottlenecks"
-        description="Businesses shipping cargo beyond the UAE commonly face four problems."
+        title="Where an International Freight Shipping Service Often Falls Short"
+        description="Moving cargo out of the UAE tends to go wrong in four places."
         // description2="Traditional solutions often fall short, leaving you in a constant scramble to manage unexpected situations. Imagine consistently meeting deadlines, ensuring regulatory compliance without headaches, and maintaining a seamless flow in your logistics operations."
-        rightTitle="Problem statment"
+        rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiTrendingUp,
-            title: "Inconsistent International Scheduling",
-            text: "Coordinating freight across multiple countries without a fixed shipping partner leads to unpredictable transit times and missed delivery windows.",
+            title: "Bookings Rebuilt for Every Order",
+            text: "Without a regular shipping partner, each consignment means finding space, comparing sailings and accepting whatever arrival date is left.",
           },
           {
             icon: FiShield,
-            title: "Complex Customs and Documentation",
-            text: "Cross-border shipments require accurate paperwork at each port of entry, and small errors cause costly clearance delays.",
+            title: "Paperwork That Differs by Destination",
+            text: "Commercial invoices, packing lists and bills of lading must match exactly, and each importing country checks them in its own way.",
           },
           {
             icon: FiDollarSign,
-            title: "Fragmented Handling Across Regions",
-            text: "Cargo passed between unrelated freight agents in different countries increases the risk of damage, loss, or miscommunication over shipment status.",
+            title: "Too Many Hands on One Shipment",
+            text: "When pickup, port handling and destination delivery are split between unconnected agents, information gets lost and the risk to cargo rises.",
           },
           {
             icon: FiTruck,
-            title: "Limited visibility once cargo leaves the UAE",
-            text: "Businesses lose track of shipment status once freight moves beyond domestic borders, making it hard to plan around arrival dates.",
+            title: "Little News After Departure",
+            text: "Once the vessel or flight leaves, shippers often wait without clear updates, which makes it hard to plan for arrival.",
           },
         ]}
       />
@@ -73,202 +73,202 @@ export default function FreightShippingService() {
       {/* SOLUTIONS */}
       <FeatureSection
         // eyebrow="Your Pathway to Streamlined Shipping Excellence"
-        title="Simplifying International Freight Shipping"
-        description="OSS's freight shipping addresses each of these directly"
+        title="How We Run Each Freight Shipment"
+        description="What changes when your shipping runs through OSS"
         features={[
           {
             image: "/icons/timely-Delivery.png",
-            title: "Fixed International Routing",
+            title: "Repeatable Routes",
             description:
-              "Scheduled freight lanes connect Sharjah to key regional and global destinations, so businesses aren't rebuilding a shipping plan for every order.",
+              "Regular shippers to the same markets work from an agreed routing plan instead of starting over for each order.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Customs Documentation Support",
+            image: "/images/services/offer.webp",
+            title: "Documents Checked Before Departure",
             description:
-              "Export paperwork and clearance processes are managed as part of the shipping contract, not left for the client to coordinate separately.",
+              "Shipping documents are prepared and checked as part of the booking, so mismatches are caught in Sharjah rather than at the destination port.",
           },
           {
-            image: "/images/industries/product-testing.png",
-            title: "Consistent Handling from Origin to Destination",
+            image: "/images/industries/product-testing.webp",
+            title: "One Team from Pickup to Port",
             description:
-              "Cargo stays within a coordinated network rather than passing through disconnected agents in different countries.",
+              "The same coordinators follow the shipment from collection or storage through to loading, rather than handing it between unrelated agents.",
           },
           {
             image: "/icons/Real-time.png",
-            title: "End-to-End Tracking",
+            title: "Status Updates in Transit",
             description:
-              "Shipment status is visible from UAE departure through arrival at the destination port.",
+              "Shippers can follow progress from departure in the UAE to arrival at the destination port.",
           },
         ]}
       />
 
       <LeftalignedCards
-        eyebrow="The OSS Difference "
-        title="Freight Shipping Services Built for Cross-Border Reliability"
-        subtitle="OSS operates freight shipping services designed around the realities of moving cargo across international borders, customs variation, documentation requirements, and multi-leg transit. Rather than treating export shipments the same as domestic freight, OSS builds each route around the destination country's clearance and handling requirements.
-Every freight shipping contract through OSS is structured around cargo type, destination, and shipment frequency, giving exporters a consistent process instead of a one-off booking each time cargo needs to move. Businesses with recurring shipments to the same markets get a repeatable routing plan; businesses with occasional or first-time export needs get documentation guidance built into the process rather than left to figure out on their own.
+        eyebrow="Behind the Service "
+        title="A Freight Shipping Service Planned Around the Destination"
+        subtitle="Sending cargo abroad is different from moving it within the UAE: each importing country has its own clearance rules, documents and handling practices, and many shipments pass through more than one leg. OSS plans the freight shipping service around those destination requirements from the start, choosing sea or air, full or shared container space, and the right set of paperwork before cargo leaves Sharjah.
+Terms are agreed according to what you ship, where it goes and how often it moves. Exporters with regular lanes get a routine they can rely on, while first-time or occasional shippers get guidance on documents and booking as part of the service instead of working it out alone.
 "
-        description="What businesses get from OSS's freight shipping"
+        description="Part of how we handle your freight"
         features={[
           {
             image: "/images/services/tracking.png",
             title: "Barcode and RFID Tracking",
             description:
-              "Shipments are logged at each handling point, from Sharjah storage through export clearance.",
+              "Export cargo is scanned at each stage, from Sharjah storage to clearance for loading.",
           },
           {
             image: "/images/services/truck.png",
-            title: "Trained Freight Coordinators",
+            title: "Export Booking Coordinators",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for cross-border shipments.",
+              "Staff arrange space, prepare documents and set loading times for each outbound consignment.",
           },
           {
-            image: "/images/services/track.png",
-            title: "Highway and Port Connectivity",
+            image: "/images/services/track.webp",
+            title: "Road Links to the Ports",
             description:
-              "Direct access to the E311 and E611 corridors links inland storage to shipping points.",
+              "The E311 and E611 connect our Sharjah storage with the ports and airports used for export.",
           },
           {
-            image: "/images/services/transportation.png",
-            title: "Flexible Load Options",
+            image: "/images/services/transportation.webp",
+            title: "Full or Shared Loads",
             description:
-              "Full-load, part-load, sea, and air freight services scale to shipment size and destination.",
+              "Choose a full container (FCL) or shared space (LCL) by sea, or air freight for smaller, faster consignments.",
           },
           {
             image: "/images/services/stock.png",
-            title: "Consolidated Warehousing and Shipping",
+            title: "Storage Linked to Shipping",
             description:
-              "Inventory storage and international freight are managed under a single contract, so businesses aren't coordinating separate storage and shipping vendors.",
+              "Goods can wait in our warehouse until their sailing or flight, under the same agreement as the freight itself.",
           },
         ]}
       />
       {/* SERVICES */}
       <ServiceGridSection
         eyebrow="Our Services"
-        title="Freight Shipping Offerings"
+        title="What the Freight Shipping Service Covers"
         services={[
           {
             title: "Sea Freight Coordination",
-            image: "/images/locations/sea-freight.jpg",
+            image: "/images/locations/sea-freight.webp",
             description:
-              "Scheduled and on-demand ocean freight connecting Sharjah's ports to international destinations across multiple regions.",
+              "Container and general cargo bookings from Sharjah's ports, scheduled or arranged on demand, for destinations across several regions.",
           },
           {
             title: "Air Freight Coordination",
-            image: "/images/locations/planes-runway.jpg",
+            image: "/images/locations/planes-runway.webp",
             alt: "Freight Shipping Service by Open Yard Storage FZC",
             description:
-              "Time-sensitive freight shipping options for urgent or high-value cross-border shipments where transit speed matters more than cost.",
+              "Air cargo for urgent or high-value consignments, where getting goods there sooner outweighs the higher freight cost.",
           },
           {
-            title: "Export Documentation and Customs Support",
-            image: "/images/locations/customer-support.jpg",
+            title: "Shipping Documents and Customs Paperwork",
+            image: "/images/locations/customer-support.webp",
             description:
-              "Paperwork and clearance handling built into the freight shipping process to reduce delays at destination ports.",
+              "Invoices, packing lists, bills of lading and clearance papers checked with the booking to cut the risk of holds on arrival.",
           },
           {
-            title: "Warehouse-to-Port Coordination",
-            image: "/images/services/logistics.jpg",
+            title: "Storage Before Sailing",
+            image: "/images/services/logistics.webp",
             description:
-              "Storage and outbound freight are managed together, removing the need to coordinate separate storage and shipping providers.",
+              "Cargo can be held in our Sharjah warehouse and moved to the port in time for loading, with no second provider involved.",
           },
           {
-            title: "Full-Load and Part-Load Shipping",
-            image: "/images/services/maintenance.jpg",
+            title: "FCL and LCL Shipping",
+            image: "/images/services/maintenance.webp",
             description:
-              "Flexible freight capacity so businesses only pay for the space their shipment requires, whether that's a full container or a smaller consignment.",
+              "Pay for a whole container when the volume justifies it, or share container space when the consignment is smaller.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/shipment-tracking.jpg",
+            title: "Transit Tracking",
+            image: "/images/services/shipment-tracking.webp",
             description:
-              "Digital tracking gives exporters visibility into cargo status from dispatch through international arrival.",
+              "Exporters can check where their cargo is, from dispatch in the UAE to arrival overseas.",
           },
         ]}
       />
 
       <CardsFeatures
-        eyebrow="Storage Solutions by Industry"
-        title="Freight Shipping Across Five Business Sectors"
+        eyebrow="Freight Shipping by Industry"
+        title="Sectors We Ship Freight For"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Freight shipping built around consistent international routing for commodity shipments moving to multiple markets.",
+              "Traders sending goods to several markets benefit from routes that stay the same from one order to the next.",
           },
           {
             image: "/images/services/truck.png",
             title: "Industrial Manufacturing",
             description:
-              "Finished machinery and components move on scheduled export freight windows.",
+              "Machinery and components are booked onto export sailings and flights that match production dates.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Heavy equipment and materials are coordinated for cross-border project shipments.",
+              "Heavy project equipment and materials are planned as cross-border consignments with the right documents.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Construction and Infrastructure",
             description:
-              "Building materials and machinery are exported on flexible load schedules.",
+              "Building materials and machinery go abroad on load plans sized to each project phase.",
           },
           {
-            image: "/images/services/world.png",
+            image: "/images/services/world.webp",
             title: "FMCG and Retail Export",
             description:
-              "Consistent freight shipping scheduling supports recurring overseas replenishment cycles.",
+              "Regular overseas replenishment runs best on a steady shipping routine.",
           },
         ]}
       />
 
       <FreeZoneFeatureSection
         eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Export Freight"
-        description="Businesses shipping internationally need freight coordination that keeps pace with customs and duty processing at both origin and destination. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving export-focused clients duty-efficient handling built directly into their freight shipping rather than managed as a separate step outside the shipping process."
+        title="Free Zone Storage for Export Shipments"
+        description="Customs and duty status affects an international shipment at both ends of its journey. With storage in Hamriyah Free Zone and the SAIF Zone close by, exporters can keep goods under duty-efficient handling until they ship, as part of the freight shipping process rather than a separate arrangement."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Reliable Container Freight Performance"
-        subtitle="Integrated container freight logistics supported by secure warehousing and regional transport connectivity."
+        title="Capacity Behind Our Freight Shipping"
+        subtitle="Warehousing, throughput and security figures that support our international sea and air freight."
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Of storage area for shippers.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Exporters, manufacturers and traders among them.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Handled for dispatch every month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Round-the-clock video surveillance and fire suppression.",
           },
           {
             value: 2,
             unit: "Modes",
             label: "Route Coverage",
             description:
-              "Sea and air freight lanes connecting the UAE to regional and global markets.",
+              "Ocean and air options for export cargo leaving the UAE.",
           },
         ]}
       />
@@ -278,15 +278,15 @@ Every freight shipping contract through OSS is structured around cargo type, des
         items={[
           {
             title: "About Us",
-            subtitle: "Freight Shipping Experience Built Around Export Trade",
+            subtitle: "Export Freight Backed by Logistics Experience Since 2006",
             description:
-              "OSS has delivered storage and logistics solutions across the UAE since 2006, offering freight shipping services that support international cargo movement with export documentation, customs coordination, and multi-country routing. \n\n Clients benefit from dedicated account management, flexible scheduling, and experienced logistics professionals who manage cross-border shipments efficiently from origin to destination.",
+              "OSS has provided storage and logistics in the UAE since 2006, and its freight shipping work focuses on getting cargo out of the country correctly: documents in order, customs coordinated and routes planned across one or more countries. \n\n Each client has dedicated account management, schedules that fit their orders, and a team that follows the shipment from origin until it reaches its destination.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Export and Cross-Border Freight",
+            subtitle: "The Team Behind Your Export Bookings",
             description:
-              "OSS freight shipping operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling across sea and air routes reaching well beyond the UAE.",
+              "Dispatch coordinators, documentation specialists and warehouse technicians handle the export file, loading and scheduling for sea and air shipments heading to markets well outside the UAE.",
           },
         ]}
       />
@@ -294,76 +294,76 @@ Every freight shipping contract through OSS is structured around cargo type, des
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Freight Shipping"
+        title="Freight Shipping Service FAQs"
         faqs={[
           {
             question:
-              "Does OSS's freight shipping cover destinations outside the UAE?",
+              "Which destinations does the freight shipping service cover?",
             answer:
-              "Yes. OSS coordinates sea and air freight lanes connecting Sharjah to regional and international destinations, built around each shipment's origin and destination requirements.",
+              "OSS arranges sea and air freight from Sharjah to regional and international destinations. Routing is planned around each shipment's origin, destination and clearance needs.",
           },
           {
             question:
-              "What documentation support is included in the freight shipping service?",
+              "What is the difference between FCL and LCL shipping?",
             answer:
-              "Export paperwork and customs clearance coordination are built into the service, reducing the risk of delays at destination ports.",
+              "FCL means your cargo fills a whole container booked for you, while LCL means it shares container space with other shippers' goods. OSS can advise which suits your volume.",
           },
           {
-            question: "Can businesses choose between sea and air freight?",
+            question: "Is it better to ship my freight by air or by sea?",
             answer:
-              "Yes. The freight shipping service includes both sea and air options, allowing businesses to choose based on cost, urgency, and shipment size.",
-          },
-          {
-            question:
-              "Does OSS combine warehousing with international freight shipping?",
-            answer:
-              "Yes. Storage and export freight are managed under a single contract, removing the need to coordinate separate storage and shipping providers.",
+              "Air freight suits urgent, high-value or smaller consignments where speed matters more than cost. Sea freight is usually more economical for larger or heavier cargo.",
           },
           {
             question:
-              "What cargo types can be shipped through OSS's freight service?",
+              "Which documents are needed to ship freight out of the UAE?",
             answer:
-              "OSS ships general trading commodities, industrial equipment, machinery, and palletized commercial goods. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
-          },
-          {
-            question: "How is cargo tracked once it leaves the UAE?",
-            answer:
-              "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination port.",
+              "Typical documents include a commercial invoice, packing list and bill of lading or air waybill, plus any certificates the destination country asks for. OSS coordinates this paperwork and customs clearance as part of the service.",
           },
           {
             question:
-              "What are the contract terms for freight shipping clients?",
+              "Can cargo be stored in Sharjah before it ships?",
             answer:
-              "OSS offers monthly short-term agreements for occasional shipments and multi-year contracts for businesses with recurring export volume across multiple markets.",
+              "Yes. Goods can be held in OSS warehousing until their sailing or flight, with storage and freight covered by one contract.",
+          },
+          {
+            question: "What cargo can be sent through the freight shipping service?",
+            answer:
+              "General trading goods, industrial equipment, machinery and palletized commercial cargo. Non-hazardous goods follow standard handling, and specialized items are subject to separate safety procedures.",
           },
           {
             question:
-              "Does OSS support free zone coordination for export shipments?",
+              "Can I follow my shipment after it leaves the UAE?",
             answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the freight shipping process.",
+              "Yes. Shipment status is tracked from dispatch in the UAE through to arrival at the destination port.",
           },
           {
             question:
-              "Can shipment volume scale for exporters with seasonal demand?",
+              "Are there contract options for regular exporters?",
             answer:
-              "Yes. Freight capacity adjusts to order volume, supporting exporters through both steady and high-demand periods.",
+              "Monthly short-term agreements suit occasional shipments, and multi-year contracts suit exporters sending regular volumes to several markets.",
           },
           {
             question:
-              "What operational standards does OSS follow for its freight shipping?",
+              "How does free zone storage help export shipments?",
             answer:
-              "OSS follows international supply chain safety standards, using certified equipment operators, defined documentation protocols, and routine facility and fleet checks.",
+              "Holding goods in Hamriyah Free Zone, near the SAIF Zone, allows duty-efficient handling right up to the point of export.",
+          },
+          {
+            question:
+              "Can freight capacity be increased during busy export seasons?",
+            answer:
+              "Yes. Capacity is adjusted to order volume, helping exporters through steady months as well as seasonal peaks.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Ship Freight Beyond the UAE with One Coordinated Partner"
-        description="Whether you need sea freight, air freight, or a combined freight shipping that handles documentation and warehousing together, OSS has the infrastructure and experience to support it. Contact the OSS team for a shipping schedule and quote."
+        title="Book Your Next Export Shipment from Sharjah"
+        description="Whether it is one container by sea, an urgent consignment by air, or freight that needs storage and documents handled too, OSS can arrange it. Contact our team with your cargo details and destination for a shipping schedule and quote."
         buttonText="Contact OSS for a Freight Shipping Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

@@ -18,7 +18,7 @@ title:"Automotive Logistics & Vehicle Storage Solutions",
 subtitle:"Secure vehicle storage, parts handling, and logistics solutions built for automotive supply chains.",
 buttonText:"Request Automotive Logistics Support",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.jpg"
+backgroundImage:"/images/services/Yard-for-Rent-in-Sharjah.webp"
 },
 
 challenge:{
@@ -73,12 +73,12 @@ title:"Vehicle Storage Facilities",
 description:"Secure open yard environments for fleet storage."
 },
 {
-image:"/icons/logistics.png",
+image:"/icons/timely-Delivery.png",
 title:"Parts & Components Handling",
 description:"Structured storage for automotive spare parts."
 },
 {
-image:"/icons/security.png",
+image:"/images/industries/protection.webp",
 title:"Secure Asset Protection",
 description:"Controlled access and monitored yards."
 },
@@ -97,27 +97,27 @@ title:"Complete Logistics Support for Automotive Businesses",
 services:[
 {
 title:"Vehicle Storage Solutions",
-image:"/images/services/flexible-yard.jpg",
+image:"/images/services/flexible-yard.webp",
 description:"Secure open yard storage for fleets and vehicles."
 },
 {
 title:"Automotive Parts Storage",
-image:"/images/services/custom-storage.jpg",
+image:"/images/services/custom-storage.webp",
 description:"Structured storage for spare parts and components."
 },
 {
 title:"Fleet Staging & Dispatch",
-image:"/images/services/logistics.jpg",
+image:"/images/services/logistics.webp",
 description:"Organised vehicle staging for distribution."
 },
 {
 title:"Inventory Tracking Support",
-image:"/images/services/security.jpg",
+image:"/images/services/security.webp",
 description:"Improved visibility across automotive assets."
 },
 {
 title:"Flexible Automotive Logistics",
-image:"/images/services/maintenance.jpg",
+image:"/images/services/maintenance.webp",
 description:"Storage solutions aligned with supply chain needs."
 }
 ]
@@ -198,7 +198,7 @@ cta:{
 title:"Streamline Your Automotive Logistics",
 buttonText:"Talk to Our Automotive Logistics Experts",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

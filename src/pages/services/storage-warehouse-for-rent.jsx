@@ -33,7 +33,7 @@ export default function StorageWarehouseForRent() {
         subtitle="Reserve Your Space Today and Enjoy Hassle-Free Storage Solutions!"
         buttonText="Contact Us Now"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider />
@@ -106,27 +106,27 @@ export default function StorageWarehouseForRent() {
         services={[
           {
             title: "Short-Term Rentals",
-            image: "/images/services/flexible-yard.jpg",
+            image: "/images/services/flexible-yard.webp",
             description: "Perfect for businesses needing quick, temporary storage.",
           },
           {
             title: "Long-Term Leases",
-            image: "/images/services/custom-storage.jpg",
+            image: "/images/services/custom-storage.webp",
             description: "Secure a space to grow with your ongoing business requirements.",
           },
           {
             title: "Shared Spaces",
-            image: "/images/services/security.jpg",
+            image: "/images/services/security.webp",
             description: "Economical options for smaller businesses.",
           },
           {
             title: "Temperature-Controlled Units",
-            image: "/images/services/logistics.jpg",
+            image: "/images/services/logistics.webp",
             description: "Ideal for sensitive goods requiring specific environments.",
           },
           {
             title: "Customized Solutions",
-            image: "/images/services/maintenance.jpg",
+            image: "/images/services/maintenance.webp",
             description: "Tailored offers perfect for unique storage requirements.",
           },
         ]}
@@ -223,7 +223,7 @@ export default function StorageWarehouseForRent() {
         title="Ready to Revolutionize Your Storage Needs?"
         buttonText="Secure Your Space with Us Today!"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );

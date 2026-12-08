@@ -4,6 +4,7 @@ import { TZ } from '@/lib/config';
 import { Icon } from '@/lib/icons';
 import { fmtYmd, initials, parts, timeAgo, todayYmd } from '@/lib/time';
 import Chart from './Chart';
+import { isWhatsApp, WHATSAPP_COLOR, WHATSAPP_SUBJECT, FORM_COLOR } from '@/lib/leads';
 
 export const metadata = { title: 'Dashboard' };
 export const dynamic = 'force-dynamic';
@@ -22,15 +23,16 @@ export default async function Dashboard() {
   const prevEnd = new Date(Math.min(Date.UTC(p.y, p.m - 2, p.d + 1), Date.UTC(p.y, p.m - 1, 1))).toISOString().slice(0, 10);
   const from30 = todayYmd(-29);
 
-  const [total, todayN, week, thisMonth, lastMonthToDate, daily, recent] = await Promise.all([
+  const [total, whatsapp, todayN, week, thisMonth, lastMonthToDate, daily, recent] = await Promise.all([
     query('SELECT count(*)::int AS c FROM leads').then((r) => r[0].c),
+    query('SELECT count(*)::int AS c FROM leads WHERE subject = $1', [WHATSAPP_SUBJECT]).then((r) => r[0].c),
     count(since(today)),
     count(since(todayYmd(-6))),
     count(since(monthStart)),
     count(`${since(prevStart)} AND received_at < ('${prevEnd}'::date)::timestamp AT TIME ZONE $1`),
     query(`SELECT to_char((received_at AT TIME ZONE $1)::date, 'YYYY-MM-DD') AS d, count(*)::int AS c
            FROM leads WHERE ${since(from30)} GROUP BY 1`, [TZ]),
-    query('SELECT id, name, email, message, received_at FROM leads ORDER BY received_at DESC LIMIT 8'),
+    query('SELECT id, name, email, subject, message, received_at FROM leads ORDER BY received_at DESC LIMIT 8'),
   ]);
 
   const series = {};
@@ -45,7 +47,9 @@ export default async function Dashboard() {
         <div className="kpi">
           <div className="kpi-top"><span>Total leads</span><span className="kpi-ic ic-indigo"><Icon name="inbox" /></span></div>
           <div className="kpi-val">{total.toLocaleString('en-US')}</div>
-          <div className="kpi-sub">All time</div>
+          <div className="kpi-sub">
+            All time{whatsapp > 0 && <> · <Link href="/leads?type=whatsapp">{whatsapp.toLocaleString('en-US')} via WhatsApp →</Link></>}
+          </div>
         </div>
         <div className="kpi">
           <div className="kpi-top"><span>This month</span><span className="kpi-ic ic-teal"><Icon name="calendar" /></span></div>
@@ -77,7 +81,7 @@ export default async function Dashboard() {
 
       <section className="card">
         <div className="card-head">
-          <div><h2>Latest leads</h2><p className="muted">Most recent contact-form submissions</p></div>
+          <div><h2>Latest leads</h2><p className="muted">Most recent contact-form submissions and WhatsApp chats</p></div>
           <Link className="link" href="/leads">View all</Link>
         </div>
         {recent.length === 0 ? (
@@ -89,7 +93,7 @@ export default async function Dashboard() {
           <div className="recent">
             {recent.map((l) => (
               <button key={l.id} className="recent-row" data-lead={l.id} type="button">
-                <span className="avatar" style={{ background: '#dc2626' }}>{initials(l.name || l.email)}</span>
+                <span className="avatar" style={{ background: isWhatsApp(l) ? WHATSAPP_COLOR : FORM_COLOR }}>{isWhatsApp(l) ? 'WA' : initials(l.name || l.email)}</span>
                 <span className="recent-main">
                   <b>{l.name || l.email || 'Unknown visitor'}</b>
                   <small>{oneLine(l.message, 110)}</small>

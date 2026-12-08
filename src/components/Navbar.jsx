@@ -149,8 +149,11 @@ export default function Navbar() {
 
         {/* MOBILE HAMBURGER */}
         <button
-          className="md:hidden flex flex-col gap-1 ml-auto"
+          type="button"
+          className="md:hidden flex flex-col gap-1 ml-auto p-3 -m-3"
           onClick={() => setOpen(!open)}
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
         >
           <span className="h-0.5 w-6 bg-white"></span>
           <span className="h-0.5 w-6 bg-white"></span>

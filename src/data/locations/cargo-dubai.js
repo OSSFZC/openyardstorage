@@ -96,27 +96,27 @@ title:"Comprehensive Cargo Solutions for Dubai Shipments",
 services: [
 {
 title: "Cargo Handling and Coordination",
-image: "/images/services/air-freight.png",
+image: "/images/services/air-freight.webp",
 description: "Our logistics professionals manage cargo loading, unloading, and transfer operations to ensure safe handling."
 },
 {
 title: "OSS Solutions",
-image: "/images/services/ocean-freight.png",
+image: "/images/services/ocean-freight.webp",
 description: "Large and oversized cargo can be securely stored at our facilities before shipment or distribution."
 },
 {
 title: "Project Cargo Logistics",
-image: "/images/services/land-transportation.png",
+image: "/images/services/land-transportation.webp",
 description: "Industrial and project cargo shipments require specialized coordination. Our team ensures these shipments are handled safely."
 },
 {
 title: "Cargo Consolidation Services",
-image: "/images/services/custom-brokerage.png",
+image: "/images/services/custom-brokerage.webp",
 description: "Multiple shipments can be combined to improve efficiency and reduce transportation costs."
 },
 {
 title: "Inventory and Cargo Monitoring",
-image: "/images/services/warehouse.png",
+image: "/images/services/warehouse.webp",
 description: "Our inventory systems allow businesses to track stored cargo and maintain organized logistics records."
 }
 ]
@@ -201,7 +201,7 @@ cta:{
 title:"Ready to Simplify Your Cargo Shipments to Dubai?",
 buttonText:"Contact us today",
 buttonLink:"/contact-us",
-backgroundImage:"/images/services/Explore-More.jpg"
+backgroundImage:"/images/services/Explore-More.webp"
 }
 
 };

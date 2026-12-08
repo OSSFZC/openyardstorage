@@ -23,120 +23,120 @@ export default function InternationalTruckShipping() {
     <>
       {/* HERO */}
       <InnerHero
-        eyebrow="Global Truck Solutions Tailored For You"
+        eyebrow="Road Freight From the UAE to GCC Markets"
         title="International Truck Shipping from the UAE"
-        subtitle="OSS provides international truck shipping for businesses that need cross-border cargo movement to regional destinations by road. Combined with the OSS storage network in Sharjah, truck shipping connects warehousing directly to outbound cross-border dispatch, so businesses don't need to coordinate separate storage and trucking providers for the same shipment."
+        subtitle="OSS provides international truck shipping for businesses sending cargo by road from the UAE to regional destinations. Goods can be stored in Sharjah and loaded directly for cross-border departure, with export documents prepared alongside, so one provider manages both the warehouse stage and the outbound truck."
         buttonText="Request a Truck Shipping Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.jpg"
+        backgroundImage="/images/services/Yard-for-Rent-in-Sharjah.webp"
       />
 
       <TrustedSlider
-        title="Used by Businesses Shipping Cargo Across Borders"
-        description="Companies relying on OSS for international truck shipping include export-focused trading firms, manufacturers supplying regional markets, and import-export operators who need reliable road transit to neighboring GCC countries."
+        title="Relied On by Exporters Moving Freight Across Borders"
+        description="International truck shipping customers at OSS include trading firms selling into regional markets, manufacturers supplying customers in neighbouring GCC countries, and import-export operators who prefer road transit for their regional deliveries."
       />
 
       {/* PROBLEM SECTION */}
       <ChallengeSection
         // subtitle="Facing Roadblocks in International Truck Shipping?"
         title="Why Cross-Border Cargo Needs a Dedicated International Truck Shipping Partner"
-        description="Businesses without a coordinated approach to cross-border truck freight commonly face four problems:"
+        description="Sending freight across a land border without a coordinated plan usually brings four difficulties:"
         // description2="Often, the choice between efficiency and cost-effectiveness seems like a zero-sum game. At OSS FZC, we understand these pain points and address them head-on. Our comprehensive approach ensures you get both reliability and affordability in your international shipping needs."
         rightTitle="Problem Statement"
         rightBg="#C5F7FF"
         cards={[
           {
             icon: FiPackage,
-            title: "Disconnected Storage and Truck Booking",
-            text: "Coordinating separate warehousing and trucking providers adds delays before cargo even reaches the border.",
+            title: "Storage and Export Trucks Booked Separately",
+            text: "Using one firm to store goods and another to carry them abroad adds waiting time before the truck sets off for the border.",
           },
           {
             icon: FiClock,
-            title: "Inconsistent Transit Scheduling",
-            text: "Ad hoc truck bookings without a fixed fleet partner lead to unpredictable departure and arrival windows.",
+            title: "Unreliable Departure Dates",
+            text: "Booking whichever truck is free makes departure and arrival dates hard to predict for foreign buyers.",
           },
           {
             icon: FiFileText,
-            title: "Complex Border and Customs Documentation",
-            text: "Cross-border shipments require accurate export paperwork, and errors at checkpoints cause costly delays.",
+            title: "Export and Transit Paperwork",
+            text: "Each cross-border load needs export and transit documents, and a single error can hold a truck at the checkpoint.",
           },
           {
             icon: FiEye,
-            title: "Limited Visibility Once Cargo Departs",
-            text: "Businesses lose track of shipment status once trucks leave UAE territory.",
+            title: "Losing Sight of Cargo Abroad",
+            text: "Once a truck leaves the UAE, many shippers have little idea where their goods are.",
           },
         ]}
       />
 
       <LeftalignedCards
-        title="Cross-Border Trucking Without the Logistics Complexity"
-        description="OSS addresses each of these directly:"
+        title="How OSS Simplifies Cross-Border Road Freight"
+        description="The OSS approach to each of these:"
         features={[
           {
             image: "/images/services/warehouseicon.png",
-            title: "Combined storage and truck dispatch",
+            title: "Store and ship from one site",
             description:
-              "Inventory is stored and dispatched under a single coordinated service.",
+              "Export goods wait in OSS storage and are loaded for departure by the same team.",
           },
           {
             image: "/images/locations/schedule.png",
-            title: "Reliable transit scheduling",
+            title: "Planned departures",
             description:
-              "A dedicated fleet reduces the unpredictability of ad hoc bookings.",
+              "A dedicated fleet partner makes departure timing more predictable than one-off bookings.",
           },
           {
-            image: "/images/services/offer.png",
-            title: "Documentation support",
+            image: "/images/services/offer.webp",
+            title: "Export documents handled",
             description:
-              "Export paperwork and border requirements are managed as part of the shipping process.",
+              "Export paperwork and border requirements are prepared as part of each shipment.",
           },
           {
             image: "/icons/Real-time.png",
-            title: "End-to-end tracking",
+            title: "Tracking across the border",
             description:
-              "Shipment status is visible from UAE departure through arrival at the destination country.",
+              "Shipment status can be followed from UAE departure to arrival in the destination country.",
           },
         ]}
       />
 
       {/* SOLUTIONS */}
       <FreeZoneFeatureSection
-        eyebrow="The OSS Difference Section"
-        title="International Truck Shipping Built Around Reliability and Storage Coordination"
-        subtitle={`OSS operates a cross-border truck freight service that integrates warehousing with regional road transport, allowing cargo to move directly from storage to departing trucks without relying on separate logistics providers. This reduces handling, improves efficiency, and creates a smoother path from warehouse to international delivery. Every shipment is planned around cargo type, destination, border requirements, and delivery schedules to support reliable cross-border transport.
+        eyebrow="Why Ship by Road With OSS"
+        title="International Truck Shipping That Starts in the Warehouse"
+        subtitle={`For many shipments to neighbouring GCC countries, road freight is a practical alternative to sea or air. OSS runs this cross-border trucking from its own storage operation, so export cargo can be picked, packed and loaded onto a departing truck without first being transferred to a separate carrier. Fewer hand-offs mean less handling and a clearer chain of responsibility from the warehouse to the buyer. Each load is planned around the cargo, the destination, its border requirements and the delivery date.
 
-Route planning includes documentation and checkpoint requirements specific to each destination, helping minimise delays during transit. For businesses with recurring regional shipments, consistent scheduling and coordinated freight management improve delivery reliability while reducing administrative effort. By managing storage and trucking under one service, OSS simplifies cross-border logistics and provides businesses with a more predictable supply chain across the GCC and neighbouring international markets.`}
-        description="What businesses get from OSS's truck shipping and warehousing coordination:"
+Cross-border road freight depends on correct export and transit documents, so route planning covers the paperwork and checkpoint requirements for each destination to help limit delays. Exporters who ship to the same regional markets on a regular basis benefit from consistent departure scheduling and less administration. With storage and trucking handled together, OSS gives businesses a more predictable way to supply customers across the GCC and nearby markets.`}
+        description="What exporters gain from combining truck shipping with OSS warehousing:"
         features={[
           {
             image: "/images/services/tracking.png",
-            title: "Barcode and RFID tracking",
+            title: "Barcode and RFID scans to the border",
             description:
-              "Shipment status is logged at each handling point, from warehouse dispatch through border crossing.",
+              "Each handling point is logged, from warehouse release up to the border crossing.",
           },
           {
             image: "/images/services/logistic.png",
-            title: "Trained freight coordinators",
+            title: "Cross-border freight coordinators",
             description:
-              "Staff manage documentation, loading, and dispatch scheduling for cross-border shipments.",
+              "The team prepares export documents, supervises loading and sets departure schedules.",
           },
           {
-            image: "/images/services/track.png",
-            title: "Highway and border connectivity",
+            image: "/images/services/track.webp",
+            title: "Road links to departure routes",
             description:
-              "Direct access to major transport corridors supports fast transfer from storage to departure points.",
+              "Storage near main transport corridors shortens the trip from the warehouse to regional highways.",
           },
           {
             image: "/images/industries/boxes.png",
-            title: "Flexible shipment sizes",
+            title: "Part or full loads abroad",
             description:
-              "Part loads and full truckload cargo are both supported.",
+              "Cross-border cargo can travel as a part load or a full truckload.",
           },
           {
             image: "/images/services/stock.png",
-            title: "Consolidated warehousing and dispatch",
+            title: "Single contract for storage and export trucking",
             description:
-              "Storage and truck shipping are managed under a single contract.",
+              "Warehousing and international truck freight sit under one agreement.",
           },
         ]}
       />
@@ -148,127 +148,127 @@ Route planning includes documentation and checkpoint requirements specific to ea
         services={[
           {
             title: "Cross-Border Truck Dispatch",
-            image: "/images/services/cross-border.jpg",
+            image: "/images/services/cross-border.webp",
             alt: "International Truck Shipping by Open Yard Storage FZC",
             description:
-              "Scheduled international truck shipping for cargo moving from the UAE to GCC countries and neighbouring regional markets with dependable transit planning.",
+              "Planned international truck shipping for cargo travelling from the UAE to GCC countries and nearby regional markets, with departures arranged around your delivery dates.",
           },
           {
             title: "Export Documentation and Border Support",
-            image: "/images/services/bill-of-entry.jpg",
+            image: "/images/services/bill-of-entry.webp",
             description:
-              "Export paperwork, customs documentation, and border checkpoint requirements are managed to support efficient cross-border freight movement.",
+              "Export papers, customs documents and checkpoint requirements are prepared before departure so freight can clear the border with fewer delays.",
           },
           {
             title: "Warehouse-to-Border Coordination",
-            image: "/images/services/cargo-release.jpg",
+            image: "/images/services/cargo-release.webp",
             alt: "International Truck Shipping by Open Yard Storage FZC",
             description:
-              "Storage and outbound truck shipping are coordinated under one service, reducing handling and eliminating the need for multiple logistics providers.",
+              "Goods stored with OSS are released and loaded for export by the same provider, cutting handling steps and the need to involve several logistics firms.",
           },
           {
-            title: "Full and Part Truckload Options",
-            image: "/images/services/customs-inspection.jpg",
+            title: "FTL and LTL for Export",
+            image: "/images/services/customs-inspection.webp",
             description:
-              "Flexible FTL and LTL transport solutions allow businesses to ship full loads or smaller consignments while paying only for the capacity required.",
+              "Ship a whole truck for large consignments or share capacity for smaller ones, paying only for the space your export cargo uses.",
           },
           {
-            title: "Shipment Tracking and Reporting",
-            image: "/images/services/maintenance.jpg",
+            title: "Cross-Border Shipment Tracking",
+            image: "/images/services/maintenance.webp",
             description:
-              "Digital tracking provides real-time visibility into shipment status from warehouse dispatch through border crossings and final delivery.",
+              "Digital tracking shows each consignment's status from warehouse release, through the border and on to final delivery.",
           },
           {
             title: "Regional and Domestic Transport Integration",
-            image: "/images/services/import-export-customs.jpg",
+            image: "/images/services/import-export-customs.webp",
             alt: "Shipping Cargo Services Dubai by Open Yard Storage FZC",
             description:
-              "International truck shipping can be combined with domestic transport, creating a seamless logistics solution from warehouse to destination.",
+              "International truck shipping can be linked with OSS domestic trucking, so goods moved within the UAE and goods sent abroad are handled by one logistics provider.",
           },
         ]}
       />
 
       <CardsFeatures
         eyebrow=""
-        title="Truck Shipping Support Across Five Business Sectors"
+        title="Cross-Border Truck Shipping by Sector"
         features={[
           {
             image: "/images/services/warehouseicon.png",
             title: "General Trading and Export",
             description:
-              "Regional commodity shipments move reliably with dedicated cross-border dispatch.",
+              "Traders supply regional buyers with goods dispatched from UAE storage across the border.",
           },
           {
-            image: "/images/locations/factory.png",
+            image: "/images/locations/factory.webp",
             title: "Industrial Manufacturing",
             description:
-              "Spare parts and components move on scheduled truck shipping routes to regional plants.",
+              "Parts and components reach regional plants on scheduled cross-border truck runs.",
           },
           {
-            image: "/images/industries/protection.png",
+            image: "/images/industries/protection.webp",
             title: "Healthcare and Pharmaceutical",
             description:
-              "Time-critical shipments benefit from planned, documented cross-border transit.",
+              "Time-critical consignments travel with documents checked before they reach the border.",
           },
           {
             image: "/images/services/online-store.png",
             title: "Retail and E-Commerce",
             description:
-              "Regional replenishment during peak sales periods relies on consistent truck dispatch.",
+              "Regional stores and online sellers are restocked by road during peak sales periods.",
           },
           {
             image: "/images/locations/oil.png",
             title: "Oil and Gas Support",
             description:
-              "Equipment and parts move reliably across borders to support active project timelines.",
+              "Project equipment and spares are trucked to sites in neighbouring countries when needed.",
           },
         ]}
       />
 
       <FeatureSection
         eyebrow="Free Zone Storage "
-        title="Free Zone Access Supporting Truck Shipping"
-        description="Businesses shipping cargo across regional borders need customs processing that moves as fast as their freight. OSS storage sits close to the SAIF Zone and Hamriyah Free Zone, giving cross-border truck freight clients duty-efficient handling built directly into the shipping process rather than managed as a separate step."
+        title="Free Zone Storage for Cross-Border Exports"
+        description="Exports leaving by road need customs formalities completed before the truck reaches the border, or the shipment waits. With OSS storage close to the SAIF Zone and Hamriyah Free Zone, customs handling for outbound trucks is arranged while the export is being prepared, helping cross-border clients keep duty-related steps efficient."
       />
 
       {/* STATS */}
       <StatsSection
-        title="Operational Performance That Businesses Trust"
-        subtitle="Cross-border truck shipping supported by secure storage infrastructure, reliable routing, and coordinated regional transport."
+        title="Capacity Behind Our Cross-Border Trucking"
+        subtitle="Truck shipping to regional markets supported by secure Sharjah storage, steady pallet throughput and planned routing."
         stats={[
           {
             value: 260000,
             suffix: "+",
             unit: "sq ft",
             label: "Total Managed Footprint",
-            description: "Of storage capacity.",
+            description: "Of storage available for export cargo.",
           },
           {
             value: 140,
             suffix: "+",
             unit: "Clients",
             label: "Enterprise Client Base",
-            description: "Active manufacturing, trading, and export clients.",
+            description: "Manufacturers, traders and exporters on our books.",
           },
           {
             value: 12000,
             suffix: "+",
             unit: "Pallets",
             label: "Monthly Freight Throughput",
-            description: "Processed and dispatched monthly.",
+            description: "Pallets processed and sent out every month.",
           },
           {
             value: 24,
             suffix: "/7",
             label: "Facility Security",
-            description: "Video surveillance with automated fire suppression.",
+            description: "Continuous video monitoring plus automatic fire suppression.",
           },
           {
             value: 1,
             unit: "Network",
             label: "Route Coverage",
             description:
-              "Truck shipping lanes connecting the UAE to regional and neighboring destinations.",
+              "Road lanes from the UAE to regional and neighbouring destinations.",
           },
         ]}
       />
@@ -277,15 +277,15 @@ Route planning includes documentation and checkpoint requirements specific to ea
         items={[
           {
             title: "About Us",
-            subtitle: "Truck Shipping Experience Built Around Reliability",
+            subtitle: "Regional Road Freight From an Established UAE Operator",
             description:
-              "OSS has operated as a storage and logistics provider in the UAE since 2006, building cross-border truck freight capabilities alongside its warehousing and shipping services. Warehouse-to-border coordination, documentation support, and destination-specific planning are integrated into every shipment. Clients benefit from dedicated account management, flexible scheduling, and an experienced logistics team that coordinates reliable cross-border deliveries across GCC and regional markets with predictable transit times.",
+              "OSS has provided storage and logistics in the UAE since 2006 and has developed cross-border truck freight alongside its warehousing and shipping services. Coordination from warehouse to border, help with export documents and planning for each destination are part of every shipment. Exporters have a dedicated account manager, flexible departure scheduling and a logistics team that regularly arranges road deliveries to GCC and regional markets.",
           },
           {
             title: "Our Team",
-            subtitle: "Staff Coordinating Cross-Border Truck Shipments",
+            subtitle: "The Team Behind Each Border Crossing",
             description:
-              "OSS truck shipping operations are run by dispatch coordinators, documentation specialists, and warehouse technicians who manage export paperwork, loading, and scheduling for cross-border shipments moving through regional checkpoints.",
+              "Cross-border truck shipping at OSS is managed by dispatch coordinators, documentation specialists and warehouse technicians who prepare export paperwork, load trucks and plan departures for freight passing through regional checkpoints.",
           },
         ]}
       />
@@ -293,76 +293,74 @@ Route planning includes documentation and checkpoint requirements specific to ea
       {/* FAQ */}
       <FAQSection
         eyebrow="FAQ"
-        title="Common Questions About Cross-Border Truck Freight"
+        title="International Truck Shipping Questions"
         faqs={[
           {
             question:
-              "Does OSS offer cross-border truck shipping from the UAE?",
+              "Does OSS ship cargo by truck from the UAE to other GCC countries?",
             answer:
-              "Yes. OSS coordinates cross-border truck dispatch alongside its wider warehousing and freight services, giving businesses a reliable option for regional road transit.",
+              "Yes. OSS arranges cross-border truck shipments to GCC countries and nearby regional markets, alongside its warehousing and other freight services.",
           },
           {
             question:
-              "What documentation support is included in the truck shipping process?",
+              "What export documents does OSS help with for truck shipments?",
             answer:
-              "Export paperwork and border clearance coordination are built into the service, reducing the risk of delays at checkpoints.",
+              "Export paperwork and border clearance coordination form part of the service, so documents are checked before the truck leaves and the risk of checkpoint delays is reduced.",
           },
           {
             question:
-              "Can businesses combine cross-border truck freight with domestic distribution?",
+              "Can goods be stored in Sharjah before they are trucked abroad?",
             answer:
-              "Yes. Cross-border portions of a shipment can move by truck while local distribution continues under the same provider.",
+              "Yes. Export cargo can be held in OSS storage and loaded for departure when the shipment is ready, under the same contract as the trucking.",
           },
           {
             question:
-              "Does OSS combine warehousing with truck shipping dispatch?",
+              "Can international truck shipping be combined with deliveries inside the UAE?",
             answer:
-              "Yes. Storage and truck shipping are managed under a single contract, removing the need to coordinate separate storage and trucking providers.",
+              "Yes. The cross-border part of a shipment can travel by truck while domestic distribution is handled by the same provider.",
           },
           {
             question:
-              "What cargo types can be shipped through OSS's truck shipping service?",
+              "Is part-load shipping available for smaller cross-border consignments?",
             answer:
-              "OSS ships general trading commodities, industrial components, and palletized commercial goods by truck. Non-hazardous cargo follows standard handling; specialized items follow separate safety procedures.",
+              "Yes. Smaller consignments can travel as part loads that share truck space, and larger ones can take a full truck.",
           },
           {
-            question: "How is cargo tracked once it departs by truck?",
+            question: "What types of cargo can OSS ship across borders by truck?",
             answer:
-              "A digital tracking system provides visibility into shipment status from dispatch through arrival at the destination country.",
+              "Common cross-border loads include general trading commodities, industrial components and palletized commercial goods. Non-hazardous cargo moves under standard handling, and specialised items follow their own safety procedures.",
           },
           {
-            question: "What are the contract terms for truck shipping clients?",
+            question: "Can I track my cargo after it leaves the UAE?",
             answer:
-              "OSS offers monthly short-term agreements for occasional cross-border shipments and multi-year contracts for businesses with recurring truck shipping needs.",
-          },
-          {
-            question:
-              "Does OSS support free zone coordination for truck-shipped exports?",
-            answer:
-              "Yes. Storage near the SAIF Zone and Hamriyah Free Zone supports duty-efficient handling as part of the truck shipping process.",
+              "Yes. Digital tracking shows shipment status from dispatch until the goods arrive in the destination country.",
           },
           {
             question:
-              "Can truck shipping capacity scale for businesses with seasonal demand?",
+              "Does OSS help with free zone customs steps for road exports?",
             answer:
-              "Yes. Fleet capacity adjusts to shipment volume, supporting exporters through both steady and high-demand periods for cross-border freight needs.",
+              "Yes. Being near the SAIF Zone and Hamriyah Free Zone allows duty-efficient handling to be arranged while the export truck is being prepared.",
           },
           {
-            question:
-              "What operational standards does OSS follow for truck shipping and international freight?",
+            question: "What contract options suit exporters using truck shipping?",
             answer:
-              "OSS follows international supply chain safety standards, using certified drivers and equipment operators, defined documentation protocols, and routine vehicle checks.",
+              "Monthly short-term agreements cover occasional cross-border loads, and multi-year contracts suit exporters shipping to regional markets on a recurring basis.",
+          },
+          {
+            question: "Which safety standards apply to OSS cross-border trucking?",
+            answer:
+              "Cross-border shipments follow international supply chain safety standards, with certified drivers and equipment operators, defined documentation procedures and routine vehicle inspections.",
           },
         ]}
       />
 
       {/* CTA */}
       <CTASection
-        title="Move Cargo with a Coordinated Truck Shipping Partner"
-        description="Whether you need standalone cross-border truck freight or a combined service that pairs warehousing with regional dispatch, OSS has the infrastructure and experience to support it. Contact the OSS team for a shipping schedule and quote."
-        buttonText="Contact OSS for a Truck Shipping Quote"
+        title="Ship Across Borders With a Coordinated Truck Freight Partner"
+        description="OSS can carry your cross-border freight on its own or pair it with warehousing in Sharjah before departure. Send the OSS team your destination and cargo details for a shipping schedule and quote."
+        buttonText="Get a Cross-Border Shipping Quote"
         buttonLink="/contact-us"
-        backgroundImage="/images/services/Explore-More.jpg"
+        backgroundImage="/images/services/Explore-More.webp"
       />
     </>
   );
