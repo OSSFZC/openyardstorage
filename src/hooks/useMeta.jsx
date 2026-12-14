@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { pageMeta } from "../data/pageMeta";
 
 const pageKeywords = {
   "/services/storage-space-sharjah": [
@@ -95,8 +96,12 @@ const pageKeywords = {
   ],
 };
 
-export default function useMeta(title, description) {
+export default function useMeta(pageTitle, pageDescription) {
   const { pathname } = useLocation();
+  // The SEO sheet's text (src/data/pageMeta.js) wins over what the page passes in.
+  const fixed = pageMeta[pathname.replace(/\/+$/, "") || "/"];
+  const title = fixed?.title ?? pageTitle;
+  const description = fixed?.description ?? pageDescription;
 
   useEffect(() => {
     document.title = title;

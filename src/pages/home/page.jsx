@@ -601,10 +601,11 @@ export default function Page() {
           </div>
 
           <div className="mt-12 text-center">
-            <Link to="about/inspiration">
-              <button className="border border-red-600 px-6 py-2 text-red-600 rounded-md hover:bg-red-600 hover:text-white">
-                Read More
-              </button>
+            <Link
+              to="/about/inspiration"
+              className="inline-block border border-red-600 px-6 py-2 text-red-600 rounded-md hover:bg-red-600 hover:text-white"
+            >
+              Read More<span className="sr-only"> about our inspiration</span>
             </Link>
           </div>
         </div>

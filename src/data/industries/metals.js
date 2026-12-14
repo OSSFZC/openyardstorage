@@ -98,6 +98,7 @@ services:[
 {
 title:"Open Yard Storage for Bulk Metals and Scrap",
 image:"/images/services/flexible-yard.webp",
+alt:"Open yard storage for bulk metals and scrap in Sharjah",
 description:"Secure storage environments designed for heavy and high-volume materials."
 },
 {
@@ -113,11 +114,13 @@ description:"Organised yard layouts for efficient separation and access."
 {
 title:"Overflow Storage for Processing Operations",
 image:"/images/services/security.webp",
+alt:"Overflow Storage for Processing Operations - metals and scrap storage in Sharjah",
 description:"Buffer storage supporting fluctuating scrap and metal volumes."
 },
 {
 title:"Inbound and Outbound Cargo Coordination",
 image:"/images/services/maintenance.webp",
+alt:"Inbound and Outbound Cargo Coordination - metals and scrap storage in Sharjah",
 description:"Structured receiving and dispatch coordination."
 },
 {

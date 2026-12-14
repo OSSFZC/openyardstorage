@@ -161,7 +161,7 @@ Each trucking arrangement is set up around the cargo, how often it moves and whe
           {
             title: "FTL and Shared Load Freight",
             image: "/images/services/import-export-customs.webp",
-            alt: "Shipping Cargo Services Dubai by Open Yard Storage FZC",
+            alt: "Engineers checking import export papers by a container - freight logistics trucking from Sharjah",
             description:
               "Larger consignments can take a full truck, while smaller ones can share space with other cargo, so businesses pay for the capacity they actually use.",
           },

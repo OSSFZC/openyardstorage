@@ -127,6 +127,7 @@ export default function InventoryManagementSolutions() {
           {
             title: "Custom System Implementation",
             image: "/images/services/maintenance.webp",
+            alt: "Custom System Implementation - inventory management solutions in UAE",
             description: "Tailored inventory management solutions designed for your business needs.",
           },
         ]}

@@ -4,20 +4,22 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { faqSchemas } from "./faqSchemas.js";
 import { breadcrumbSchemas } from "./breadcrumbSchemas.js";
 import { localBusinessSchemas } from "./localBusinessSchema.js";
+import { sheetSchemas } from "./sheetSchemas.js";
 import { canonicalFor, canonicalRoutes } from "../src/data/canonicalRoutes.js";
 import { pageMeta as fixedPageMeta } from "../src/data/pageMeta.js";
 import { localPosts } from "../src/data/localPosts.js";
 
 // Blog posts kept in the code (src/data/localPosts.js) get their own title and
-// description in the initial HTML, like the pages in pageMeta.js.
+// description in the initial HTML, like the pages in pageMeta.js. pageMeta.js (the SEO
+// sheet) comes last so its text wins, the same as in useMeta.
 const pageMeta = {
-  ...fixedPageMeta,
   ...Object.fromEntries(
     localPosts.map((post) => [
       `/blogs/${post.slug.current}`,
       { title: post.title, description: post.description },
     ]),
   ),
+  ...fixedPageMeta,
 };
 
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
@@ -55,7 +57,7 @@ async function withContent(html, route) {
   }
 }
 
-const schemaSources = [localBusinessSchemas, breadcrumbSchemas, faqSchemas];
+const schemaSources = [localBusinessSchemas, breadcrumbSchemas, faqSchemas, sheetSchemas];
 
 function schemaScript(schema) {
   const json = JSON.stringify(schema).replaceAll("<", "\\u003c");

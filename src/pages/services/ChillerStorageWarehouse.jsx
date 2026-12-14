@@ -150,14 +150,14 @@ Every storage arrangement through OSS is structured around product type, require
           {
             title: "Temperature-Controlled Warehousing",
             image: "/images/services/controlled-temperature.webp",
-            alt: "Chiller Storage Warehouse by Open Yard Storage FZC",
+            alt: "Technician adjusting a temperature control panel - chiller storage warehouse in Sharjah",
             description:
               "Dedicated chiller storage designed for perishable products requiring stable, continuously monitored temperatures to help preserve quality, freshness, and product integrity.",
           },
           {
             title: "Stock Rotation and Inventory Management",
             image: "/images/services/secure.webp",
-            alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
+            alt: "Warehouse staff checking stock on shelves - chiller storage warehouse in Sharjah",
             description:
               "FIFO inventory handling supports efficient stock rotation, helping reduce spoilage, manage shelf life, and maintain product availability.",
           },
@@ -170,7 +170,7 @@ Every storage arrangement through OSS is structured around product type, require
           {
             title: "Full and Part Pallet Storage",
             image: "/images/services/pallet.webp",
-            alt: "Small Storage Warehouse for Rent  by Open Yard Storage FZC",
+            alt: "Pallet racking and roller conveyors in a warehouse - chiller storage warehouse in Sharjah",
             description:
               "Flexible chilled storage options allow businesses to rent pallet positions or larger areas based on actual storage requirements.",
           },

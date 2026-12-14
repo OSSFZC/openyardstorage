@@ -125,6 +125,7 @@ Every contract is structured around cargo type, container volume, and delivery t
           },
           {
             image: "/images/services/tracking.png",
+            alt: "Shipment Tracking and Reporting - container freight logistics in Sharjah",
             title: "Shipment Tracking and Reporting",
             description:
               "Digital tracking shows container status from port arrival through final delivery.",
@@ -149,6 +150,7 @@ As a logistic shipping service built around container-based trade, OSS coordinat
         features={[
           {
             image: "/images/services/tracking.png",
+            alt: "Barcode and RFID Tracking - container freight logistics in Sharjah",
             title: "Barcode and RFID Tracking",
             description:
               "Container contents are logged at each handling point.",

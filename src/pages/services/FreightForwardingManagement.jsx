@@ -165,6 +165,7 @@ export default function FreightForwardingManagement() {
           {
             title: "Right-Sized Capacity",
             image: "/images/services/logistics.webp",
+            alt: "Right-Sized Capacity - freight forwarding management in UAE",
             description:
               "Storage and freight space are planned around each shipment, so you pay only for what the cargo actually needs.",
           },

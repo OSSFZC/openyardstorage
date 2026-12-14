@@ -14,7 +14,7 @@ export const localPosts = [
     "mainImage": {
       "alt": "Container ship docked under cranes for OSS FZC Energy Logistics customs clearance at Khorfakkan Port, UAE.",
       "asset": {
-        "url": "/blogs/customs-clearance-khorfakkan-port-uae-image1.png"
+        "url": "/blogs/customs-clearance-khorfakkan-port-uae-image1.webp"
       }
     },
     "body": [
@@ -51,7 +51,7 @@ export const localPosts = [
         "_key": "k5",
         "alt": "Container ships docked at a mountain port for OSS FZC Energy Logistics customs clearance support at Khorfakkan Port.",
         "asset": {
-          "url": "/blogs/customs-clearance-khorfakkan-port-uae-image2.png"
+          "url": "/blogs/customs-clearance-khorfakkan-port-uae-image2.webp"
         }
       },
       {
@@ -1563,7 +1563,7 @@ export const localPosts = [
     "mainImage": {
       "alt": "Marine turbine parts and crates at a port for OSS FZC Energy Logistics ship spares logistics in the UAE.",
       "asset": {
-        "url": "/blogs/ship-spares-logistics-uae-image2.png"
+        "url": "/blogs/ship-spares-logistics-uae-image2.webp"
       }
     },
     "body": [
@@ -1614,7 +1614,7 @@ export const localPosts = [
         "_key": "k5w",
         "alt": "Ship spare parts and wooden crates on a dock for OSS FZC Energy Logistics open yard storage in Sharjah.",
         "asset": {
-          "url": "/blogs/ship-spares-logistics-uae-image1.png"
+          "url": "/blogs/ship-spares-logistics-uae-image1.webp"
         }
       },
       {
@@ -3166,7 +3166,7 @@ export const localPosts = [
     "mainImage": {
       "alt": "Forklifts and stacked shipping containers at a port for OSS FZC Energy Logistics open yard storage in Sharjah, UAE.",
       "asset": {
-        "url": "/blogs/open-yard-storage-sharjah-uae-image1.png"
+        "url": "/blogs/open-yard-storage-sharjah-uae-image1.webp"
       }
     },
     "body": [
@@ -3203,7 +3203,7 @@ export const localPosts = [
         "_key": "kbp",
         "alt": "Shipping containers, pipes, and excavators in a yard for OSS FZC Energy Logistics fast ship spares delivery.",
         "asset": {
-          "url": "/blogs/open-yard-storage-sharjah-uae-image2.png"
+          "url": "/blogs/open-yard-storage-sharjah-uae-image2.webp"
         }
       },
       {

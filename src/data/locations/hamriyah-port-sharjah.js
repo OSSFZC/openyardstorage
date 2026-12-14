@@ -97,6 +97,7 @@ const hamriyahPortSharjah = {
     features: [
       {
         image: "/images/services/reliable.png",
+        alt: "Proximity advantage - logistics at Hamriyah Port Sharjah",
         title: "Proximity advantage",
         description:
           "a short, predictable drive between storage and the port supports faster cargo turnaround.",
@@ -121,6 +122,7 @@ const hamriyahPortSharjah = {
       },
       {
         image: "/images/locations/radar.webp",
+        alt: "End-to-end coordination - logistics at Hamriyah Port Sharjah",
         title: "End-to-end coordination",
         description:
           "inbound cargo from the port connects directly to OSS storage without added transfer points.",
@@ -136,7 +138,7 @@ const hamriyahPortSharjah = {
       {
         title: "Port-Proximity Warehousing",
         image: "/images/services/air-freight.webp",
-        alt: "International Shipping Forwarder by Open Yard Storage FZC",
+        alt: "Cargo plane being loaded on the apron - logistics at Hamriyah Port Sharjah",
         description:
           "Storage positioned close to Hamriyah port in Sharjah for businesses needing fast transfer between vessel arrival and warehouse placement.",
       },
@@ -150,7 +152,7 @@ const hamriyahPortSharjah = {
       {
         title: "Cross-Docking Near the Port",
         image: "/images/services/land-transportation.webp",
-        alt: "Hamriyah Port Sharjah by Open Yard Storage FZC",
+        alt: "Truck leaving a container terminal - logistics at Hamriyah Port Sharjah",
         description:
           "Cargo moves from inbound port arrival directly to outbound delivery, reducing handling time.",
       },
@@ -205,6 +207,7 @@ const hamriyahPortSharjah = {
       {
         title: "Construction and Infrastructure ",
         image: "/images/locations/construction.png",
+        alt: "Construction and Infrastructure - logistics at Hamriyah Port Sharjah",
         description:
           "heavy materials move efficiently between the port and storage yard.",
       },
