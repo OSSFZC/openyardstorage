@@ -30,9 +30,12 @@ function recordWhatsAppLead(details = {}) {
 const inputClass =
   "w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 outline-none focus:ring-2 focus:ring-[#25D366]";
 
-// Floating WhatsApp button on every page (bottom-left, so it never covers the tawk.to
-// bubble). It opens a short enquiry form; sending it stores the lead in the dashboard
-// and opens WhatsApp with the details already typed.
+// Floating WhatsApp button on every page, bottom-right, centred just above the tawk.to
+// chat bubble (tawk sits 20px from the bottom and right; positions measured from the
+// live widget). z-index is the browser maximum: tawk's container sits at 2000000000 and
+// its invisible "We Are Here!" greeting frame would otherwise cover this button and
+// swallow clicks. It opens a short enquiry form;
+// sending it stores the lead in the dashboard and opens WhatsApp with the details typed.
 export default function WhatsAppButton() {
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState({ name: "", company: "", service: "", emirate: "", phone: "" });
@@ -96,13 +99,13 @@ export default function WhatsAppButton() {
         aria-label="Chat with OSS on WhatsApp"
         aria-haspopup="dialog"
         title="Chat with us on WhatsApp"
-        className="fixed bottom-5 left-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition hover:scale-105 hover:bg-[#1ebe5b]"
+        className="fixed bottom-[96px] right-[26px] md:bottom-[92px] md:right-[24px] z-[2147483646] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition hover:scale-105 hover:bg-[#1ebe5b]"
       >
         <FaWhatsapp size={30} />
       </button>
 
       {open && (
-        <div className="fixed inset-0 z-[60] flex items-end justify-start p-4 sm:p-5" role="presentation">
+        <div className="fixed inset-0 z-[2147483647] flex items-end justify-end p-4 sm:p-5" role="presentation">
           <div className="absolute inset-0 bg-black/40" onClick={close} />
           <form
             onSubmit={submit}
