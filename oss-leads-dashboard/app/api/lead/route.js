@@ -41,11 +41,15 @@ export async function POST(req) {
     return json({ ok: false, error: 'Could not read the submission' }, 400);
   }
 
+  // Live chat leads carry their chat's id: one lead per chat, updated as it goes on.
+  const chatId = typeof data.chat_id === 'string' && /^[a-z0-9-]{8,64}$/i.test(data.chat_id) ? data.chat_id : null;
+  delete data.chat_id;
+
   const { data: formData, source } = splitSource(data);
   const fields = toFields(formData);
   if (!fields.length) return json({ ok: false, error: 'No fields received' }, 422);
 
   const origin = req.headers.get('origin') || req.headers.get('referer') || 'webhook';
-  const id = await saveLead(fields, origin, source);
+  const id = await saveLead(fields, origin, source, { chatId });
   return json({ ok: true, id, duplicate: id === 0 });
 }

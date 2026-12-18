@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import { query } from '@/lib/db';
-import { leadFilters, pickFilters, isWhatsApp, WHATSAPP_COLOR, FORM_COLOR } from '@/lib/leads';
+import { leadFilters, pickFilters, leadBadge } from '@/lib/leads';
 import { Icon } from '@/lib/icons';
-import { fmtDate, fmtDateTime, fmtTime, initials } from '@/lib/time';
+import { fmtDate, fmtDateTime, fmtTime } from '@/lib/time';
 import { withBase } from '@/lib/base';
 
 export const metadata = { title: 'All Leads' };
@@ -45,6 +45,7 @@ export default async function LeadsPage({ searchParams }) {
           <option value="">All lead types</option>
           <option value="form">Website forms</option>
           <option value="whatsapp">WhatsApp chats</option>
+          <option value="livechat">Live chats</option>
         </select>
         <button className="btn" type="submit">Apply</button>
         {filtered && <Link className="btn btn-ghost" href="/leads">Clear</Link>}
@@ -75,8 +76,8 @@ export default async function LeadsPage({ searchParams }) {
                   <tr key={l.id} data-lead={l.id}>
                     <td>
                       <div className="who">
-                        <span className="avatar sm" style={{ background: isWhatsApp(l) ? WHATSAPP_COLOR : FORM_COLOR }}>{isWhatsApp(l) ? 'WA' : initials(l.name || l.email)}</span>
-                        <div><b>{l.name || 'Unknown'}</b>{isWhatsApp(l) ? <small>Via WhatsApp{l.company ? ` · ${l.company}` : ''}</small> : l.company && <small>{l.company}</small>}</div>
+                        <span className="avatar sm" style={{ background: leadBadge(l).color }}>{leadBadge(l).text}</span>
+                        <div><b>{l.name || 'Unknown'}</b>{leadBadge(l).via ? <small>{leadBadge(l).via}{l.company ? ` · ${l.company}` : ''}</small> : l.company && <small>{l.company}</small>}</div>
                       </div>
                     </td>
                     <td className="contact">

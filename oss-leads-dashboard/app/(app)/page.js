@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { query } from '@/lib/db';
 import { TZ } from '@/lib/config';
 import { Icon } from '@/lib/icons';
-import { fmtYmd, initials, parts, timeAgo, todayYmd } from '@/lib/time';
+import { fmtYmd, parts, timeAgo, todayYmd } from '@/lib/time';
 import Chart from './Chart';
-import { isWhatsApp, WHATSAPP_COLOR, WHATSAPP_SUBJECT, FORM_COLOR } from '@/lib/leads';
+import { leadBadge, LIVECHAT_SUBJECT, WHATSAPP_SUBJECT } from '@/lib/leads';
 
 export const metadata = { title: 'Dashboard' };
 export const dynamic = 'force-dynamic';
@@ -23,9 +23,10 @@ export default async function Dashboard() {
   const prevEnd = new Date(Math.min(Date.UTC(p.y, p.m - 2, p.d + 1), Date.UTC(p.y, p.m - 1, 1))).toISOString().slice(0, 10);
   const from30 = todayYmd(-29);
 
-  const [total, whatsapp, todayN, week, thisMonth, lastMonthToDate, daily, recent] = await Promise.all([
+  const [total, whatsapp, liveChat, todayN, week, thisMonth, lastMonthToDate, daily, recent] = await Promise.all([
     query('SELECT count(*)::int AS c FROM leads').then((r) => r[0].c),
     query('SELECT count(*)::int AS c FROM leads WHERE subject = $1', [WHATSAPP_SUBJECT]).then((r) => r[0].c),
+    query('SELECT count(*)::int AS c FROM leads WHERE subject = $1', [LIVECHAT_SUBJECT]).then((r) => r[0].c),
     count(since(today)),
     count(since(todayYmd(-6))),
     count(since(monthStart)),
@@ -49,6 +50,7 @@ export default async function Dashboard() {
           <div className="kpi-val">{total.toLocaleString('en-US')}</div>
           <div className="kpi-sub">
             All time{whatsapp > 0 && <> · <Link href="/leads?type=whatsapp">{whatsapp.toLocaleString('en-US')} via WhatsApp →</Link></>}
+            {liveChat > 0 && <> · <Link href="/leads?type=livechat">{liveChat.toLocaleString('en-US')} via live chat →</Link></>}
           </div>
         </div>
         <div className="kpi">
@@ -81,7 +83,7 @@ export default async function Dashboard() {
 
       <section className="card">
         <div className="card-head">
-          <div><h2>Latest leads</h2><p className="muted">Most recent contact-form submissions and WhatsApp chats</p></div>
+          <div><h2>Latest leads</h2><p className="muted">Most recent contact-form submissions, WhatsApp and live chats</p></div>
           <Link className="link" href="/leads">View all</Link>
         </div>
         {recent.length === 0 ? (
@@ -93,7 +95,7 @@ export default async function Dashboard() {
           <div className="recent">
             {recent.map((l) => (
               <button key={l.id} className="recent-row" data-lead={l.id} type="button">
-                <span className="avatar" style={{ background: isWhatsApp(l) ? WHATSAPP_COLOR : FORM_COLOR }}>{isWhatsApp(l) ? 'WA' : initials(l.name || l.email)}</span>
+                <span className="avatar" style={{ background: leadBadge(l).color }}>{leadBadge(l).text}</span>
                 <span className="recent-main">
                   <b>{l.name || l.email || 'Unknown visitor'}</b>
                   <small>{oneLine(l.message, 110)}</small>

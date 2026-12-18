@@ -1,5 +1,5 @@
 import { one, query } from '@/lib/db';
-import { leadChannel, parseFields, sourceSummary } from '@/lib/leads';
+import { leadBadge, leadChannel, parseFields, sourceSummary } from '@/lib/leads';
 import { isSignedIn } from '@/lib/session';
 import { fmtLong, initials } from '@/lib/time';
 
@@ -17,7 +17,7 @@ export async function GET(_req, { params }) {
   return Response.json({
     id: l.id, name: l.name, email: l.email, phone: l.phone, company: l.company, service: l.service,
     subject: l.subject, message: l.message, fields: parseFields(l.fields),
-    initials: initials(l.name || l.email), receivedLong: fmtLong(l.received_at),
+    initials: initials(l.name || l.email), badge: leadBadge(l), receivedLong: fmtLong(l.received_at),
     channel: leadChannel(l), sourceSummary: sourceSummary(l),
     source: { utm_source: l.utm_source, utm_medium: l.utm_medium, utm_campaign: l.utm_campaign, utm_term: l.utm_term,
       utm_content: l.utm_content, gclid: l.gclid, referrer: l.referrer, landing_page: l.landing_page },

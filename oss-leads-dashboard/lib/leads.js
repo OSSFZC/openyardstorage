@@ -2,6 +2,7 @@ import 'server-only';
 import { createHash } from 'node:crypto';
 import { query } from './db';
 import { TZ } from './config';
+import { initials } from './time';
 
 /** Map a free-form field label to a standard key (or null). */
 export function classifyLabel(label) {
@@ -111,11 +112,34 @@ export function sourceSummary(l) {
   return parts.join(' · ');
 }
 
-/** Store a submission. Returns the new id, or 0 if it was a duplicate. */
-export async function saveLead(fields, origin, source = {}) {
+/**
+ * Store a submission. Returns the new id, or 0 if it was a duplicate.
+ * With chatId (live chat leads): one lead per chat, updated as the conversation
+ * goes on; the first save sets when it was received.
+ */
+export async function saveLead(fields, origin, source = {}, { chatId } = {}) {
   const lead = fieldsToLead(fields);
   const body = fields.map(([l, v]) => `${l}: ${v}`).join('\n');
   const message = lead.message || body;
+
+  if (chatId) {
+    const rows = await query(
+      `INSERT INTO leads (uniq, name, email, phone, company, service, subject, message, fields, origin, body,
+         utm_source, utm_medium, utm_campaign, utm_term, utm_content, gclid, referrer, landing_page)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19)
+       ON CONFLICT (uniq) DO UPDATE SET
+         name = COALESCE(EXCLUDED.name, leads.name), email = COALESCE(EXCLUDED.email, leads.email),
+         phone = COALESCE(EXCLUDED.phone, leads.phone), company = COALESCE(EXCLUDED.company, leads.company),
+         service = COALESCE(EXCLUDED.service, leads.service), message = EXCLUDED.message,
+         fields = EXCLUDED.fields, body = EXCLUDED.body
+       WHERE leads.subject = EXCLUDED.subject
+       RETURNING id`,
+      ['chat:' + chatId, cut(lead.name, 190), cut(lead.email, 190), cut(lead.phone, 80), cut(lead.company, 190), cut(lead.service, 255),
+        lead.form_subject || LIVECHAT_SUBJECT, message, JSON.stringify(fields), cut(origin, 255), body,
+        ...SOURCE_KEYS.map((k) => cut(source[k], 500))]
+    );
+    return rows[0]?.id ?? 0;
+  }
 
   // Same person + same message within 30 minutes = same submission (double click on Send).
   if (lead.email && message.trim()) {
@@ -149,6 +173,18 @@ export const isWhatsApp = (l) => l?.subject === WHATSAPP_SUBJECT;
 export const WHATSAPP_COLOR = '#16a34a';
 export const FORM_COLOR = '#dc2626';
 
+/** Subject the website gives chats from the tawk.to live chat widget (api/chat-lead.js). */
+export const LIVECHAT_SUBJECT = 'Live chat';
+export const isLiveChat = (l) => l?.subject === LIVECHAT_SUBJECT;
+export const LIVECHAT_COLOR = '#2563eb';
+
+/** Avatar colour, avatar text and "Via …" line for a lead's type. */
+export function leadBadge(l) {
+  if (isWhatsApp(l)) return { color: WHATSAPP_COLOR, text: 'WA', via: 'Via WhatsApp' };
+  if (isLiveChat(l)) return { color: LIVECHAT_COLOR, text: 'LC', via: 'Via live chat' };
+  return { color: FORM_COLOR, text: initials(l?.name || l?.email), via: '' };
+}
+
 /** WHERE clause + params for search / date / type filters (used by list and export). */
 export function leadFilters({ q, from, to, type } = {}) {
   const where = ['1=1'];
@@ -162,13 +198,14 @@ export function leadFilters({ q, from, to, type } = {}) {
   if (isDay(from)) where.push(`received_at >= (${add(from)}::date)::timestamp AT TIME ZONE ${add(TZ)}`);
   if (isDay(to)) where.push(`received_at < ((${add(to)}::date + 1))::timestamp AT TIME ZONE ${add(TZ)}`);
   if (type === 'whatsapp') where.push(`subject = ${add(WHATSAPP_SUBJECT)}`);
-  if (type === 'form') where.push(`subject IS DISTINCT FROM ${add(WHATSAPP_SUBJECT)}`);
+  if (type === 'livechat') where.push(`subject = ${add(LIVECHAT_SUBJECT)}`);
+  if (type === 'form') where.push(`subject IS DISTINCT FROM ${add(WHATSAPP_SUBJECT)} AND subject IS DISTINCT FROM ${add(LIVECHAT_SUBJECT)}`);
   return { where: where.join(' AND '), params: p };
 }
 
 export function pickFilters(sp) {
   const f = {};
   for (const k of ['q', 'from', 'to', 'type']) if (typeof sp?.[k] === 'string' && sp[k] !== '') f[k] = sp[k];
-  if (f.type && !['whatsapp', 'form'].includes(f.type)) delete f.type;
+  if (f.type && !['whatsapp', 'livechat', 'form'].includes(f.type)) delete f.type;
   return f;
 }

@@ -29,6 +29,7 @@ export async function GET(req) {
   else if (to) period = `Period: up to ${fmtYmd(to)}`;
   if (filters.q) period += ` (search: "${filters.q}")`;
   if (filters.type === 'whatsapp') period += ' – WhatsApp chats only';
+  if (filters.type === 'livechat') period += ' – live chats only';
   if (filters.type === 'form') period += ' – website forms only';
 
   const file = await buildLeadsXlsx(leads, { client: CLIENT_NAME, period });

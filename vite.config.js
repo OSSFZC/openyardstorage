@@ -85,8 +85,9 @@ function permanentRedirects() {
   }
 }
 
-// Local development only: serve POST /api/send and /api/whatsapp-lead with the same
-// files Vercel runs in production, so forms and the WhatsApp button work with `npm run dev`.
+// Local development only: serve POST /api/send, /api/whatsapp-lead and /api/chat-lead with
+// the same files Vercel runs in production, so forms, the WhatsApp button and live chat
+// leads work with `npm run dev`.
 // Settings come from .env.local (EMAIL_USER, EMAIL_PASS, EMAIL_TO, LEADHUB_URL).
 function localApi(mode) {
   return {
@@ -96,8 +97,8 @@ function localApi(mode) {
       for (const key of ['EMAIL_USER', 'EMAIL_PASS', 'EMAIL_TO', 'LEADHUB_URL']) {
         if (env[key] && !process.env[key]) process.env[key] = env[key]
       }
-      // /api/send (contact forms) and /api/whatsapp-lead (WhatsApp button taps)
-      for (const name of ['send', 'whatsapp-lead']) {
+      // /api/send (contact forms), /api/whatsapp-lead (WhatsApp button taps), /api/chat-lead (live chats)
+      for (const name of ['send', 'whatsapp-lead', 'chat-lead']) {
         server.middlewares.use(`/api/${name}`, async (req, res, next) => {
           if (req.method !== 'POST') return next()
           try {
